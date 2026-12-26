@@ -112,7 +112,7 @@ export function StatusTabs({ statusCounts }: StatusTabsProps) {
   return (
     <div className="relative">
       <div
-        className="absolute h-[28px] mt-1 transition-all duration-300 ease-out bg-muted/60 rounded-[6px] flex items-center ml-4 md:ml-6"
+        className="absolute h-[28px] mt-1 transition-all duration-300 ease-out bg-muted/60 rounded-[6px] flex items-center ms-4 md:ms-6"
         style={{
           left: `${hoveredIndex !== null ? (tabRefs.current[hoveredIndex]?.offsetLeft || 0) - scrollOffset : 0}px`,
           width: `${hoveredIndex !== null ? tabRefs.current[hoveredIndex]?.offsetWidth || 0 : 0}px`,
@@ -121,7 +121,7 @@ export function StatusTabs({ statusCounts }: StatusTabsProps) {
       />
 
       <div
-        className="absolute bottom-[-1px] h-[2px] bg-blue-500 transition-all duration-300 ease-out ml-4 md:ml-6"
+        className="absolute bottom-[-1px] h-[2px] bg-blue-500 transition-all duration-300 ease-out ms-4 md:ms-6"
         style={{
           left: `${activeTabOffsetLeft - scrollOffset}px`,
           width: `${activeTabWidth}px`,

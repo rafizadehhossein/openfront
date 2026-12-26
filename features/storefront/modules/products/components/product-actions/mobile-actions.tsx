@@ -164,7 +164,7 @@ export default function MobileActions({
                   </span>
                   <ChevronUp
                     className={cn(
-                      "w-4 h-4 ml-2 flex-shrink-0 transition-transform duration-200",
+                      "w-4 h-4 ms-2 flex-shrink-0 transition-transform duration-200",
                       isOpen && "rotate-180"
                     )}
                   />

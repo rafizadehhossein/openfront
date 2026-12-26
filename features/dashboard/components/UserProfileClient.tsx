@@ -67,13 +67,13 @@ export function UserProfileClient({ user }: UserProfileClientProps) {
                   {initials}
                 </AvatarFallback>
               </Avatar>
-              <div className="grid flex-1 text-left text-sm leading-tight group-data-[collapsible=icon]:hidden">
+              <div className="grid flex-1 text-start text-sm leading-tight group-data-[collapsible=icon]:hidden">
                 <span className="truncate font-semibold">
                   {user.name || "User"}
                 </span>
                 <span className="truncate text-xs">{user.email}</span>
               </div>
-              <ChevronsUpDown className="ml-auto size-4 group-data-[collapsible=icon]:hidden" />
+              <ChevronsUpDown className="ms-auto size-4 group-data-[collapsible=icon]:hidden" />
             </SidebarMenuButton>
           </DropdownMenuTrigger>
           <DropdownMenuContent
@@ -84,7 +84,7 @@ export function UserProfileClient({ user }: UserProfileClientProps) {
           >
             <DropdownMenuLabel className="p-0 font-normal">
               <div
-                className="flex items-center gap-2 px-1 py-1.5 text-left text-sm cursor-pointer hover:bg-accent rounded-md"
+                className="flex items-center gap-2 px-1 py-1.5 text-start text-sm cursor-pointer hover:bg-accent rounded-md"
                 onClick={() =>
                   (window.location.href = `/dashboard/users/${user.id}`)
                 }
@@ -95,7 +95,7 @@ export function UserProfileClient({ user }: UserProfileClientProps) {
                     {initials}
                   </AvatarFallback>
                 </Avatar>
-                <div className="grid flex-1 text-left text-sm leading-tight">
+                <div className="grid flex-1 text-start text-sm leading-tight">
                   <span className="truncate font-semibold">
                     {user.name || "User"}
                   </span>

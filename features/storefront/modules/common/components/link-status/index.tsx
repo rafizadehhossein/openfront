@@ -7,7 +7,7 @@ const LinkStatus = () => {
   return pending ? (
     <RiLoader2Fill 
       aria-label="Loading"
-      className="mr-2 h-4 w-4 animate-spin"
+      className="me-2 h-4 w-4 animate-spin"
     />
   ) : null
 }

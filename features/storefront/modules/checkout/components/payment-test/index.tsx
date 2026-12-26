@@ -18,9 +18,9 @@ const PaymentTest = ({ className, provider = "general" }: PaymentTestProps) => {
       variant="outline"
       className={`bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950 dark:text-amber-300 dark:border-amber-800 ${className}`}
     >
-      <FlaskConical className="w-3 h-3 mr-1" />
+      <FlaskConical className="w-3 h-3 me-1" />
       <span className="font-medium">{providerText}</span>
-      <span className="ml-1 font-normal">– Do not enter real payment info</span>
+      <span className="ms-1 font-normal">– Do not enter real payment info</span>
     </Badge>
   )
 }

@@ -169,7 +169,7 @@ const Addresses = ({
               type="submit"
               disabled={isLoading}
             >
-              {isLoading && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />}
+              {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
               Continue to delivery
             </Button>
             <ErrorMessage error={error} data-testid="address-error-message" />

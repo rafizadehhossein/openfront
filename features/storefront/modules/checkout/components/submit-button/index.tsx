@@ -32,7 +32,7 @@ export function SubmitButton({
       disabled={pending}
       data-testid={dataTestId}
     >
-      {pending && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />}
+      {pending && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
       {children}
     </Button>
   )

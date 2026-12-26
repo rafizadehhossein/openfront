@@ -47,7 +47,7 @@ export function CurrencyDetailsComponent({ currency, list }: CurrencyDetailsComp
               </div>
 
               {/* Currency Info */}
-              <div className="flex flex-col items-start text-left gap-2">
+              <div className="flex flex-col items-start text-start gap-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/regions?tab=currencies&focus=${currency.id}`}
@@ -105,11 +105,11 @@ export function CurrencyDetailsComponent({ currency, list }: CurrencyDetailsComp
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="end">
                       <DropdownMenuItem onClick={() => setIsEditDrawerOpen(true)}>
-                        <Edit className="w-4 h-4 mr-2" />
+                        <Edit className="w-4 h-4 me-2" />
                         Edit Currency
                       </DropdownMenuItem>
                       <DropdownMenuItem className="text-destructive">
-                        <Trash className="w-4 h-4 mr-2" />
+                        <Trash className="w-4 h-4 me-2" />
                         Delete
                       </DropdownMenuItem>
                     </DropdownMenuContent>
@@ -133,19 +133,19 @@ export function CurrencyDetailsComponent({ currency, list }: CurrencyDetailsComp
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                 <div>
                   <span className="text-muted-foreground">Code:</span>
-                  <span className="ml-2 font-medium font-mono">{currency.code}</span>
+                  <span className="ms-2 font-medium font-mono">{currency.code}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">Symbol:</span>
-                  <span className="ml-2 font-medium text-lg">{currency.symbol}</span>
+                  <span className="ms-2 font-medium text-lg">{currency.symbol}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">Native Symbol:</span>
-                  <span className="ml-2 font-medium text-lg">{currency.symbolNative}</span>
+                  <span className="ms-2 font-medium text-lg">{currency.symbolNative}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">Regions:</span>
-                  <span className="ml-2 font-medium">{currency.regions?.length || 0}</span>
+                  <span className="ms-2 font-medium">{currency.regions?.length || 0}</span>
                 </div>
               </div>
 

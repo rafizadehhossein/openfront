@@ -92,7 +92,7 @@ export function CustomSelect({
           role="button"
           tabIndex={isDisabled ? -1 : 0}
           className={cn(
-            "flex h-11 w-full items-center justify-between rounded-md border border-input bg-background px-4 py-2 text-left ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&>span]:line-clamp-1 cursor-pointer",
+            "flex h-11 w-full items-center justify-between rounded-md border border-input bg-background px-4 py-2 text-start ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 [&>span]:line-clamp-1 cursor-pointer",
             isDisabled && "cursor-not-allowed opacity-50",
             className
           )}
@@ -112,7 +112,7 @@ export function CustomSelect({
           aria-haspopup="listbox"
           aria-expanded={open}
         >
-          <span className="text-base self-start text-left w-full min-w-0 truncate">{value ? value.label : placeholder}</span>
+          <span className="text-base self-start text-start w-full min-w-0 truncate">{value ? value.label : placeholder}</span>
           
           {/* This exactly matches the SelectTrigger's chevron area */}
           <div className="flex items-center">
@@ -123,7 +123,7 @@ export function CustomSelect({
                   e.stopPropagation();
                   handleClear(e);
                 }}
-                className="mr-1 text-muted-foreground/80 hover:text-foreground focus-visible:border-ring focus-visible:ring-ring/50 flex size-7 items-center justify-center rounded-md border border-transparent transition-[color,box-shadow] outline-none focus-visible:ring-[3px]"
+                className="me-1 text-muted-foreground/80 hover:text-foreground focus-visible:border-ring focus-visible:ring-ring/50 flex size-7 items-center justify-center rounded-md border border-transparent transition-[color,box-shadow] outline-none focus-visible:ring-[3px]"
               >
                 <XIcon className="h-4 w-4" />
               </button>
@@ -169,7 +169,7 @@ export function CustomSelect({
                           )}
                         >
                           <div className="flex items-start gap-2">
-                            <div className="flex-1 whitespace-normal break-words overflow-visible min-w-0 pr-2">
+                            <div className="flex-1 whitespace-normal break-words overflow-visible min-w-0 pe-2">
                               {option.label}
                             </div>
                             {value?.value === option.value && (

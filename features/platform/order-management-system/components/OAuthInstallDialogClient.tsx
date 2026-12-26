@@ -152,7 +152,7 @@ export const OAuthInstallDialogClient: React.FC<OAuthInstallDialogClientProps> =
               disabled={isProcessing || !initialData.success}
               className="flex-1"
             >
-              {isProcessing ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : null}
+              {isProcessing ? <Loader2 className="w-4 h-4 animate-spin me-2" /> : null}
               Install
             </Button>
           </div>

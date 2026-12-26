@@ -318,7 +318,7 @@ export default function InvoicePaymentDialog({
                             </div>
                           </div>
                         </div>
-                        <div className="flex items-center flex-shrink-0 ml-2">
+                        <div className="flex items-center flex-shrink-0 ms-2">
                           {paymentInfoMap[method.code]?.icon}
                         </div>
                       </Label>
@@ -382,7 +382,7 @@ export default function InvoicePaymentDialog({
                   </div>
                 ) : paymentMethodSwitching ? (
                   <div className="h-12 bg-muted rounded animate-pulse flex items-center justify-center">
-                    <RiLoader2Fill className="h-4 w-4 animate-spin mr-2" />
+                    <RiLoader2Fill className="h-4 w-4 animate-spin me-2" />
                     <span className="text-sm text-muted-foreground">Loading payment method...</span>
                   </div>
                 ) : (

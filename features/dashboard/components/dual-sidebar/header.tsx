@@ -11,12 +11,12 @@ export function Header() {
       )}
     >
       <div className="flex items-center gap-1 sm:gap-4">
-        <SidebarTrigger className="-ml-1" />
+        <SidebarTrigger className="-ms-1" />
         <div>Dual Sidebar</div>
       </div>
 
       <div className="flex items-center gap-2">
-        <SidebarTrigger className="-ml-1" side="right" />
+        <SidebarTrigger className="-ms-1" side="right" />
       </div>
     </header>
   );

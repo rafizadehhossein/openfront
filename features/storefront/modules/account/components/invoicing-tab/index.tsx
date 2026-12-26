@@ -214,7 +214,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
           </div>
         </div>
         <Button disabled size="lg" className="mb-6">
-          <Clock className="h-4 w-4 mr-2 opacity-60" />
+          <Clock className="h-4 w-4 me-2 opacity-60" />
           Request Pending
         </Button>
         <div className="max-w-md mx-auto bg-white shadow-xs ring-1 ring-inset ring-gray-950/5 rounded-[12px] p-6 text-center relative before:absolute before:inset-1 before:shadow-[0px_1px_2px_0px_rgba(0,0,0,0.1),0px_3px_3px_0px_rgba(0,0,0,0.09),1px_8px_5px_0px_rgba(0,0,0,0.05),2px_21px_6px_0px_rgba(0,0,0,0),0px_0px_0px_1px_rgba(0,0,0,0.08),1px_13px_5px_0px_rgba(0,0,0,0.01),0px_-2px_2px_0px_rgba(0,0,0,0.13)_inset] before:ring-1 before:ring-gray-950/5 before:rounded-[8px]">
@@ -223,7 +223,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
           </div>
           <h3 className="text-lg font-semibold text-gray-900 mb-2">Under Review</h3>
           <p className="text-gray-600 mb-6">Your business account application is being reviewed by our team. This typically takes 1-2 business days.</p>
-          <div className="space-y-4 text-left">
+          <div className="space-y-4 text-start">
             <div className="flex items-start gap-3">
               <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
               <p className="text-sm text-gray-700">Our team will verify your business information</p>
@@ -409,7 +409,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         aria-hidden="true"
                       />
                       All
-                      <span className="ml-1.5 text-xs opacity-60">{orderCounts.all}</span>
+                      <span className="ms-1.5 text-xs opacity-60">{orderCounts.all}</span>
                     </TabsTrigger>
                     <TabsTrigger
                       value="paid"
@@ -421,7 +421,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         aria-hidden="true"
                       />
                       Paid
-                      <span className="ml-1.5 text-xs opacity-60">{orderCounts.paid}</span>
+                      <span className="ms-1.5 text-xs opacity-60">{orderCounts.paid}</span>
                     </TabsTrigger>
                     <TabsTrigger
                       value="unpaid"
@@ -433,7 +433,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         aria-hidden="true"
                       />
                       Unpaid
-                      <span className="ml-1.5 text-xs opacity-60">{orderCounts.unpaid}</span>
+                      <span className="ms-1.5 text-xs opacity-60">{orderCounts.unpaid}</span>
                     </TabsTrigger>
                   </TabsList>
                   <ScrollBar orientation="horizontal" />
@@ -511,7 +511,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
             
             <div className="flex gap-4 justify-center pt-4">
               <Button variant="outline">
-                <Mail className="h-4 w-4 mr-2" />
+                <Mail className="h-4 w-4 me-2" />
                 Contact Billing
               </Button>
             </div>

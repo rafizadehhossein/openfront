@@ -378,7 +378,7 @@ export function ProductItemPageClient({ list, item, itemId }: ProductItemPageCli
                       onClick={handleCopyId}
                       className="group flex items-center justify-between w-full rounded-md border border-border/40 p-3 bg-muted/10 transition-colors hover:bg-muted/30 hover:border-border/80"
                     >
-                      <code className="text-xs font-mono text-muted-foreground truncate mr-2">
+                      <code className="text-xs font-mono text-muted-foreground truncate me-2">
                         {itemId}
                       </code>
                       <Copy className="size-3.5 text-muted-foreground/60 group-hover:text-indigo-600 transition-colors flex-shrink-0" />
@@ -442,7 +442,7 @@ export function ProductItemPageClient({ list, item, itemId }: ProductItemPageCli
                           </p>
                         </div>
                         <Badge variant={discountEligibilityEnabled ? 'default' : 'secondary'}>
-                          <ShieldCheck className="mr-1 size-3" />
+                          <ShieldCheck className="me-1 size-3" />
                           {discountEligibilityEnabled ? 'Eligible' : 'Blocked'}
                         </Badge>
                       </div>

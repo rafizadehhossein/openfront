@@ -44,7 +44,7 @@ export function CountryDetailsComponent({ country, list }: CountryDetailsCompone
               </div>
 
               {/* Country Info */}
-              <div className="flex flex-col items-start text-left gap-2">
+              <div className="flex flex-col items-start text-start gap-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/regions?tab=countries&focus=${country.id}`}
@@ -100,11 +100,11 @@ export function CountryDetailsComponent({ country, list }: CountryDetailsCompone
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="end">
                       <DropdownMenuItem onClick={() => setIsEditDrawerOpen(true)}>
-                        <Edit className="w-4 h-4 mr-2" />
+                        <Edit className="w-4 h-4 me-2" />
                         Edit Country
                       </DropdownMenuItem>
                       <DropdownMenuItem className="text-destructive">
-                        <Trash className="w-4 h-4 mr-2" />
+                        <Trash className="w-4 h-4 me-2" />
                         Delete
                       </DropdownMenuItem>
                     </DropdownMenuContent>
@@ -128,20 +128,20 @@ export function CountryDetailsComponent({ country, list }: CountryDetailsCompone
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                 <div>
                   <span className="text-muted-foreground">Full Name:</span>
-                  <span className="ml-2 font-medium">{country.name}</span>
+                  <span className="ms-2 font-medium">{country.name}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">ISO3 Code:</span>
-                  <span className="ml-2 font-medium font-mono">{country.iso3}</span>
+                  <span className="ms-2 font-medium font-mono">{country.iso3}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">Numeric Code:</span>
-                  <span className="ml-2 font-medium">{country.numCode}</span>
+                  <span className="ms-2 font-medium">{country.numCode}</span>
                 </div>
                 {country.region && (
                   <div>
                     <span className="text-muted-foreground">Region:</span>
-                    <Badge variant="secondary" className="ml-2">
+                    <Badge variant="secondary" className="ms-2">
                       {country.region.name} ({country.region.currency.code})
                     </Badge>
                   </div>

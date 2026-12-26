@@ -151,7 +151,7 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
             </div>
           </li>
           <li className="flex items-center space-x-2.5">
-            <div className="space-y-0.5 text-right">
+            <div className="space-y-0.5 text-end">
               <p className="text-sm text-muted-foreground">Open</p>
               <p className="font-semibold text-foreground">
                 {totalUnfulfilled}{" "}

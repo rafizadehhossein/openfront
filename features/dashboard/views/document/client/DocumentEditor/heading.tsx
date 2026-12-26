@@ -10,9 +10,9 @@ const headingSizes = {
 }
 
 const alignmentClassMap = {
-  start: 'text-left',
+  start: 'text-start',
   center: 'text-center',
-  end: 'text-right'
+  end: 'text-end'
 }
 
 export function HeadingElement({

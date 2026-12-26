@@ -428,7 +428,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                 onClick={prepareCreateDialog}
                 disabled={isCreating}
               >
-                <Check className="mr-1.5 size-3.5" />
+                <Check className="me-1.5 size-3.5" />
                 {isCreating ? 'Creating...' : `Create ${list.singular}`}
               </Button>
             }
@@ -506,7 +506,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                     <button
                       type="button"
                       onClick={() => setVariantMode('default')}
-                      className={`rounded-xl border p-4 text-left transition-all ${
+                      className={`rounded-xl border p-4 text-start transition-all ${
                         variantMode === 'default'
                           ? 'border-indigo-500 bg-indigo-500/5 ring-1 ring-indigo-500/20 shadow-sm'
                           : 'border-border bg-background hover:bg-muted/50 hover:border-border/80'
@@ -521,7 +521,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                     <button
                       type="button"
                       onClick={() => setVariantMode('multiple')}
-                      className={`rounded-xl border p-4 text-left transition-all ${
+                      className={`rounded-xl border p-4 text-start transition-all ${
                         variantMode === 'multiple'
                           ? 'border-indigo-500 bg-indigo-500/5 ring-1 ring-indigo-500/20 shadow-sm'
                           : 'border-border bg-background hover:bg-muted/50 hover:border-border/80'
@@ -641,7 +641,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                                   <div className="space-y-2">
                                     <Label className="text-xs text-muted-foreground">Price</Label>
                                     <div className="relative rounded-lg bg-background ring-1 ring-foreground/5 transition-[box-shadow] focus-within:ring-2 focus-within:ring-indigo-500/20 dark:ring-white/10 dark:focus-within:ring-indigo-500/30">
-                                      <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-sm font-medium text-muted-foreground">
+                                      <div className="pointer-events-none absolute inset-y-0 start-0 flex items-center ps-3 text-sm font-medium text-muted-foreground">
                                         {currencySymbol}
                                       </div>
                                       <Input
@@ -651,9 +651,9 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                                         value={price.amount}
                                         onChange={(e) => updateDefaultVariantPrice(index, 'amount', e.target.value, price.currencyCode)}
                                         placeholder={isNoDivisionCurrency ? '0' : '0.00'}
-                                        className="h-11 border-0 bg-transparent pl-9 pr-16 text-sm tabular-nums shadow-none focus-visible:border-transparent focus-visible:ring-0"
+                                        className="h-11 border-0 bg-transparent ps-9 pe-16 text-sm tabular-nums shadow-none focus-visible:border-transparent focus-visible:ring-0"
                                       />
-                                      <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+                                      <div className="pointer-events-none absolute inset-y-0 end-0 flex items-center pe-3">
                                         <span className="rounded-md bg-gradient-to-b from-muted to-muted/70 px-2 py-1 text-[11px] font-medium text-muted-foreground ring-1 ring-foreground/5 dark:from-muted/70 dark:to-muted/30 dark:ring-white/10">
                                           {price.currencyCode}
                                         </span>
@@ -664,7 +664,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                                   <div className="space-y-2">
                                     <Label className="text-xs text-muted-foreground">Compare-at price</Label>
                                     <div className="relative rounded-lg bg-background ring-1 ring-foreground/5 transition-[box-shadow] focus-within:ring-2 focus-within:ring-indigo-500/20 dark:ring-white/10 dark:focus-within:ring-indigo-500/30">
-                                      <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-sm font-medium text-muted-foreground">
+                                      <div className="pointer-events-none absolute inset-y-0 start-0 flex items-center ps-3 text-sm font-medium text-muted-foreground">
                                         {currencySymbol}
                                       </div>
                                       <Input
@@ -674,9 +674,9 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
                                         value={price.compareAmount}
                                         onChange={(e) => updateDefaultVariantPrice(index, 'compareAmount', e.target.value, price.currencyCode)}
                                         placeholder="Optional"
-                                        className="h-11 border-0 bg-transparent pl-9 pr-16 text-sm tabular-nums shadow-none focus-visible:border-transparent focus-visible:ring-0"
+                                        className="h-11 border-0 bg-transparent ps-9 pe-16 text-sm tabular-nums shadow-none focus-visible:border-transparent focus-visible:ring-0"
                                       />
-                                      <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+                                      <div className="pointer-events-none absolute inset-y-0 end-0 flex items-center pe-3">
                                         <span className="rounded-md bg-gradient-to-b from-muted to-muted/70 px-2 py-1 text-[11px] font-medium text-muted-foreground ring-1 ring-foreground/5 dark:from-muted/70 dark:to-muted/30 dark:ring-white/10">
                                           {price.currencyCode}
                                         </span>
@@ -877,7 +877,7 @@ export function ProductCreatePageClient({ listKey, list }: ProductCreatePageClie
               Cancel
             </Button>
             <Button type="button" onClick={handleSave} disabled={isCreating}>
-              <Check className="mr-1.5 size-3.5" />
+              <Check className="me-1.5 size-3.5" />
               {isCreating ? 'Creating…' : 'Create'}
             </Button>
           </DialogFooter>

@@ -240,7 +240,7 @@ function FieldGroup(props: {
             </div>
           </div>
         </summary>
-        <div className="flex min-w-0 ml-[2.25rem] mt-2">
+        <div className="flex min-w-0 ms-[2.25rem] mt-2">
           {divider}
           <div className="w-full min-w-0">
             <div className="space-y-4">{props.children}</div>

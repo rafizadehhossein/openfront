@@ -129,7 +129,7 @@ export function CustomerSearchCombobox({
           >
             <span className={cn("truncate", !selectedCustomer && "text-muted-foreground")}>
               {selectedCustomer ? (
-                <div className="flex items-center gap-2 text-left">
+                <div className="flex items-center gap-2 text-start">
                   <div className="flex flex-col gap-1">
                     <span className="font-medium">
                       {selectedCustomer.firstName} {selectedCustomer.lastName}

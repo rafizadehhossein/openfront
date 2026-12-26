@@ -134,7 +134,7 @@ export const ToolbarButton = forwardRef<HTMLButtonElement, { isDisabled?: boolea
           'h-8',
           groupDirection === 'row'
             ? 'w-8 justify-center' // Icon buttons in toolbar
-            : 'w-full justify-start text-left', // Menu items in dropdowns
+            : 'w-full justify-start text-start', // Menu items in dropdowns
           className
         )}
         {...props}
@@ -147,7 +147,7 @@ ToolbarButton.displayName = 'ToolbarButton'
 
 export function KeyboardInTooltip({ children }: { children: ReactNode }) {
   return (
-    <kbd className="ml-auto px-1 py-0 text-xs font-sans font-medium bg-muted text-foreground/80 rounded">
+    <kbd className="ms-auto px-1 py-0 text-xs font-sans font-medium bg-muted text-foreground/80 rounded">
       {children}
     </kbd>
   )
@@ -327,7 +327,7 @@ function HeadingMenu({ headingLevels }: { headingLevels: DocumentFeatures['forma
                   setShowMenu((v) => !v)
                 }}
               >
-                <span className="flex-1 text-left">{buttonLabel}</span>
+                <span className="flex-1 text-start">{buttonLabel}</span>
                 <ChevronDown size={16} />
               </ToolbarButton>
             </PopoverTrigger>

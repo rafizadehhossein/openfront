@@ -52,7 +52,7 @@ export default function TransferRequestForm() {
         </form>
       </div>
       {!state.success && state.error && (
-        <p className="text-sm font-normal text-destructive text-right">
+        <p className="text-sm font-normal text-destructive text-end">
           {state.error}
         </p>
       )}

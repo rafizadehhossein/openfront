@@ -45,7 +45,7 @@ export function ClaimDetailsComponent({
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[80px]">
             <div className="flex items-start gap-4">
               {/* Claim Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/claims/${claim.id}`}
@@ -106,12 +106,12 @@ export function ClaimDetailsComponent({
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                   <div>
                     <span className="text-muted-foreground">ID:</span>
-                    <span className="ml-2 font-medium">{claim.id}</span>
+                    <span className="ms-2 font-medium">{claim.id}</span>
                   </div>
                   {claim.updatedAt && (
                     <div>
                       <span className="text-muted-foreground">Updated:</span>
-                      <span className="ml-2 font-medium">
+                      <span className="ms-2 font-medium">
                         <ViewerTime value={claim.updatedAt} style="date" />
                       </span>
                     </div>

@@ -101,7 +101,7 @@ const PaymentProviderEnvDisplay: React.FC<PaymentProviderEnvDisplayProps> = ({
       <TooltipProvider>
         <Tooltip>
           <TooltipTrigger asChild>
-            <Eye className="ml-2 h-3 w-3 cursor-help text-red-500" />
+            <Eye className="ms-2 h-3 w-3 cursor-help text-red-500" />
           </TooltipTrigger>
           <TooltipContent
             side="bottom"
@@ -120,7 +120,7 @@ const PaymentProviderEnvDisplay: React.FC<PaymentProviderEnvDisplayProps> = ({
     <TooltipProvider>
       <Tooltip>
         <TooltipTrigger asChild>
-          <InfoIcon className="ml-2 h-3 w-3 cursor-help text-red-500" />
+          <InfoIcon className="ms-2 h-3 w-3 cursor-help text-red-500" />
         </TooltipTrigger>
         <TooltipContent
           side="bottom"
@@ -322,19 +322,19 @@ const OnboardingDialog: React.FC<OnboardingDialogProps> = ({
                         </SelectTrigger>
                         <SelectContent>
                           <SelectItem value="minimal">
-                            <div className="flex flex-col items-start text-left">
+                            <div className="flex flex-col items-start text-start">
                               <span className="font-medium">Basic Setup</span>
                               <span className="text-xs text-muted-foreground">One region, one payment method, minimal products</span>
                             </div>
                           </SelectItem>
                           <SelectItem value="full">
-                            <div className="flex flex-col items-start text-left">
+                            <div className="flex flex-col items-start text-start">
                               <span className="font-medium">Complete Setup</span>
                               <span className="text-xs text-muted-foreground">Multiple regions, payment methods, and products</span>
                             </div>
                           </SelectItem>
                           <SelectItem value="custom">
-                            <div className="flex flex-col items-start text-left">
+                            <div className="flex flex-col items-start text-start">
                               <span className="font-medium">Custom Setup</span>
                               <span className="text-xs text-muted-foreground">Copy JSON templates to create your own setup</span>
                             </div>
@@ -511,7 +511,7 @@ const OnboardingDialog: React.FC<OnboardingDialogProps> = ({
                     <Button asChild className="w-full sm:w-auto">
                       <a href="/" target="_blank" rel="noopener noreferrer">
                         View your storefront
-                        <ArrowUpRight className="ml-1.5 h-4 w-4" />
+                        <ArrowUpRight className="ms-1.5 h-4 w-4" />
                       </a>
                     </Button>
                   </div>
@@ -529,7 +529,7 @@ const OnboardingDialog: React.FC<OnboardingDialogProps> = ({
                     </DialogClose>
                     {isLoading ? (
                       <Button disabled className="w-full sm:w-auto">
-                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                        <Loader2 className="me-2 h-4 w-4 animate-spin" />
                         Creating...
                       </Button>
                     ) : (
@@ -599,7 +599,7 @@ const OnboardingDialog: React.FC<OnboardingDialogProps> = ({
                 <Button asChild className="flex-1">
                   <a href="/" target="_blank" rel="noopener noreferrer">
                     View your storefront
-                    <ArrowUpRight className="ml-1.5 h-4 w-4" />
+                    <ArrowUpRight className="ms-1.5 h-4 w-4" />
                   </a>
                 </Button>
               </div>
@@ -617,7 +617,7 @@ const OnboardingDialog: React.FC<OnboardingDialogProps> = ({
                 </DialogClose>
                 {isLoading ? (
                   <Button disabled className="flex-1">
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                    <Loader2 className="me-2 h-4 w-4 animate-spin" />
                     Creating...
                   </Button>
                 ) : (

@@ -456,14 +456,14 @@ export function MiniStorefront({
                   <Input
                     type="search"
                     placeholder="Search products..."
-                    className="pl-8"
+                    className="ps-8"
                     value={searchTerm}
                     onChange={(e) => handleSearchChange(e.target.value)}
                   />
                 </div>
 
                 <ScrollArea className="h-[250px]">
-                  <div className="space-y-2 pr-4">
+                  <div className="space-y-2 pe-4">
                     {filteredProducts.length === 0 ? (
                       <div className="flex items-center justify-center h-[200px] text-muted-foreground">
                         <div className="text-center">
@@ -516,7 +516,7 @@ export function MiniStorefront({
               </div>
 
               {/* Variant selection column */}
-              <div className="flex-1 border-l pl-4">
+              <div className="flex-1 border-l ps-4">
                 {selectedProduct ? (
                   <div className="space-y-4">
                     <div>
@@ -531,7 +531,7 @@ export function MiniStorefront({
                     <div className="space-y-3">
                       <h4 className="text-sm font-medium">Select Variant</h4>
                       <ScrollArea className="h-[180px]">
-                        <div className="space-y-2 pr-4">
+                        <div className="space-y-2 pe-4">
                           {selectedProduct.productVariants?.map((variant: any) => (
                             <div
                               key={variant.id}
@@ -552,7 +552,7 @@ export function MiniStorefront({
                                     SKU: {variant.sku || "N/A"}
                                   </p>
                                 </div>
-                                <div className="text-right">
+                                <div className="text-end">
                                   <p className="text-sm font-medium">
                                     ${((variant.prices?.[0]?.calculatedPrice?.calculatedAmount || variant.prices?.[0]?.amount) / 100).toFixed(2)}
                                   </p>
@@ -572,7 +572,7 @@ export function MiniStorefront({
                       disabled={!selectedVariant}
                       onClick={handleAddToCart}
                     >
-                      <Plus className="mr-2 h-4 w-4" />
+                      <Plus className="me-2 h-4 w-4" />
                       Add to Cart
                     </Button>
                   </div>
@@ -712,7 +712,7 @@ export function MiniStorefront({
             >
               {isPending ? (
                 <>
-                  <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                  <Loader2 className="me-2 h-4 w-4 animate-spin" />
                   Saving...
                 </>
               ) : (
@@ -753,7 +753,7 @@ export function MiniStorefront({
             >
               {isPending ? (
                 <>
-                  <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                  <Loader2 className="me-2 h-4 w-4 animate-spin" />
                   Saving...
                 </>
               ) : (
@@ -789,7 +789,7 @@ export function MiniStorefront({
             >
               {isPending ? (
                 <>
-                  <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                  <Loader2 className="me-2 h-4 w-4 animate-spin" />
                   Processing...
                 </>
               ) : (
@@ -846,7 +846,7 @@ export function MiniStorefront({
             >
               {isPending ? (
                 <>
-                  <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                  <Loader2 className="me-2 h-4 w-4 animate-spin" />
                   Creating Order...
                 </>
               ) : (
@@ -870,7 +870,7 @@ export function MiniStorefront({
   return (
     <>
       <Button onClick={() => setOpen(true)} size="sm">
-        <Package className="mr-2 h-4 w-4" />
+        <Package className="me-2 h-4 w-4" />
         Create Order
       </Button>
 

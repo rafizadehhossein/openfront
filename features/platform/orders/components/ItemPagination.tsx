@@ -51,7 +51,7 @@ export const ItemPagination = ({
       <button
         onClick={() => handlePageChange(currentPage - 1)}
         disabled={currentPage === 1}
-        className={`border-0 h-full flex border-r items-center gap-1.5 pr-1.5 pl-1.5 uppercase text-xs p-[.15rem] font-medium focus:z-10 focus:ring-2 disabled:opacity-50 disabled:pointer-events-none ${colorClasses}`}
+        className={`border-0 h-full flex border-r items-center gap-1.5 pe-1.5 ps-1.5 uppercase text-xs p-[.15rem] font-medium focus:z-10 focus:ring-2 disabled:opacity-50 disabled:pointer-events-none ${colorClasses}`}
       >
         <ArrowLeft className="w-4 h-4" />
       </button>
@@ -74,14 +74,14 @@ export const ItemPagination = ({
             }
           }}
         />
-        <span className="mr-1.5 text-zinc-500 dark:text-zinc-400">
+        <span className="me-1.5 text-zinc-500 dark:text-zinc-400">
           / {totalPages}
         </span>
       </div>
       <button
         onClick={() => handlePageChange(currentPage + 1)}
         disabled={currentPage === totalPages}
-        className={`border-0 h-full flex border-l items-center gap-1.5 pr-1.5 pl-1.5 uppercase text-xs p-[.15rem] font-medium focus:z-10 focus:ring-2 disabled:opacity-50 disabled:pointer-events-none ${colorClasses}`}
+        className={`border-0 h-full flex border-l items-center gap-1.5 pe-1.5 ps-1.5 uppercase text-xs p-[.15rem] font-medium focus:z-10 focus:ring-2 disabled:opacity-50 disabled:pointer-events-none ${colorClasses}`}
       >
         <ArrowRight className="w-4 h-4" />
       </button>
@@ -94,7 +94,7 @@ export const ItemPaginationStats = ({ currentPage, totalItems, itemsPerPage }: I
   const end = Math.min(currentPage * itemsPerPage, totalItems);
 
   return (
-    <div className="text-xs/3 text-muted-foreground pl-0.5 mb-3">
+    <div className="text-xs/3 text-muted-foreground ps-0.5 mb-3">
       Showing {start} - {end} of {totalItems} items
     </div>
   );

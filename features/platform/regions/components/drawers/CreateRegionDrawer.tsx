@@ -133,7 +133,7 @@ export function CreateRegionDrawer({ open, onClose, mode }: CreateRegionDrawerPr
                 disabled={isLoading || !formData.name || !formData.code}
                 className="flex-1"
               >
-                {isLoading && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
+                {isLoading && <Loader2 className="w-4 h-4 me-2 animate-spin" />}
                 Create Region
               </Button>
             </div>

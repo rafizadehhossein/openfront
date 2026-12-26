@@ -175,7 +175,7 @@ function PendingVariantCard({
       color="zinc"
       className="uppercase rounded-md border text-[.65rem] py-[.0625rem] px-1.5 font-medium"
     >
-      <span className="opacity-80 mr-1">{ov.option}:</span>
+      <span className="opacity-80 me-1">{ov.option}:</span>
       {ov.label}
     </Badge>
   ),
@@ -279,7 +279,7 @@ function PendingVariantCard({
                               size="sm"
                               className="h-6 cursor-pointer flex items-center gap-1 px-2 rounded-md text-xs hover:bg-accent border-dashed"
                             >
-                              <span className="uppercase font-bold text-[0.6rem] text-muted-foreground mr-0.5">
+                              <span className="uppercase font-bold text-[0.6rem] text-muted-foreground me-0.5">
                                 {region.currency.code}
                               </span>
                               <span>
@@ -289,7 +289,7 @@ function PendingVariantCard({
                                   region.currency.code
                                 )}
                                 {existingPrice.compareAmount && (
-                                  <span className="ml-1 line-through opacity-70">
+                                  <span className="ms-1 line-through opacity-70">
                                     {formatPrice(
                                       existingPrice.compareAmount,
                                       region.locale || "en-US",
@@ -332,7 +332,7 @@ function PendingVariantCard({
                             size="sm"
                             className="h-6 gap-1 uppercase tracking-wide border border-dashed px-2 rounded-md text-xs"
                           >
-                            <span className="uppercase font-bold text-[0.6rem] text-muted-foreground mr-0.5">
+                            <span className="uppercase font-bold text-[0.6rem] text-muted-foreground me-0.5">
                               {region.currency.code}
                             </span>
                             {region.currency.symbol} ADD
@@ -644,7 +644,7 @@ export function VariantDriftCard({
                                 color="zinc"
                                 className="uppercase rounded-md border text-[.65rem] py-[.0625rem] px-1.5 font-medium"
                               >
-                                <span className="opacity-80 mr-1">
+                                <span className="opacity-80 me-1">
                                   {ov.productOption.title}:
                                 </span>
                                 {ov.value}

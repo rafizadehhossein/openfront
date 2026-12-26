@@ -322,7 +322,7 @@ export function BusinessAccountRequestDetailsComponent({
                   className="bg-green-600 hover:bg-green-700"
                   disabled={isSubmitting}
                 >
-                  <CheckCircle className="h-4 w-4 mr-1" />
+                  <CheckCircle className="h-4 w-4 me-1" />
                   Approve Request
                 </Button>
                 <Button 
@@ -330,7 +330,7 @@ export function BusinessAccountRequestDetailsComponent({
                   onClick={() => handleReviewSubmit('rejected')}
                   disabled={isSubmitting}
                 >
-                  <XCircle className="h-4 w-4 mr-1" />
+                  <XCircle className="h-4 w-4 me-1" />
                   Reject Request
                 </Button>
               </div>

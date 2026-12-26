@@ -238,7 +238,7 @@ export function ListTable({
           <table className="w-full border-collapse min-w-full">
             <thead className="sticky top-0 bg-background border-b">
               <tr>
-                <th className="w-[64px] pl-6 bg-background text-left font-normal">
+                <th className="w-[64px] ps-6 bg-background text-start font-normal">
                   <Checkbox
                     checked={selectedItemsState.selectedItems.size === data.items.length}
                     onCheckedChange={(checked) => {
@@ -267,7 +267,7 @@ export function ListTable({
                     <th
                       key={fieldKey}
                       className={cn(
-                        "whitespace-nowrap px-5 bg-background text-left",
+                        "whitespace-nowrap px-5 bg-background text-start",
                         fieldKey === sortField
                           ? "text-gray-900 dark:text-gray-50"
                           : "text-gray-700 dark:text-gray-300",
@@ -308,7 +308,7 @@ export function ListTable({
                     </th>
                   );
                 })}
-                <th className="whitespace-nowrap py-3 px-5 text-sm font-medium text-gray-700 dark:text-gray-300 bg-background text-left">
+                <th className="whitespace-nowrap py-3 px-5 text-sm font-medium text-gray-700 dark:text-gray-300 bg-background text-start">
                   Actions
                 </th>
               </tr>
@@ -323,7 +323,7 @@ export function ListTable({
                   )}
                   style={{ userSelect: 'text' }}
                 >
-                  <td className="relative w-[64px] pl-6 py-3">
+                  <td className="relative w-[64px] ps-6 py-3">
                     {selectedItemsState.selectedItems.has(item.id) && (
                       <div className="absolute inset-y-0 left-0 w-0.5 bg-blue-500 dark:bg-blue-500" />
                     )}

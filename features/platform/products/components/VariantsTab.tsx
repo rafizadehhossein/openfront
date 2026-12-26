@@ -637,7 +637,7 @@ export function VariantsTab({ product: initialProduct }: VariantsTab2Props) {
           >
             <div className="flex items-center gap-1">
               <span className="inline-flex items-center gap-x-1 rounded-lg bg-rose-50 px-2 py-0.5 text-xs font-semibold text-rose-700 ring-1 ring-inset ring-rose-600/20 dark:bg-rose-500/30 dark:text-rose-300 dark:ring-rose-400/20">
-                <ChevronDown className="-ml-0.5 size-3" aria-hidden={true} />
+                <ChevronDown className="-ms-0.5 size-3" aria-hidden={true} />
                 {variantsToDelete.length}
               </span>
               <Badge
@@ -648,7 +648,7 @@ export function VariantsTab({ product: initialProduct }: VariantsTab2Props) {
               </Badge>
               <span className="inline-flex items-center gap-x-1 rounded-lg bg-emerald-50 px-2 py-0.5 text-xs font-semibold text-emerald-800 ring-1 ring-inset ring-emerald-600/30 dark:bg-emerald-400/20 dark:text-emerald-500 dark:ring-emerald-400/20">
                 {variantsToCreate.length}
-                <ChevronUp className="-ml-0.5 size-3" aria-hidden={true} />
+                <ChevronUp className="-ms-0.5 size-3" aria-hidden={true} />
               </span>
             </div>
             Changes
@@ -692,7 +692,7 @@ export function VariantsTab({ product: initialProduct }: VariantsTab2Props) {
                     >
                       <span className="opacity-80">{option}:</span>
                       {value}
-                      <X className="h-3 w-3 ml-1" />
+                      <X className="h-3 w-3 ms-1" />
                     </Badge>
                   );
                 })}

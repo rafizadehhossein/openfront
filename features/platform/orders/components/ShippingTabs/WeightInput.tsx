@@ -88,7 +88,7 @@ export function WeightInput({ weight, setWeight }: WeightInputProps) {
             onChange={(e) => handleValueChange(e.target.value)}
             className="w-14 bg-background px-1 py-2 text-center tabular-nums text-foreground focus:outline-none border-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
           />
-          <span className="pr-2 text-muted-foreground">{localWeight.unit}</span>
+          <span className="pe-2 text-muted-foreground">{localWeight.unit}</span>
 
           <div className="flex h-[calc(100%+2px)] flex-col">
             <Button

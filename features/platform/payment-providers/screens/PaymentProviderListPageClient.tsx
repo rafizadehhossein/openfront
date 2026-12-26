@@ -223,7 +223,7 @@ export function PaymentProviderListPageClient({
               size="icon"
               className="lg:px-4 lg:py-2 lg:w-auto rounded-lg"
             >
-              <Plus className="size-4 lg:mr-2" />
+              <Plus className="size-4 lg:me-2" />
               <span className="sr-only lg:not-sr-only lg:whitespace-nowrap">
                 Create Payment Provider
               </span>

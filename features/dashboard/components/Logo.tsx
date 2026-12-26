@@ -29,7 +29,7 @@ export const Logo = ({
     <div
       className={cn(
         className,
-        "flex items-center text-left",
+        "flex items-center text-start",
         isSidebar ? "gap-1.5" : "gap-3",
       )}
     >

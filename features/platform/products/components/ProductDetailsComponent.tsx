@@ -101,7 +101,7 @@ export function ProductDetailsComponent({
               </div>
 
               {/* Product Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/products/${product.id}`}

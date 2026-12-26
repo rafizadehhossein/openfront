@@ -258,7 +258,7 @@ export function Pagination({
           </Button>
 
           {/* Page Navigation */}
-          <div className="flex items-center gap-x-1 rounded-md bg-background py-1.5 sm:py-2 pr-2 pl-1 font-semibold dark:text-zinc-50 ring-1 ring-inset dark:ring-input ring-zinc-300 h-8 sm:h-9">
+          <div className="flex items-center gap-x-1 rounded-md bg-background py-1.5 sm:py-2 pe-2 ps-1 font-semibold dark:text-zinc-50 ring-1 ring-inset dark:ring-input ring-zinc-300 h-8 sm:h-9">
             <div className="flex items-center gap-x-1.5 px-2">
               <input
                 className="w-5 sm:w-6 bg-transparent border-0 p-0 text-center text-xs sm:text-sm font-semibold focus:ring-0 h-full"
@@ -294,7 +294,7 @@ export function Pagination({
                 <span className="text-muted-foreground/70 uppercase tracking-wide hidden sm:inline">
                   per page
                 </span>
-                <ChevronDown className="h-3 w-3 sm:h-4 sm:w-4 ml-0.5 sm:ml-1 opacity-50" />
+                <ChevronDown className="h-3 w-3 sm:h-4 sm:w-4 ms-0.5 sm:ms-1 opacity-50" />
               </button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-[200px]">

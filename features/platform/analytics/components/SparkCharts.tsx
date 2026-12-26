@@ -105,7 +105,7 @@ export const StatCardWithSpark: React.FC<StatCardWithSparkProps> = ({
             {change}
           </p>
         </div>
-        <div className="ml-4">
+        <div className="ms-4">
           {sparkType === 'area' ? (
             <SparkAreaChart data={sparkData} color={color} />
           ) : (

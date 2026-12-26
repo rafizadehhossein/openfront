@@ -54,7 +54,7 @@ const Modal = ({
       <DialogContent
         data-testid={dataTestId}
         className={cn( 
-          "flex flex-col justify-start w-full transform p-5 text-left align-middle transition-all max-h-[75vh] h-fit",
+          "flex flex-col justify-start w-full transform p-5 text-start align-middle transition-all max-h-[75vh] h-fit",
           {
             "max-w-md": size === "small",
             "max-w-xl": size === "medium",
@@ -76,7 +76,7 @@ const Title: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
     <DialogHeader className="flex flex-row items-center justify-between pb-4">
       <DialogTitle className="text-base font-semibold">{children}</DialogTitle> 
-      <button onClick={close} data-testid="close-modal-button" className="ml-auto">
+      <button onClick={close} data-testid="close-modal-button" className="ms-auto">
         <X size={20} />
       </button>
     </DialogHeader>

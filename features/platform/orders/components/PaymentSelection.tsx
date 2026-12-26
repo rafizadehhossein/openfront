@@ -179,7 +179,7 @@ export function PaymentSelection({
             size="lg"
             variant="outline"
           >
-            {isSelectingPayment && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+            {isSelectingPayment && <Loader2 className="h-4 w-4 me-2 animate-spin" />}
             {getSelectButtonText()}
           </Button>
         )}
@@ -232,7 +232,7 @@ export function PaymentSelection({
 
             {sendEmailLink && (
               <div className="text-xs text-muted-foreground bg-blue-50 p-3 rounded-md border border-blue-200">
-                <Mail className="h-4 w-4 inline mr-2" />
+                <Mail className="h-4 w-4 inline me-2" />
                 A payment link will be sent to the customer's email. They can complete the order at their convenience.
               </div>
             )}
@@ -244,7 +244,7 @@ export function PaymentSelection({
               className="w-full"
               size="lg"
             >
-              {isPlacingOrder && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+              {isPlacingOrder && <Loader2 className="h-4 w-4 me-2 animate-spin" />}
               {getPlaceOrderButtonText()}
             </Button>
           </>

@@ -88,7 +88,7 @@ export function DateRangePicker({ onDateChange, defaultValue }: DateRangePickerP
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
         <Button variant="outline" className="justify-start">
-          <CalendarIcon className="mr-2 h-4 w-4" />
+          <CalendarIcon className="me-2 h-4 w-4" />
           {formatDateRange(date)}
         </Button>
       </PopoverTrigger>

@@ -259,7 +259,7 @@ After I tell you what to change, modify the JSON and provide the complete update
           <p className="text-sm text-muted-foreground">
             The AI will ask you questions about your business such as:
           </p>
-          <ul className="text-sm text-muted-foreground space-y-1 ml-4">
+          <ul className="text-sm text-muted-foreground space-y-1 ms-4">
             <li>• What products do you want to sell?</li>
             <li>• Which regions/countries do you want to target?</li>
             <li>• What product categories do you need?</li>
@@ -343,7 +343,7 @@ After I tell you what to change, modify the JSON and provide the complete update
             }}
             className="h-8 px-2"
           >
-            <ArrowLeft className="h-4 w-4 mr-1" />
+            <ArrowLeft className="h-4 w-4 me-1" />
             Back to Custom Setup
           </Button>
         </div>
@@ -378,7 +378,7 @@ After I tell you what to change, modify the JSON and provide the complete update
             </div>
 
             {/* Section items */}
-            <div className="pl-9">
+            <div className="ps-9">
               <div className="pb-6">
                 <p className="text-xs text-muted-foreground mb-3">
                   {step.description}

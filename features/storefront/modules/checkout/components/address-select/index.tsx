@@ -105,7 +105,7 @@ const AddressSelect = ({
       >
         <SelectTrigger
           id={id}
-          className="bg-muted/40 h-auto ps-3 text-left [&>span]:flex [&>span]:items-center [&>span]:gap-2"
+          className="bg-muted/40 h-auto ps-3 text-start [&>span]:flex [&>span]:items-center [&>span]:gap-2"
         >
           <SelectValue
             placeholder="Choose an address"

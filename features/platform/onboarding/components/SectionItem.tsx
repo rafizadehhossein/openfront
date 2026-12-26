@@ -46,11 +46,11 @@ export const SectionItem: React.FC<SectionItemProps> = ({
     switch (status) {
       case 'completed':
         return (
-          <CircleCheck className="mr-1.5 h-3.5 w-3.5 fill-blue-500 text-background" />
+          <CircleCheck className="me-1.5 h-3.5 w-3.5 fill-blue-500 text-background" />
         );
       case 'loading':
         return (
-          <RiLoader4Line className="mr-1.5 h-3.5 w-3.5 animate-spin text-blue-500" />
+          <RiLoader4Line className="me-1.5 h-3.5 w-3.5 animate-spin text-blue-500" />
         );
       case 'error':
         return (
@@ -58,7 +58,7 @@ export const SectionItem: React.FC<SectionItemProps> = ({
             <Tooltip>
               <TooltipTrigger asChild>
                 <div className="cursor-help">
-                  <AlertCircle className="mr-1.5 h-3.5 w-3.5 text-red-500" />
+                  <AlertCircle className="me-1.5 h-3.5 w-3.5 text-red-500" />
                 </div>
               </TooltipTrigger>
               <TooltipContent
@@ -69,11 +69,11 @@ export const SectionItem: React.FC<SectionItemProps> = ({
                 <div className="font-medium text-sm mb-2 text-red-600 dark:text-red-400">
                   Failed to create {item}
                 </div>
-                <div className="text-sm text-left mb-3">
+                <div className="text-sm text-start mb-3">
                   This item already exists or conflicts with existing data in
                   your installation.
                 </div>
-                <div className="font-mono text-xs text-left whitespace-pre-wrap break-words max-h-[150px] overflow-y-auto text-muted-foreground border-t pt-3 mt-1">
+                <div className="font-mono text-xs text-start whitespace-pre-wrap break-words max-h-[150px] overflow-y-auto text-muted-foreground border-t pt-3 mt-1">
                   <span className="font-semibold block mb-1">
                     Error details:
                   </span>
@@ -99,7 +99,7 @@ export const SectionItem: React.FC<SectionItemProps> = ({
           <Tooltip>
             <TooltipTrigger asChild>
               <Info
-                className={`ml-2 h-3 w-3 cursor-help ${
+                className={`ms-2 h-3 w-3 cursor-help ${
                   step === 'done' ? 'text-red-500' : 'text-blue-500'
                 }`}
                 aria-hidden={true}

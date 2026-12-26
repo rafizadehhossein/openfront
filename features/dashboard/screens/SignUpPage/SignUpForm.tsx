@@ -65,7 +65,7 @@ export function SignUpForm() {
           Already have an account?
           <Link
             href="/dashboard/signin"
-            className="ml-1 font-medium text-primary hover:text-primary/90 dark:text-primary hover:dark:text-primary/90"
+            className="ms-1 font-medium text-primary hover:text-primary/90 dark:text-primary hover:dark:text-primary/90"
           >
             Sign in
           </Link>
@@ -104,14 +104,14 @@ export function SignUpForm() {
                 name="password"
                 autoComplete="new-password"
                 placeholder="••••••••"
-                className="pr-10 bg-muted/40"
+                className="pe-10 bg-muted/40"
 
                 required
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-500"
+                className="absolute inset-y-0 end-0 flex items-center pe-3 text-gray-400 hover:text-gray-500"
               >
                 {showPassword ? (
                   <EyeOff className="h-4 w-4" aria-hidden="true" />

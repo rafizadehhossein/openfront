@@ -77,7 +77,7 @@ const Item = ({ item, region, type = "full" }: CartItemProps) => {
 
   return (
     <TableRow className="w-full">
-      <TableCell className="!pl-0 p-4 w-24">
+      <TableCell className="!ps-0 p-4 w-24">
         <LocalizedClientLink
           href={`/products/${handle}`}
           className={cn("flex", {
@@ -92,7 +92,7 @@ const Item = ({ item, region, type = "full" }: CartItemProps) => {
         </LocalizedClientLink>
       </TableCell>
 
-      <TableCell className="text-left">
+      <TableCell className="text-start">
         <p className="text-base font-semibold">
           {item.title}
         </p>
@@ -117,9 +117,9 @@ const Item = ({ item, region, type = "full" }: CartItemProps) => {
         </TableCell>
       )}
 
-      <TableCell className="!pr-0">
+      <TableCell className="!pe-0">
         <span
-          className={cn("!pr-0", {
+          className={cn("!pe-0", {
             "flex flex-col items-end h-full justify-center": type === "preview",
           })}
         >

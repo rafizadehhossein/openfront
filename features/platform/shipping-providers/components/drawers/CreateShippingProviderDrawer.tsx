@@ -206,7 +206,7 @@ export function CreateShippingProviderDrawer({
                         )}
                       >
                         <span className={cn(
-                          "truncate text-left",
+                          "truncate text-start",
                           !selectedProvider && "text-muted-foreground"
                         )}>
                           {selectedProvider ? providerOptions.find(p => p.value === selectedProvider)?.label : "Select shipping method"}
@@ -238,7 +238,7 @@ export function CreateShippingProviderDrawer({
                                 <CheckIcon
                                   size={16}
                                   className={cn(
-                                    "mr-2",
+                                    "me-2",
                                     selectedProvider === provider.value ? "opacity-100" : "opacity-0"
                                   )}
                                 />
@@ -331,7 +331,7 @@ export function CreateShippingProviderDrawer({
               >
                 {loading ? (
                   <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                    <Loader2 className="me-2 h-4 w-4 animate-spin" />
                     Creating...
                   </>
                 ) : (

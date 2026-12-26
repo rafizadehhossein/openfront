@@ -164,7 +164,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
                         variant="ghost"
                         size="icon"
                         onClick={() => removeDiscountCode(discount.code)}
-                        className="-mr-2"
+                        className="-me-2"
                       >
                         <X size={14} />
                         <span className="sr-only">Remove discount code</span>

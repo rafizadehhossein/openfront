@@ -8,9 +8,9 @@ import { BlockquoteElement } from './blockquote'
 import { RelationshipElement } from './relationship'
 
 const alignmentClassMap = {
-  start: 'text-left',
+  start: 'text-start',
   center: 'text-center',
-  end: 'text-right'
+  end: 'text-end'
 }
 
 // some of the renderers read properties of the element
@@ -55,9 +55,9 @@ export const renderElement = (props: RenderElementProps) => {
           element={props.element} />
       )
     case 'ordered-list':
-      return <ol {...props.attributes} className="list-decimal pl-4">{props.children}</ol>
+      return <ol {...props.attributes} className="list-decimal ps-4">{props.children}</ol>
     case 'unordered-list':
-      return <ul {...props.attributes} className="list-disc pl-4">{props.children}</ul>
+      return <ul {...props.attributes} className="list-disc ps-4">{props.children}</ul>
     case 'list-item':
       return <li {...props.attributes}>{props.children}</li>
     case 'list-item-content':

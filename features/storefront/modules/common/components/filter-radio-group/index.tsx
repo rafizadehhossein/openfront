@@ -28,10 +28,10 @@ const FilterRadioGroup = ({
           <div
             key={i.value}
             className={cn(
-              "relative flex gap-2 rounded-md py-1.5 pr-3 text-sm transition cursor-pointer",
+              "relative flex gap-2 rounded-md py-1.5 pe-3 text-sm transition cursor-pointer",
               i.value === value
-                ? "pl-4 rounded bg-white text-blue-600 shadow ring-1 ring-gray-200 dark:bg-gray-900 dark:text-blue-500 dark:ring-gray-800"
-                : "pl-4 text-gray-700 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
+                ? "ps-4 rounded bg-white text-blue-600 shadow ring-1 ring-gray-200 dark:bg-gray-900 dark:text-blue-500 dark:ring-gray-800"
+                : "ps-4 text-gray-700 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50"
             )}
             onClick={() => handleChange(i.value)}
           >

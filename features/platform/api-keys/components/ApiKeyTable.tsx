@@ -266,7 +266,7 @@ export default function ApiKeyTable({ data }: ApiKeyTableProps) {
                   setEditDrawerOpen({ open: true, itemId: apiKey.id })
                 }}
               >
-                <EditIcon className="mr-2 h-4 w-4" />
+                <EditIcon className="me-2 h-4 w-4" />
                 Edit key
               </DropdownMenuItem>
               <DropdownMenuItem
@@ -276,7 +276,7 @@ export default function ApiKeyTable({ data }: ApiKeyTableProps) {
                 }}
                 disabled={apiKey.status === 'revoked'}
               >
-                <ShieldOffIcon className="mr-2 h-4 w-4" />
+                <ShieldOffIcon className="me-2 h-4 w-4" />
                 Revoke key
               </DropdownMenuItem>
               <DropdownMenuItem
@@ -286,7 +286,7 @@ export default function ApiKeyTable({ data }: ApiKeyTableProps) {
                 }}
                 className="text-destructive"
               >
-                <TrashIcon className="mr-2 h-4 w-4" />
+                <TrashIcon className="me-2 h-4 w-4" />
                 Delete key
               </DropdownMenuItem>
             </DropdownMenuContent>

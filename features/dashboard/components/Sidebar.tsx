@@ -179,7 +179,7 @@ export function Sidebar({ adminMeta, user, onOpenDialog }: SidebarProps) {
                     <SidebarMenuButton>
                       <platformItem.icon className="h-4 w-4" />
                       <span>{platformItem.title}</span>
-                      <ChevronRight className="ml-auto h-4 w-4 transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
+                      <ChevronRight className="ms-auto h-4 w-4 transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
                     </SidebarMenuButton>
                   </CollapsibleTrigger>
                   <CollapsibleContent>
@@ -255,7 +255,7 @@ export function Sidebar({ adminMeta, user, onOpenDialog }: SidebarProps) {
                             <Link href={link.href} onClick={handleClick}>
                               <span>{link.title}</span>
                               {isLinkActive(link.href) && (
-                                <div className="ml-auto h-2 w-2 rounded-full bg-blue-600" />
+                                <div className="ms-auto h-2 w-2 rounded-full bg-blue-600" />
                               )}
                             </Link>
                           </DropdownMenuItem>
@@ -283,7 +283,7 @@ export function Sidebar({ adminMeta, user, onOpenDialog }: SidebarProps) {
                   <SidebarMenuButton>
                     <Package className="h-4 w-4" />
                     <span>Models</span>
-                    <ChevronRight className="ml-auto h-4 w-4 transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
+                    <ChevronRight className="ms-auto h-4 w-4 transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
                   </SidebarMenuButton>
                 </CollapsibleTrigger>
                 <CollapsibleContent>
@@ -345,7 +345,7 @@ export function Sidebar({ adminMeta, user, onOpenDialog }: SidebarProps) {
                           <Link href={link.href} onClick={handleClick}>
                             <span>{link.title}</span>
                             {isLinkActive(link.href) && (
-                              <div className="ml-auto h-2 w-2 rounded-full bg-blue-600" />
+                              <div className="ms-auto h-2 w-2 rounded-full bg-blue-600" />
                             )}
                           </Link>
                         </DropdownMenuItem>

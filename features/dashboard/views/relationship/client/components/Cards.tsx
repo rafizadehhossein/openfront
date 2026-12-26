@@ -339,7 +339,7 @@ export function Cards({
                         {displayOptions.linkToItem && (
                           <Button size="sm" variant="ghost" asChild>
                             <Link href={`/${foreignList.path}/${id}`}>
-                              <ExternalLink className="h-3 w-3 mr-1" />
+                              <ExternalLink className="h-3 w-3 me-1" />
                               View {foreignList.singular} details
                             </Link>
                           </Button>
@@ -353,7 +353,7 @@ export function Cards({
                               onClick={() => handleRemoveItem(id)}
                               title="This item will not be deleted. It will only be removed from this field."
                             >
-                              <Trash2 className="h-3 w-3 mr-1" />
+                              <Trash2 className="h-3 w-3 me-1" />
                               Remove
                             </Button>
                           )}
@@ -364,7 +364,7 @@ export function Cards({
                             variant="outline"
                             onClick={() => handleEditItem(id)}
                           >
-                            <Edit className="h-3 w-3 mr-1" />
+                            <Edit className="h-3 w-3 me-1" />
                             Edit
                           </Button>
                         )}
@@ -446,7 +446,7 @@ export function Cards({
                   });
                 }}
               >
-                <Plus className="h-3 w-3 mr-1" />
+                <Plus className="h-3 w-3 me-1" />
                 Create {foreignList.singular}
               </Button>
             )}

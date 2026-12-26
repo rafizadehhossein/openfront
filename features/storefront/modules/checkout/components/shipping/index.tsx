@@ -196,7 +196,7 @@ const Shipping: React.FC<ShippingProps> = ({
               disabled={!selectedOption || isLoading}
               data-testid="submit-delivery-option-button"
             >
-              {isLoading && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />}
+              {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
               Continue to payment
             </Button>
           </div>

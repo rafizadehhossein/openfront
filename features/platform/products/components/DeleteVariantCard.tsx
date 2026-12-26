@@ -29,7 +29,7 @@ export function DeleteVariantCard({
       color="zinc"
       className="uppercase rounded-md border text-[.65rem] py-[.0625rem] px-1.5 font-medium"
     >
-      <span className="opacity-80 mr-1">{ov.option}:</span>
+      <span className="opacity-80 me-1">{ov.option}:</span>
       {ov.label}
     </Badge>
   ),
@@ -76,7 +76,7 @@ export function DeleteVariantCard({
                             key={region.code}
                             className="h-6 flex items-center gap-1 px-2 rounded-md text-xs border"
                           >
-                            <span className="uppercase font-bold text-[0.6rem] text-muted-foreground mr-0.5">
+                            <span className="uppercase font-bold text-[0.6rem] text-muted-foreground me-0.5">
                               {region.currency.code}
                             </span>
                             <span>

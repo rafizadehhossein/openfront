@@ -42,7 +42,7 @@ async function Ledger({ searchParams, refunds = false }: Props & { refunds?: boo
                 {refunds && <p className="break-words">{item.note || item.reason}</p>}
                 <p className="text-xs text-muted-foreground"><ViewerTime value={item.createdAt} style="datetime" /></p>
               </div>
-              <div className="space-y-1 sm:text-right"><p className="font-medium">{money(item.amount, currency)}</p>{!refunds && item.amountRefunded > 0 && <p className="text-muted-foreground">{money(item.amountRefunded, currency)} refunded or reserved</p>}</div>
+              <div className="space-y-1 sm:text-end"><p className="font-medium">{money(item.amount, currency)}</p>{!refunds && item.amountRefunded > 0 && <p className="text-muted-foreground">{money(item.amountRefunded, currency)} refunded or reserved</p>}</div>
             </article>
           })}
         </div>

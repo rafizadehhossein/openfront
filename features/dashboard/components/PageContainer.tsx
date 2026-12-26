@@ -36,8 +36,8 @@ export function PageContainer({ children, title, header, breadcrumbs }: PageCont
       {/* Header with breadcrumbs */}
       <header className="flex h-16 shrink-0 items-center justify-between gap-2 border-b">
         <div className="flex min-w-0 items-center gap-2 px-4">
-          <SidebarTrigger className="-ml-1" />
-          <Separator orientation="vertical" className="mr-2 h-4" />
+          <SidebarTrigger className="-ms-1" />
+          <Separator orientation="vertical" className="me-2 h-4" />
           
           {breadcrumbs && breadcrumbs.length > 0 && (
             <Breadcrumb>
@@ -61,7 +61,7 @@ export function PageContainer({ children, title, header, breadcrumbs }: PageCont
             </Breadcrumb>
           )}
         </div>
-        <AssistantHeaderButton className="mr-4" />
+        <AssistantHeaderButton className="me-4" />
       </header>
 
       {/* Page header section */}

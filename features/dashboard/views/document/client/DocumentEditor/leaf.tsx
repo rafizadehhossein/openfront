@@ -8,7 +8,7 @@ function Placeholder({ placeholder, children }: { placeholder: string; children:
     <span className="relative inline-block" style={{ width }}>
       <span
         contentEditable={false}
-        className="absolute pointer-events-none inline-block left-0 top-0 max-w-full whitespace-nowrap opacity-50 select-none not-italic font-normal no-underline text-left"
+        className="absolute pointer-events-none inline-block left-0 top-0 max-w-full whitespace-nowrap opacity-50 select-none not-italic font-normal no-underline text-start"
       >
         <span
           ref={node => {

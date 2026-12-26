@@ -187,7 +187,7 @@ export function AddressSelectCombobox({
             >
               <span className={cn("truncate", !selectedAddress && "text-muted-foreground")}>
                 {selectedAddress ? (
-                  <div className="flex items-start gap-2 text-left">
+                  <div className="flex items-start gap-2 text-start">
                     <MapPinIcon size={16} className="mt-0.5 shrink-0 text-muted-foreground" />
                     <div className="flex flex-col gap-1 min-w-0">
                       <span className="font-medium">

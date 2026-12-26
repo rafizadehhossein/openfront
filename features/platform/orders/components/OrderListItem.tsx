@@ -101,7 +101,7 @@ export function OrderListItem({ order }: OrderListItemProps) {
             <div className="text-sm text-muted-foreground mt-1">
               <ViewerTime value={order.createdAt} style="long" />
               {order.user && (
-                <span className="ml-2">
+                <span className="ms-2">
                   • {order.user.name || order.user.email}
                 </span>
               )}
@@ -140,12 +140,12 @@ export function OrderListItem({ order }: OrderListItemProps) {
               >
                 {isExpanded ? (
                   <>
-                    <ChevronUp className="h-4 w-4 mr-1" />
+                    <ChevronUp className="h-4 w-4 me-1" />
                     Hide Items
                   </>
                 ) : (
                   <>
-                    <ChevronDown className="h-4 w-4 mr-1" />
+                    <ChevronDown className="h-4 w-4 me-1" />
                     Show Items
                   </>
                 )}
@@ -187,7 +187,7 @@ export function OrderListItem({ order }: OrderListItemProps) {
                     {item.quantity}x
                   </div>
                 </div>
-                <div className="text-right">
+                <div className="text-end">
                   <div className="font-medium">
                     {item.unitPrice
                       ? (typeof item.unitPrice === 'number'

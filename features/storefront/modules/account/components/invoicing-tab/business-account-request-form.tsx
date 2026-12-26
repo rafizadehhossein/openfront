@@ -52,7 +52,7 @@ const BusinessAccountRequestForm = ({ customer }: BusinessAccountRequestFormProp
 
   return (
     <Button onClick={handleSubmit} disabled={loading} size="lg">
-      <TicketCheck className="h-4 w-4 mr-2 opacity-60" />
+      <TicketCheck className="h-4 w-4 me-2 opacity-60" />
       {loading ? "Requesting..." : "Request Invoicing Access"}
     </Button>
   )

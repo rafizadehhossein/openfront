@@ -139,7 +139,7 @@ function ScopesMultiSelect({
     <div className="relative" ref={commandRef}>
       <div
         className={cn(
-          "border-input ring-offset-background focus-within:ring-ring flex min-h-11 w-full items-center justify-between rounded-md border bg-transparent px-4 py-2 focus-within:ring-2 focus-within:ring-offset-2 text-left",
+          "border-input ring-offset-background focus-within:ring-ring flex min-h-11 w-full items-center justify-between rounded-md border bg-transparent px-4 py-2 focus-within:ring-2 focus-within:ring-offset-2 text-start",
           isDisabled && "cursor-not-allowed opacity-50"
         )}
         onClick={() => {
@@ -219,7 +219,7 @@ function ScopesMultiSelect({
                           onClick={() => handleSelect(option)}
                           className="relative cursor-pointer rounded-sm px-2 py-2 text-sm outline-none hover:bg-accent hover:text-accent-foreground"
                         >
-                          <div className="flex-1 whitespace-normal break-words overflow-visible min-w-0 pr-2">
+                          <div className="flex-1 whitespace-normal break-words overflow-visible min-w-0 pe-2">
                             {option.label}
                           </div>
                         </div>

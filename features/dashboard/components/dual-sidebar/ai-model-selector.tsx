@@ -130,7 +130,7 @@ export function AIModelSelector({ disabled = false }: AIModelSelectorProps) {
                   setInputValue("");
                   setIsDropdownOpen(false);
                 }}
-                className="w-full px-2 py-2 text-left hover:bg-accent rounded-sm transition-colors"
+                className="w-full px-2 py-2 text-start hover:bg-accent rounded-sm transition-colors"
               >
                 <div className="flex flex-col">
                   <span className="text-sm font-medium">{model.name}</span>

@@ -16,7 +16,7 @@ const ItemsPreviewTemplate = ({ items, region }: ItemsPreviewTemplateProps) => {
   return (
     <div
       className={cn({
-        "pl-[1px] overflow-y-scroll overflow-x-hidden no-scrollbar max-h-[420px]":
+        "ps-[1px] overflow-y-scroll overflow-x-hidden no-scrollbar max-h-[420px]":
           hasOverflow,
       })}
     >

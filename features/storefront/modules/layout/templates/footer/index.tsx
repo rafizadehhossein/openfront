@@ -45,7 +45,7 @@ export default async function Footer() {
                           {c.title}
                         </LocalizedClientLink>
                         {children && (
-                          <ul className="grid grid-cols-1 ml-3 gap-2">
+                          <ul className="grid grid-cols-1 ms-3 gap-2">
                             {children &&
                               children.map((child: any) => (
                                 <li key={child.id}>

@@ -204,7 +204,7 @@ export function LineItemsManager({
                 variant="outline"
                 role="combobox"
                 aria-expanded={open}
-                className="w-full justify-start gap-2 text-left text-muted-foreground bg-background hover:bg-background border-input font-normal"
+                className="w-full justify-start gap-2 text-start text-muted-foreground bg-background hover:bg-background border-input font-normal"
               >
                 <Search className="h-4 w-4 text-muted-foreground opacity-70" />
                 <span className="truncate">Search products or variants to add...</span>
@@ -304,7 +304,7 @@ export function LineItemsManager({
                       )}
                     </div>
                     <div className="min-w-0 flex-1 flex flex-col">
-                      <span className="font-medium text-sm truncate text-foreground pr-4">
+                      <span className="font-medium text-sm truncate text-foreground pe-4">
                         {item.variant.product.title}
                       </span>
                       {item.variant.title && (
@@ -315,7 +315,7 @@ export function LineItemsManager({
                     </div>
                   </div>
                   
-                  <div className="flex items-center gap-6 self-end sm:self-auto pl-16 sm:pl-0">
+                  <div className="flex items-center gap-6 self-end sm:self-auto ps-16 sm:ps-0">
                     {/* Quantity Control */}
                     <div className="flex items-center gap-1 border border-border/60 rounded-lg p-0.5 bg-background shadow-sm hover:border-border transition-colors">
                       <button
