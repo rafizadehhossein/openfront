@@ -17,13 +17,13 @@ const PaymentDetails = ({ order }: { order: StoreOrder }) => {
 
   return (
     <div>
-      <h2 className="flex flex-row text-3xl font-medium my-6">Payment</h2>
+      <h2 className="flex flex-row text-3xl font-medium my-6">پرداخت</h2>
       <div>
         {payment && provider?.code && (
           <div className="flex flex-col sm:flex-row items-start gap-6 sm:gap-x-8 w-full">
             <div className="flex flex-col w-full sm:w-1/3">
               <p className="text-sm font-medium text-foreground mb-1">
-                Payment Method
+                روش پرداخت
               </p>
               <p className="text-sm font-normal text-muted-foreground">
                 {paymentInfoMap[provider.code]?.title}
@@ -31,7 +31,7 @@ const PaymentDetails = ({ order }: { order: StoreOrder }) => {
             </div>
             <div className="flex flex-col w-full sm:w-2/3">
               <p className="text-sm font-medium text-foreground mb-1">
-                Payment Details
+                جزئیات پرداخت
               </p>
               <div className="flex items-center text-sm font-normal text-muted-foreground">
                 <div className="flex items-center h-7 w-fit me-4">
@@ -42,7 +42,7 @@ const PaymentDetails = ({ order }: { order: StoreOrder }) => {
                     ? `**** **** **** ${payment.data.cardLast4}`
                     : `${giftCard ? cardPaid : order.total} paid on ${new Date(
                         payment.createdAt
-                      ).toLocaleDateString("en-US", {
+                      ).toLocaleDateString("fa-IR", {
                         month: "long",
                         day: "numeric",
                         year: "numeric",
@@ -54,8 +54,8 @@ const PaymentDetails = ({ order }: { order: StoreOrder }) => {
         )}
         {giftCard && (
           <div className={`flex flex-col w-full sm:w-1/3 ${payment ? "mt-6" : ""}`}>
-            <p className="text-sm font-medium text-foreground mb-1">Gift card</p>
-            <p className="text-sm font-normal text-muted-foreground">{giftCard} paid by gift card</p>
+            <p className="text-sm font-medium text-foreground mb-1">کارت هدیه</p>
+            <p className="text-sm font-normal text-muted-foreground">{giftCard} پرداخت‌شده با کارت هدیه</p>
           </div>
         )}
       </div>

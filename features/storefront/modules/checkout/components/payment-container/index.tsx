@@ -113,7 +113,7 @@ export const StripeCardContainer = ({
         (stripeReady ? (
           <div className="my-4 transition-all duration-150 ease-in-out">
             <p className="text-sm font-medium text-foreground mb-1">
-              Enter your card details:
+              مشخصات کارت را وارد کنید:
             </p>
             <CardElement
               options={useOptions as StripeCardElementOptions}

@@ -5,8 +5,8 @@ import SkeletonCartPage from "@/features/storefront/modules/skeletons/templates/
 import InteractiveLink from "@/features/storefront/modules/common/components/interactive-link"
 
 export const metadata = {
-  title: "Cart",
-  description: "View your cart",
+  title: "سبد خرید",
+  description: "مشاهدهٔ سبد خرید",
 }
 
 export async function CartPage() {
@@ -23,12 +23,11 @@ export function CartLoading() {
 export function CartNotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-[calc(100vh-64px)]">
-      <h1 className="text-2xl font-semibold text-foreground">Page not found</h1>
+      <h1 className="text-2xl font-semibold text-foreground">صفحه پیدا نشد</h1>
       <p className="text-xs font-normal text-foreground">
-        The cart you tried to access does not exist. Clear your cookies and try
-        again.
+        این سبد خرید وجود ندارد. کوکی‌ها را پاک کنید و دوباره تلاش کنید.
       </p>
-      <InteractiveLink href="/">Go to frontpage</InteractiveLink>
+      <InteractiveLink href="/">رفتن به صفحهٔ اصلی</InteractiveLink>
     </div>
   )
 }

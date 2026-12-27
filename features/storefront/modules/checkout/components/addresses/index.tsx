@@ -56,43 +56,43 @@ const Addresses = ({
 
     // Check for required fields before calling setAddresses
     if (!formData.get("shippingAddress.countryCode")) {
-      setError("Please select a country.");
+      setError("کشور را انتخاب کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("shippingAddress.firstName")) {
-      setError("Please enter your first name.");
+      setError("نام خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("shippingAddress.lastName")) {
-      setError("Please enter your last name.");
+      setError("نام خانوادگی خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("shippingAddress.address1")) {
-      setError("Please enter your address.");
+      setError("نشانی خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("shippingAddress.city")) {
-      setError("Please enter your city.");
+      setError("شهر خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("shippingAddress.postalCode")) {
-      setError("Please enter your postal code.");
+      setError("کد پستی خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
 
     if (!formData.get("email")) {
-      setError("Please enter your email address.");
+      setError("ایمیل خود را وارد کنید.");
       setIsLoading(false);
       return;
     }
@@ -113,7 +113,7 @@ const Addresses = ({
       } else if (result && typeof result === 'object' && 'message' in result) {
         setError(result.message as string);
       } else {
-        setError("An unexpected error occurred.");
+        setError("خطای غیرمنتظره‌ای رخ داد.");
       }
     } catch (err: any) {
       setError(err.message || err.toString());
@@ -126,7 +126,7 @@ const Addresses = ({
     <div className="bg-background">
       <div className="flex flex-row items-center justify-between mb-6">
         <h2 className="flex flex-row text-3xl font-medium gap-x-2 items-baseline">
-          Shipping Address
+          نشانی ارسال
           {!isOpen && <CircleCheck className="hidden sm:block h-5 w-5" />}
         </h2>
         {!isOpen && cart?.shippingAddress && (
@@ -137,7 +137,7 @@ const Addresses = ({
               variant="outline"
               size="sm"
             >
-              Update Address
+              به‌روزرسانی نشانی
             </Button>
           </p>
         )}
@@ -156,7 +156,7 @@ const Addresses = ({
             {!sameAsBilling && (
               <div>
                 <h2 className="text-3xl font-medium gap-x-4 pb-6 pt-8">
-                  Billing address
+                  نشانی صورت‌حساب
                 </h2>
 
                 <BillingAddress cart={cart} />
@@ -170,7 +170,7 @@ const Addresses = ({
               disabled={isLoading}
             >
               {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
-              Continue to delivery
+              ادامه به روش ارسال
             </Button>
             <ErrorMessage error={error} data-testid="address-error-message" />
           </div>
@@ -185,7 +185,7 @@ const Addresses = ({
                   data-testid="shipping-address-summary"
                 >
                   <p className="text-sm font-medium text-foreground mb-1">
-                    Shipping Address
+                    نشانی ارسال
                   </p>
                   <p className="text-sm font-normal text-muted-foreground">
                     {cart.shippingAddress.firstName}{" "}
@@ -209,7 +209,7 @@ const Addresses = ({
                   data-testid="shipping-contact-summary"
                 >
                   <p className="text-sm font-medium text-foreground mb-1">
-                    Contact
+                    تماس
                   </p>
                   <p className="text-sm font-normal text-muted-foreground">
                     {cart.shippingAddress.phone}
@@ -224,12 +224,12 @@ const Addresses = ({
                   data-testid="billing-address-summary"
                 >
                   <p className="text-sm font-medium text-foreground mb-1">
-                    Billing Address
+                    نشانی صورت‌حساب
                   </p>
 
                   {sameAsBilling ? (
                     <p className="text-sm font-normal text-muted-foreground">
-                      Billing and delivery address are the same.
+                      نشانی صورت‌حساب و ارسال یکی است.
                     </p>
                   ) : (
                     <>

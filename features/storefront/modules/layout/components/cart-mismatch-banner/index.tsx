@@ -24,7 +24,7 @@ type CartMismatchBannerProps = {
 function CartMismatchBanner(props: CartMismatchBannerProps) {
   const { customer, cart } = props
   const [isPending, setIsPending] = useState(false)
-  const [actionText, setActionText] = useState("Run transfer again")
+  const [actionText, setActionText] = useState("انتقال دوباره")
 
   if (!customer || !!cart.customerId) { // Corrected field name
     return
@@ -33,11 +33,11 @@ function CartMismatchBanner(props: CartMismatchBannerProps) {
   const handleSubmit = async () => {
     try {
       setIsPending(true)
-      setActionText("Transferring..")
+      setActionText("در حال انتقال..")
 
       await updateCart({ customer_id: customer.id })
     } catch {
-      setActionText("Run transfer again")
+      setActionText("انتقال دوباره")
       setIsPending(false)
     }
   }
@@ -47,7 +47,7 @@ function CartMismatchBanner(props: CartMismatchBannerProps) {
       <div className="flex flex-col sm:flex-row sm:gap-2 gap-1 items-center">
         <span className="flex items-center gap-1">
           <AlertCircle className="inline h-4 w-4" />
-          Something went wrong when we tried to transfer your cart
+          هنگام انتقال سبد خرید مشکلی پیش آمد
         </span>
 
         <span>·</span>

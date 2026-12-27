@@ -54,13 +54,13 @@ const AccountNav = ({
           >
             <>
               <ChevronDown className="transform rotate-90" />
-              <span>Account</span>
+              <span>حساب کاربری</span>
             </>
           </LocalizedClientLink>
         ) : (
           <>
             <div className="text-2xl leading-[36px] font-semibold mb-4 px-8">
-              Hello {customer?.firstName}
+              سلام {customer?.firstName}
             </div>
             <div className="text-sm leading-6 font-normal">
               <ul>
@@ -73,7 +73,7 @@ const AccountNav = ({
                     <>
                       <div className="flex items-center gap-x-2">
                         <User size={20} />
-                        <span>Profile</span>
+                        <span>مشخصات</span>
                       </div>
                       <ChevronDown className="transform -rotate-90" />
                     </>
@@ -88,7 +88,7 @@ const AccountNav = ({
                     <>
                       <div className="flex items-center gap-x-2">
                         <MapPin size={20} />
-                        <span>Addresses</span>
+                        <span>نشانی‌ها</span>
                       </div>
                       <ChevronDown className="transform -rotate-90" />
                     </>
@@ -102,7 +102,7 @@ const AccountNav = ({
                   >
                     <div className="flex items-center gap-x-2">
                       <Package size={20} />
-                      <span>Orders</span>
+                      <span>سفارش‌ها</span>
                     </div>
                     <ChevronDown className="transform -rotate-90" />
                   </LocalizedClientLink>
@@ -115,7 +115,7 @@ const AccountNav = ({
                   >
                     <div className="flex items-center gap-x-2">
                       <FileText size={20} />
-                      <span>Business Account</span>
+                      <span>حساب تجاری</span>
                     </div>
                     <ChevronDown className="transform -rotate-90" />
                   </LocalizedClientLink>
@@ -128,7 +128,7 @@ const AccountNav = ({
                   >
                     <div className="flex items-center gap-x-2">
                       <Receipt size={20} />
-                      <span>Invoices</span>
+                      <span>صورت‌حساب‌ها</span>
                     </div>
                     <ChevronDown className="transform -rotate-90" />
                   </LocalizedClientLink>
@@ -142,7 +142,7 @@ const AccountNav = ({
                   >
                     <div className="flex items-center gap-x-2">
                       <LogOut />
-                      <span>Log out</span>
+                      <span>خروج</span>
                     </div>
                     <ChevronDown className="transform -rotate-90" />
                   </button>
@@ -155,7 +155,7 @@ const AccountNav = ({
       <div className="hidden sm:block" data-testid="account-nav">
         <div>
           <div className="pb-4">
-            <h3 className="text-sm leading-6 font-semibold">Account</h3>
+            <h3 className="text-sm leading-6 font-semibold">حساب کاربری</h3>
           </div>
           <div className="text-sm leading-6 font-normal">
             <ul className="flex mb-0 justify-start items-start flex-col gap-y-4">
@@ -165,7 +165,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="overview-link"
                 >
-                  Overview
+                  نمای کلی
                 </AccountNavLink>
               </li>
               <li>
@@ -174,7 +174,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="profile-link"
                 >
-                  Profile
+                  مشخصات
                 </AccountNavLink>
               </li>
               <li>
@@ -183,7 +183,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="addresses-link"
                 >
-                  Addresses
+                  نشانی‌ها
                 </AccountNavLink>
               </li>
               <li>
@@ -192,7 +192,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="orders-link"
                 >
-                  Orders
+                  سفارش‌ها
                 </AccountNavLink>
               </li>
               <li>
@@ -201,7 +201,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="invoicing-link"
                 >
-                  Business Account
+                  حساب تجاری
                 </AccountNavLink>
               </li>
               <li>
@@ -210,7 +210,7 @@ const AccountNav = ({
                   route={route!}
                   data-testid="invoices-link"
                 >
-                  Invoices
+                  صورت‌حساب‌ها
                 </AccountNavLink>
               </li>
               <li className="text-grey-700">
@@ -220,7 +220,7 @@ const AccountNav = ({
                   data-testid="logout-button"
                   className="text-muted-foreground hover:text-foreground cursor-pointer"
                 >
-                  Log out
+                  خروج
                 </button>
               </li>
             </ul>

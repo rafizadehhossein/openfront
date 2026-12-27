@@ -30,10 +30,10 @@ export default async function Nav() {
               className="hover:text-foreground cursor-pointer flex items-center"
               href="/store#store-search"
               data-testid="nav-search-link"
-              aria-label="Search"
+              aria-label="جستجو"
             >
               <Search className="h-4 w-4 sm:hidden" aria-hidden />
-              <span className="hidden sm:inline">Search</span>
+              <span className="hidden sm:inline">جستجو</span>
             </LocalizedClientLink>
             <div className="hidden lg:flex items-center gap-x-6 h-full">
               <LocalizedClientLink
@@ -41,7 +41,7 @@ export default async function Nav() {
                 href="/account"
                 data-testid="nav-account-link"
               >
-                Account
+                حساب کاربری
               </LocalizedClientLink>
             </div>
             <Suspense
@@ -51,7 +51,7 @@ export default async function Nav() {
                   href="/cart"
                   data-testid="nav-cart-link"
                 >
-                  Cart (0)
+                  سبد خرید (۰)
                 </LocalizedClientLink>
               }
             >

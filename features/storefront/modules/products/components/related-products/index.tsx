@@ -82,10 +82,10 @@ export default async function RelatedProducts({
     <div className="product-page-constraint">
       <div className="flex flex-col items-center text-center mb-10 sm:mb-12">
         <span className="text-sm leading-6 font-normal text-muted-foreground mb-3">
-          Related products
+          محصولات مرتبط
         </span>
         <p className="text-2xl sm:text-3xl font-medium text-foreground max-w-lg text-balance">
-          You might also want to check out these products.
+          شاید این محصولات را هم بپسندید.
         </p>
       </div>
 

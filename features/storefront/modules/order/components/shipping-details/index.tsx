@@ -48,14 +48,14 @@ type ShippingDetailsProps = {
 const ShippingDetails = ({ order }: ShippingDetailsProps) => {
   return (
     <div>
-      <h2 className="flex flex-row text-3xl font-medium my-6">Delivery</h2>
+      <h2 className="flex flex-row text-3xl font-medium my-6">ارسال</h2>
       <div className="flex flex-col sm:flex-row items-start gap-6 sm:gap-x-8">
         <div
           className="flex flex-col w-full sm:w-1/3"
           data-testid="shipping-address-summary"
         >
           <p className="text-sm font-medium text-foreground mb-1">
-            Shipping Address
+            نشانی ارسال
           </p>
           <p className="text-sm font-normal text-muted-foreground">
             {order.shippingAddress?.firstName} {/* Corrected field names */}
@@ -82,7 +82,7 @@ const ShippingDetails = ({ order }: ShippingDetailsProps) => {
           className="flex flex-col w-full sm:w-1/3"
           data-testid="shipping-contact-summary"
         >
-          <p className="text-sm font-medium text-foreground mb-1">Contact</p>
+          <p className="text-sm font-medium text-foreground mb-1">تماس</p>
           <p className="text-sm font-normal text-muted-foreground">
             {order.shippingAddress?.phone} {/* Corrected field name */}
           </p>
@@ -95,7 +95,7 @@ const ShippingDetails = ({ order }: ShippingDetailsProps) => {
           className="flex flex-col w-full sm:w-1/3"
           data-testid="shipping-method-summary"
         >
-          <p className="text-sm font-medium text-foreground mb-1">Method</p>
+          <p className="text-sm font-medium text-foreground mb-1">روش</p>
           <p className="text-sm font-normal text-muted-foreground">
             {order.shippingMethods?.[0]?.shippingOption?.name} ({order.shipping}
             )

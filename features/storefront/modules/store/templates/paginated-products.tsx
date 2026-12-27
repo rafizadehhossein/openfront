@@ -91,7 +91,7 @@ export default async function PaginatedProducts({
   if (query && products.length === 0) {
     return (
       <p className="py-12 text-base text-muted-foreground" data-testid="search-no-results">
-        No products match “{query}”. Try a shorter word, or browse all products.
+        محصولی مطابق این عبارت نیست: “{query}”. عبارت کوتاه‌تری امتحان کنید یا همهٔ محصولات را ببینید.
       </p>
     )
   }

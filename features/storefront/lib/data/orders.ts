@@ -69,7 +69,7 @@ export async function createTransferRequest(
   console.warn(`Placeholder: createTransferRequest called for order ${orderId} with email ${email}. Implement GraphQL mutation.`);
 
   if (!orderId || !email) {
-    return { success: false, error: "Order ID and Email are required.", order: null };
+    return { success: false, error: "شمارهٔ سفارش و ایمیل لازم است.", order: null };
   }
 
   await new Promise(resolve => setTimeout(resolve, 500));
@@ -99,7 +99,7 @@ export async function requestOrderReturn(input: {
     revalidatePath("/[countryCode]/(main)/order/confirmed/[id]", "page")
     return { success: true, error: null }
   } catch (error: any) {
-    const message = error?.response?.errors?.[0]?.message || "We couldn't send your return request. Please try again."
+    const message = error?.response?.errors?.[0]?.message || "ارسال درخواست مرجوعی ممکن نشد. دوباره تلاش کنید."
     return { success: false, error: message }
   }
 }

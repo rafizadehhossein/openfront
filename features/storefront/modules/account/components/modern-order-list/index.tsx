@@ -76,9 +76,9 @@ export default function ModernOrderList({
     return (
       <div className="text-center py-12">
         <Package className="h-12 w-12 mx-auto text-muted-foreground mb-4" />
-        <h3 className="text-lg font-medium text-muted-foreground mb-2">No orders yet</h3>
+        <h3 className="text-lg font-medium text-muted-foreground mb-2">هنوز سفارشی ندارید</h3>
         <p className="text-sm text-muted-foreground">
-          Your recent orders will appear here once you start placing orders
+          سفارش‌های اخیر شما پس از خرید اینجا نمایش داده می‌شوند
         </p>
       </div>
     );
@@ -102,7 +102,7 @@ export default function ModernOrderList({
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
                     <div className="font-semibold text-lg">
-                      Order #{order.displayId}
+                      سفارش #{order.displayId}
                     </div>
                     <Badge 
                       variant="secondary" 
@@ -116,7 +116,7 @@ export default function ModernOrderList({
                     </Badge>
                   </div>
                   <div className="text-sm text-muted-foreground">
-                    {new Date(order.createdAt).toLocaleDateString("en-US", {
+                    {new Date(order.createdAt).toLocaleDateString("fa-IR", {
                       year: "numeric",
                       month: "long",
                       day: "numeric",
@@ -141,7 +141,7 @@ export default function ModernOrderList({
                         onClick={() => onPayOrder(order.id)}
                         disabled={paymentProcessing}
                       >
-                        {paymentProcessing ? 'Processing...' : 'Pay Now'}
+                        {paymentProcessing ? "در حال پردازش..." : "پرداخت"}
                       </Button>
                     )}
                     
@@ -154,19 +154,19 @@ export default function ModernOrderList({
                       {isExpanded ? (
                         <>
                           <ChevronUp className="h-4 w-4" />
-                          Hide
+                          بستن
                         </>
                       ) : (
                         <>
                           <ChevronDown className="h-4 w-4" />
-                          Details
+                          جزئیات
                         </>
                       )}
                     </Button>
 
                     <Link href={`/account/orders/details/${order.id}`}>
                       <Button variant="outline" size="sm">
-                        View Order
+                        مشاهدهٔ سفارش
                       </Button>
                     </Link>
                   </div>
@@ -178,18 +178,18 @@ export default function ModernOrderList({
                 <div className="mt-4 pt-4 border-t bg-muted/20 -m-4 p-4 rounded-b-lg">
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
                     <div>
-                      <div className="font-medium text-muted-foreground mb-1">Order Status</div>
+                      <div className="font-medium text-muted-foreground mb-1">وضعیت سفارش</div>
                       <div className="flex items-center gap-2">
                         {statusInfo.icon}
                         {statusInfo.label}
                       </div>
                     </div>
                     <div>
-                      <div className="font-medium text-muted-foreground mb-1">Order Total</div>
+                      <div className="font-medium text-muted-foreground mb-1">جمع سفارش</div>
                       <div className="font-semibold">{order.total}</div>
                     </div>
                     <div>
-                      <div className="font-medium text-muted-foreground mb-1">Items</div>
+                      <div className="font-medium text-muted-foreground mb-1">اقلام</div>
                       <div>{order.itemCount} {order.itemCount === 1 ? 'item' : 'items'}</div>
                     </div>
                   </div>
@@ -197,7 +197,7 @@ export default function ModernOrderList({
                   <div className="mt-4 flex gap-2">
                     <Link href={`/account/orders/details/${order.id}`}>
                       <Button variant="outline" size="sm">
-                        View Full Details
+                        مشاهدهٔ همهٔ جزئیات
                       </Button>
                     </Link>
                     {showPaymentButton && onPayOrder && (
@@ -206,7 +206,7 @@ export default function ModernOrderList({
                         onClick={() => onPayOrder(order.id)}
                         disabled={paymentProcessing}
                       >
-                        {paymentProcessing ? 'Processing Payment...' : 'Process Payment'}
+                        {paymentProcessing ? "در حال پردازش پرداخت..." : "انجام پرداخت"}
                       </Button>
                     )}
                   </div>

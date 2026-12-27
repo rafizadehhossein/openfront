@@ -60,28 +60,28 @@ const AddAddress = ({
           onClick={open}
           data-testid="add-address-button"
         >
-          <span className="text-sm leading-6 font-semibold">New address</span>
+          <span className="text-sm leading-6 font-semibold">نشانی جدید</span>
           <Plus />
         </button>
       </DialogTrigger>
 
       <DialogContent className="sm:max-w-xl" data-testid="add-address-modal">
         <DialogHeader>
-          <DialogTitle>Add address</DialogTitle>
+          <DialogTitle>افزودن نشانی</DialogTitle>
         </DialogHeader>
 
         <form action={formAction}>
           <div className="flex flex-col gap-y-2">
             <div className="grid grid-cols-2 gap-x-2">
               <Input
-                placeholder="First name"
+                placeholder="نام"
                 name="first_name"
                 required
                 autoComplete="given-name"
                 data-testid="first-name-input"
               />
               <Input
-                placeholder="Last name"
+                placeholder="نام خانوادگی"
                 name="last_name"
                 required
                 autoComplete="family-name"
@@ -89,26 +89,26 @@ const AddAddress = ({
               />
             </div>
             <Input
-              placeholder="Company"
+              placeholder="شرکت"
               name="company"
               autoComplete="organization"
               data-testid="company-input"
             />
             <Input
-              placeholder="Address"
+              placeholder="نشانی"
               name="address_1"
               required
               autoComplete="address-line1"
               data-testid="address-1-input"
             />
             <Input
-              placeholder="Apartment, suite, etc."
+              placeholder="واحد، پلاک و غیره"
               name="address_2"
               autoComplete="address-line2"
               data-testid="address-2-input"
             />
             <Input
-              placeholder="City"
+              placeholder="شهر"
               name="city"
               required
               autoComplete="locality"
@@ -116,13 +116,13 @@ const AddAddress = ({
             />
             <div className="grid grid-cols-2 gap-x-2">
               <Input
-                placeholder="State / Province"
+                placeholder="استان"
                 name="province"
                 autoComplete="address-level1"
                 data-testid="state-input"
               />
               <Input
-                placeholder="ZIP / Postal code"
+                placeholder="کد پستی"
                 name="postal_code"
                 required
                 autoComplete="postal-code"
@@ -148,11 +148,11 @@ const AddAddress = ({
                 className="!text-[0.8125rem] leading-5 font-normal text-foreground"
                 data-testid="billing-label"
               >
-                Set as default billing address
+                نشانی پیش‌فرض صورت‌حساب
               </Label>
             </div>
             <Input
-              placeholder="Phone"
+              placeholder="تلفن"
               name="phone"
               autoComplete="phone"
               data-testid="phone-input"
@@ -174,9 +174,9 @@ const AddAddress = ({
               onClick={close}
               data-testid="cancel-button"
             >
-              Cancel
+              انصراف
             </Button>
-            <SubmitButton data-testid="save-button">Save</SubmitButton>
+            <SubmitButton data-testid="save-button">ذخیره</SubmitButton>
           </DialogFooter>
         </form>
       </DialogContent>

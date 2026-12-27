@@ -16,7 +16,7 @@ export type GiftCardPurchase = {
 
 function publicMessage(error: any) {
   const raw = error?.response?.errors?.[0]?.message;
-  return raw && raw !== "Unexpected error." ? String(raw).slice(0, 300) : "Checkout couldn't open. Try again in a moment.";
+  return raw && raw !== "Unexpected error." ? String(raw).slice(0, 300) : "صفحهٔ پرداخت باز نشد. کمی بعد دوباره تلاش کنید.";
 }
 
 export async function getGiftCardOptions(countryCode: string): Promise<{ online: boolean; amounts: number[]; currencyCode: string | null }> {
@@ -57,7 +57,7 @@ export async function buyGiftCardAction(_prev: { error: string } | null, form: F
   } catch (error) {
     return { error: publicMessage(error) };
   }
-  if (!url.startsWith("https://checkout.stripe.com/")) return { error: "Checkout couldn't open. Try again in a moment." };
+  if (!url.startsWith("https://checkout.stripe.com/")) return { error: "صفحهٔ پرداخت باز نشد. کمی بعد دوباره تلاش کنید." };
   redirect(url);
 }
 
@@ -74,6 +74,6 @@ export async function confirmGiftCardPurchase(ref: string, token: string): Promi
     return { order: data.confirmGiftCardPurchase, error: null };
   } catch (error: any) {
     const raw = error?.response?.errors?.[0]?.message;
-    return { order: null, error: raw && raw !== "Unexpected error." ? raw : "We couldn't find that gift card order." };
+    return { order: null, error: raw && raw !== "Unexpected error." ? raw : "سفارش این کارت هدیه پیدا نشد." };
   }
 }

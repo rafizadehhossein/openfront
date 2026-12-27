@@ -7,17 +7,17 @@ const SignInPrompt = () => {
     <div className="bg-background flex items-center justify-between">
       <div>
         <h2 className="text-lg font-medium">
-          Already have an account?
+          حساب دارید؟
         </h2>
         <p className="text-sm font-normal text-muted-foreground mt-1">
-          Sign in for a better experience.
+          برای تجربهٔ بهتر وارد شوید.
         </p>
       </div>
       <div>
         <LocalizedClientLink href="/account">
           <Button variant="outline" data-testid="sign-in-button">
             <LinkStatus />
-            Sign in
+            ورود
           </Button>
         </LocalizedClientLink>
       </div>

@@ -89,8 +89,8 @@ export function useAddToCart() {
                 quantity: variables.quantity,
                 productVariant: {
                   id: variables.variantId,
-                  title: 'Adding...',
-                  product: { title: 'Adding to cart...' }
+                  title: "در حال افزودن...",
+                  product: { title: "در حال افزودن به سبد..." }
                 },
                 unitPrice: 0,
                 total: 0,

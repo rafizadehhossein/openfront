@@ -7,7 +7,7 @@ interface PreviewPriceProps {
 
 export default function PreviewPrice({ price, region }: PreviewPriceProps) {
   if (!price || !price.calculatedAmount) {
-    return <span>Price not available</span>;
+    return <span>قیمت موجود نیست</span>;
   }
 
   const formattedPrice = new Intl.NumberFormat(region.locale, {

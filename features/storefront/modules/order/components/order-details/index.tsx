@@ -26,7 +26,7 @@ const OrderDetails = ({ order, showStatus }: OrderDetailsProps) => {
   return (
     <div>
       <p>
-        We have sent the order confirmation details to{" "}
+        تأییدیهٔ سفارش فرستاده شد به{" "}
         <span
           className="text-foreground font-semibold break-all"
           data-testid="order-email"
@@ -36,26 +36,26 @@ const OrderDetails = ({ order, showStatus }: OrderDetailsProps) => {
         .
       </p>
       <p className="mt-2 text-sm">
-        Order date:{" "}
+        تاریخ سفارش:{" "}
         <span data-testid="order-date">
-          {new Date(order.createdAt ?? "").toDateString()} {/* Corrected field name */}
+          {new Date(order.createdAt ?? "").toLocaleDateString("fa-IR")} {/* Corrected field name */}
         </span>
       </p>
       <p className="mt-2 text-sm">
-        Order number: <span data-testid="order-id">{order.displayId}</span> {/* Corrected field name */}
+        شمارهٔ سفارش: <span data-testid="order-id">{order.displayId}</span> {/* Corrected field name */}
       </p>
 
       <div className="flex items-center text-small gap-x-4 mt-4">
         {showStatus && (
           <>
             <p className="text-sm">
-              Order status:{" "}
+              وضعیت سفارش:{" "}
               <span className="text-muted-foreground " data-testid="order-status">
               {formatStatus(order.fulfillmentStatus?.status)}
               </span>
             </p>
             <p className="text-sm">
-              Payment status:{" "}
+              وضعیت پرداخت:{" "}
               <span
                 className="text-muted-foreground "
                 data-testid="order-payment-status"
@@ -64,9 +64,9 @@ const OrderDetails = ({ order, showStatus }: OrderDetailsProps) => {
                  const totalPaid = parseFloat(order.formattedTotalPaid?.replace(/[^0-9.-]+/g, "") || "0")
                  const total = parseFloat(order.total?.replace(/[^0-9.-]+/g, "") || "0")
                  
-                 if (totalPaid === 0) return "Unpaid"
-                 if (totalPaid >= total) return "Paid"  
-                 return "Partially paid"
+                 if (totalPaid === 0) return "پرداخت‌نشده"
+                 if (totalPaid >= total) return "پرداخت‌شده"  
+                 return "بخشی پرداخت‌شده"
                })()}
               </span>
             </p>

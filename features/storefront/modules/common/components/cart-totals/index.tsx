@@ -30,14 +30,14 @@ const CartTotals = ({ data }: CartTotalsProps) => {
       <div className="flex flex-col gap-y-2 text-base font-medium text-muted-foreground">
         <div className="flex items-center justify-between">
           <span className="flex gap-x-2 items-center">
-            Subtotal
+            جمع جزء
             <TooltipProvider>
               <Tooltip>
                 <TooltipTrigger asChild>
                   <Info className="w-4 h-4 text-muted-foreground" />
                 </TooltipTrigger>
                 <TooltipContent>
-                  Cart total excluding shipping and taxes.
+                  جمع سبد بدون هزینهٔ ارسال و مالیات.
                 </TooltipContent>
               </Tooltip>
             </TooltipProvider>
@@ -47,35 +47,35 @@ const CartTotals = ({ data }: CartTotalsProps) => {
 
         {data.discount && data.discount !== "0" && (
           <div className="flex justify-between">
-            <span>Discount</span>
+            <span>تخفیف</span>
             <span className="text-blue-600">- {data.discount}</span>
           </div>
         )}
 
         {data.giftCardTotal && data.giftCardTotal !== "0" && (
           <div className="flex justify-between">
-            <span>Gift card</span>
+            <span>کارت هدیه</span>
             <span className="text-blue-600">- {data.giftCardTotal}</span>
           </div>
         )}
         <div className="flex items-center justify-between">
-          <span>Shipping</span>
+          <span>هزینهٔ ارسال</span>
           <span>{data.shipping}</span>
         </div>
 
         <div className="flex justify-between">
-          <span className="flex gap-x-1 items-center">Taxes</span>
+          <span className="flex gap-x-1 items-center">مالیات</span>
           <span>{data.tax}</span>
         </div>
       </div>
       <div className="h-px w-full border-b my-4" />
       <div className="flex items-center justify-between mb-2 text-base font-medium">
-        <span>Total</span>
+        <span>جمع کل</span>
         <span className="text-2xl font-semibold">{data.total}</span>
       </div>
       {data.giftCard && (
         <div className="flex items-center justify-between text-base font-medium text-muted-foreground">
-          <span>Paid by gift card</span>
+          <span>پرداخت‌شده با کارت هدیه</span>
           <span>{data.giftCard}</span>
         </div>
       )}

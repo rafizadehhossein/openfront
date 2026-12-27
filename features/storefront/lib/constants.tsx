@@ -11,7 +11,7 @@ export const paymentInfoMap: Record<
   { title: string; icon: React.JSX.Element }
 > = {
   pp_stripe_stripe: {
-    title: "Credit card",
+    title: "کارت بانکی",
     icon: <CreditCard className="w-5 h-5" />,
   },
   "pp_stripe-ideal_stripe": {
@@ -27,7 +27,7 @@ export const paymentInfoMap: Record<
     icon: <PayPal />,
   },
   pp_system_default: {
-    title: "Cash on Delivery",
+    title: "پرداخت در محل",
     icon: <CreditCard className="w-5 h-5" />,
   },
   // Add more payment providers here

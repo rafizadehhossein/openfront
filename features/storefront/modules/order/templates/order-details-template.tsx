@@ -22,13 +22,13 @@ const OrderDetailsTemplate: React.FC<OrderDetailsTemplateProps> = ({
   return (
     <div className="flex flex-col justify-center gap-y-4">
       <div className="flex gap-2 justify-between items-center">
-        <h1 className="text-3xl font-semibold">Order details</h1>
+        <h1 className="text-3xl font-semibold">جزئیات سفارش</h1>
         <LocalizedClientLink
           href="/account/orders"
           className="flex gap-2 items-center text-muted-foreground hover:text-foreground"
           data-testid="back-to-overview-button"
         >
-          <X /> Back to overview
+          <X /> بازگشت به نمای کلی
         </LocalizedClientLink>
       </div>
       <div

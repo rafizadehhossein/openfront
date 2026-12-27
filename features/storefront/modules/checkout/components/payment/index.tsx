@@ -143,7 +143,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
         );
       }
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'An unknown error occurred');
+      setError(err instanceof Error ? err.message : "خطای ناشناخته‌ای رخ داد");
     } finally {
       setIsLoading(false);
     }
@@ -165,7 +165,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
             }
           )}
         >
-          Payment
+          پرداخت
           {!isOpen && paymentReady && <CircleCheck className="hidden sm:block h-5 w-5" />}
         </h2>
         {!isOpen && paymentReady && (
@@ -176,7 +176,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
               variant="outline"
               size="sm"
             >
-              Update Payment
+              تغییر پرداخت
             </Button>
           </span>
         )}
@@ -238,7 +238,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
               {isStripePayment && stripeReady && (
                 <div className="mt-5 transition-all duration-150 ease-in-out">
                   <p className="mb-2 text-sm font-medium leading-5">
-                    Card details
+                    مشخصات کارت
                   </p>
                   <CardElement
                     options={useOptions}
@@ -258,13 +258,13 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
           {paidByGiftcard && (
             <div className="flex flex-col w-full sm:w-1/3">
               <p className="text-sm font-medium mb-1">
-                Payment method
+                روش پرداخت
               </p>
               <p
                 className="text-sm text-muted-foreground"
                 data-testid="payment-method-summary"
               >
-                Gift card covers the full total
+                کارت هدیه کل مبلغ را پوشش می‌دهد
               </p>
             </div>
           )}
@@ -287,8 +287,8 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
           >
             {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin"/>}
             {isStripePayment && !cardComplete
-              ? "Enter card details"
-              : "Continue to review"}
+              ? "مشخصات کارت را وارد کنید"
+              : "ادامه به بازبینی"}
           </Button>
         </div>
 
@@ -297,7 +297,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
             <div className="flex flex-col sm:flex-row items-start gap-6 sm:gap-x-8 w-full">
               <div className="flex flex-col w-full sm:w-1/3">
                 <p className="text-sm font-medium mb-1">
-                  Payment method
+                  روش پرداخت
                 </p>
                 <p
                   className="text-sm text-muted-foreground"
@@ -309,7 +309,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
               </div>
               <div className="flex flex-col w-full sm:w-1/3">
                 <p className="text-sm font-medium mb-1">
-                  Payment details
+                  جزئیات پرداخت
                 </p>
                 <div
                   className="flex gap-2 text-sm text-muted-foreground items-center"
@@ -323,7 +323,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
                   <span>
                     {isStripe(selectedPaymentMethod) && cardBrand
                       ? cardBrand
-                      : "Another step will appear"}
+                      : "یک مرحلهٔ دیگر نمایش داده می‌شود"}
                   </span>
                 </div>
               </div>
@@ -331,13 +331,13 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
           ) : paidByGiftcard ? (
             <div className="flex flex-col w-full sm:w-1/3">
               <p className="text-sm font-medium mb-1">
-                Payment method
+                روش پرداخت
               </p>
               <p
                 className="text-sm text-muted-foreground"
                 data-testid="payment-method-summary"
               >
-                Gift card covers the full total
+                کارت هدیه کل مبلغ را پوشش می‌دهد
               </p>
             </div>
           ) : null}

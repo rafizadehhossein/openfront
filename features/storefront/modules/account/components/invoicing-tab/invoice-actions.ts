@@ -238,7 +238,7 @@ export async function getUnpaidLineItemsByRegion(accountId: string) {
   } catch (error: any) {
     return {
       success: false,
-      error: error.message || 'Failed to fetch unpaid line items'
+      error: error.message || "دریافت اقلام پرداخت‌نشده ناموفق بود"
     };
   }
 }

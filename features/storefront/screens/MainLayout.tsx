@@ -30,17 +30,17 @@ export async function MainLayout({ children }: { children: React.ReactNode }) {
 
 export const MainNotFoundMetadata: Metadata = {
   title: "404",
-  description: "Something went wrong",
+  description: "مشکلی پیش آمد",
 }
 
 export function MainNotFound() {
   return (
     <div className="flex flex-col gap-4 items-center justify-center min-h-[calc(100vh-64px)]">
-      <h1 className="text-2xl font-semibold text-foreground">Page not found</h1>
+      <h1 className="text-2xl font-semibold text-foreground">صفحه پیدا نشد</h1>
       <p className="text-xs font-normal text-foreground">
-        The page you tried to access does not exist.
+        صفحه‌ای که می‌خواهید وجود ندارد.
       </p>
-      <InteractiveLink href="/">Go to frontpage</InteractiveLink>
+      <InteractiveLink href="/">رفتن به صفحهٔ اصلی</InteractiveLink>
     </div>
   )
 }

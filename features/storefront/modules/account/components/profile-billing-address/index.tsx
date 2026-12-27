@@ -68,7 +68,7 @@ const ProfileBillingAddress: React.FC<MyInformationProps> = ({
 
   const currentInfo = useMemo(() => {
     if (!billingAddress) {
-      return "No billing address"
+      return "نشانی صورت‌حساب ثبت نشده"
     }
 
     const country =
@@ -103,7 +103,7 @@ const ProfileBillingAddress: React.FC<MyInformationProps> = ({
       <input type="hidden" name="is_billing" value="true" />
       <input type="hidden" name="addressId" value={billingAddress?.id} />
       <AccountInfo
-        label="Billing address"
+        label="نشانی صورت‌حساب"
         currentInfo={currentInfo}
         isSuccess={successState}
         isError={!!state.error}
@@ -113,14 +113,14 @@ const ProfileBillingAddress: React.FC<MyInformationProps> = ({
         <div className="grid grid-cols-1 gap-y-2">
           <div className="grid grid-cols-2 gap-x-2">
             <Input
-              label="First name"
+              label="نام"
               name="first_name"
               defaultValue={billingAddress?.firstName || undefined} 
               required
               data-testid="billing-first-name-input"
             />
             <Input
-              label="Last name"
+              label="نام خانوادگی"
               name="last_name"
               defaultValue={billingAddress?.lastName || undefined} 
               required
@@ -128,34 +128,34 @@ const ProfileBillingAddress: React.FC<MyInformationProps> = ({
             />
           </div>
           <Input
-            label="Company"
+            label="شرکت"
             name="company"
             defaultValue={billingAddress?.company || undefined}
             data-testid="billing-company-input"
           />
           <Input
-            label="Address"
+            label="نشانی"
             name="address_1"
             defaultValue={billingAddress?.address1 || undefined} 
             required
             data-testid="billing-address-1-input"
           />
           <Input
-            label="Apartment, suite, etc."
+            label="واحد، پلاک و غیره"
             name="address_2"
             defaultValue={billingAddress?.address2 || undefined} 
             data-testid="billing-address-2-input"
           />
           <div className="grid grid-cols-[144px_1fr] gap-x-2">
             <Input
-              label="Postal code"
+              label="کد پستی"
               name="postal_code"
               defaultValue={billingAddress?.postalCode || undefined} 
               required
               data-testid="billing-postcal-code-input"
             />
             <Input
-              label="City"
+              label="شهر"
               name="city"
               defaultValue={billingAddress?.city || undefined}
               required
@@ -163,7 +163,7 @@ const ProfileBillingAddress: React.FC<MyInformationProps> = ({
             />
           </div>
           <Input
-            label="Province"
+            label="استان"
             name="province"
             defaultValue={billingAddress?.province || undefined}
             data-testid="billing-province-input"

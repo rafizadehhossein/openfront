@@ -21,18 +21,17 @@ const Register = ({ setCurrentView }: Props) => {
       data-testid="register-page"
     >
       <h1 className="text-base leading-6 font-semibold uppercase mb-6">
-        Become an Openfront Member
+        عضو Openfront شوید
       </h1>
       <p className="text-center text-sm leading-6 font-normal text-foreground mb-4">
-        Create your Openfront Member profile, and get access to an enhanced
-        shopping experience.
+        حساب Openfront بسازید و از تجربهٔ خرید بهتر استفاده کنید.
       </p>
       <form className="w-full flex flex-col" action={formAction}>
         <div className="flex flex-col w-full gap-y-2">
           <Input
             // label="First name"
             name="first_name"
-            placeholder="First Name"
+            placeholder="نام"
             required
             autoComplete="given-name"
             data-testid="first-name-input"
@@ -40,7 +39,7 @@ const Register = ({ setCurrentView }: Props) => {
           <Input
             // label="Last name"
             name="last_name"
-            placeholder="Last Name"
+            placeholder="نام خانوادگی"
             required
             autoComplete="family-name"
             data-testid="last-name-input"
@@ -48,7 +47,7 @@ const Register = ({ setCurrentView }: Props) => {
           <Input
             // label="Email"
             name="email"
-            placeholder="Email"
+            placeholder="ایمیل"
             required
             type="email"
             autoComplete="email"
@@ -57,7 +56,7 @@ const Register = ({ setCurrentView }: Props) => {
           <Input
             // label="Phone"
             name="phone"
-            placeholder="Phone Number"
+            placeholder="شمارهٔ تلفن"
             type="tel"
             autoComplete="tel"
             data-testid="phone-input"
@@ -65,7 +64,7 @@ const Register = ({ setCurrentView }: Props) => {
           <Input
             // label="Password"
             name="password"
-            placeholder="Password"
+            placeholder="رمز عبور"
             required
             type="password"
             autoComplete="new-password"
@@ -74,37 +73,37 @@ const Register = ({ setCurrentView }: Props) => {
         </div>
         <ErrorMessage error={message} data-testid="register-error" />
         <span className="text-center text-foreground text-xs leading-5 font-normal mt-6">
-          By creating an account, you agree to Openfront&apos;s{" "}
+          با ساخت حساب، این موارد Openfront را می‌پذیرید:{" "}
           <a
             href="https://www.openship.org/privacy-policy"
             target="_blank"
             rel="noreferrer"
             className="underline"
           >
-            Privacy Policy
+            سیاست حریم خصوصی
           </a>{" "}
-          and{" "}
+          و{" "}
           <a
             href="https://www.openship.org/terms-of-service"
             target="_blank"
             rel="noreferrer"
             className="underline"
           >
-            Terms of Use
+            شرایط استفاده
           </a>
           .
         </span>
         <SubmitButton className="w-full mt-6" data-testid="register-button">
-          Join
+          عضویت
         </SubmitButton>
       </form>
       <span className="text-center text-foreground text-xs leading-5 font-normal mt-6">
-        Already a member?{" "}
+        قبلاً عضو شده‌اید؟{" "}
         <button
           onClick={() => setCurrentView(LOGIN_VIEW.SIGN_IN)}
           className="underline"
         >
-          Sign in
+          ورود
         </button>
         .
       </span>

@@ -28,7 +28,7 @@ const CountrySelect = forwardRef<
   NativeSelectProps & {
     region?: any
   }
->(({ placeholder = "Country", region, defaultValue, value, onChange, ...props }, ref) => {
+>(({ placeholder = "کشور", region, defaultValue, value, onChange, ...props }, ref) => {
   const id = useId()
   const innerRef = useRef<HTMLSelectElement>(null)
   const [selectedValue, setSelectedValue] = useState<string | undefined>(value as string || defaultValue as string)
@@ -42,7 +42,7 @@ const CountrySelect = forwardRef<
     return region.countries?.map((country: any) => ({
       value: country.iso2,
       label: country.name,
-      continent: country.continent || "Other"
+      continent: country.continent || "سایر"
     })) || []
   }, [region])
 
@@ -74,7 +74,7 @@ const CountrySelect = forwardRef<
     const grouped: Record<string, CountryOption[]> = {}
 
     countryOptions.forEach((option: CountryOption) => {
-      const continent = option.continent || "Other"
+      const continent = option.continent || "سایر"
       if (!grouped[continent]) {
         grouped[continent] = []
       }

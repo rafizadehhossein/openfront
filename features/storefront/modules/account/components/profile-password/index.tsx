@@ -36,9 +36,9 @@ const ProfilePassword: React.FC<MyInformationProps> = ({ customer }) => {
       className="w-full"
     >
       <AccountInfo
-        label="Password"
+        label="رمز عبور"
         currentInfo={
-          <span>The password is not shown for security reasons</span>
+          <span>رمز عبور برای امنیت نمایش داده نمی‌شود</span>
         }
         isSuccess={successState}
         isError={!!state.error} 
@@ -48,21 +48,21 @@ const ProfilePassword: React.FC<MyInformationProps> = ({ customer }) => {
       >
         <div className="grid grid-cols-2 gap-4">
           <Input
-            label="Old password"
+            label="رمز فعلی"
             name="oldPassword" 
             required
             type="password"
             data-testid="old-password-input"
           />
           <Input
-            label="New password"
+            label="رمز جدید"
             type="password"
             name="newPassword" 
             required
             data-testid="new-password-input"
           />
           <Input
-            label="Confirm password"
+            label="تکرار رمز جدید"
             type="password"
             name="confirmPassword" 
             required

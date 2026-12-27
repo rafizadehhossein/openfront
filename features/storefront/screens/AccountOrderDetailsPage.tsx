@@ -19,7 +19,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
   return {
     title: `Order #${order.displayId}`,
-    description: `View your order`,
+    description: "مشاهدهٔ سفارش",
   }
 }
 
