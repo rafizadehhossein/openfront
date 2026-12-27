@@ -85,11 +85,11 @@ export default function MobileActions({
       >
         {/* Panel header */}
         <div className="flex items-center justify-between px-5 py-4 border-b">
-          <h2 className="text-lg font-semibold">Select Options</h2>
+          <h2 className="text-lg font-semibold">انتخاب گزینه‌ها</h2>
           <button
             onClick={() => setIsOpen(false)}
             className="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 active:bg-gray-200 transition-colors"
-            aria-label="Close options"
+            aria-label="بستن گزینه‌ها"
           >
             <X className="w-5 h-5" />
           </button>
@@ -122,12 +122,12 @@ export default function MobileActions({
             className="w-full"
           >
             {isAdding
-              ? "Adding..."
+              ? "در حال افزودن..."
               : !variant
-              ? "Select variant"
+              ? "گزینه را انتخاب کنید"
               : !inStock
-              ? "Out of stock"
-              : "Add to cart"}
+              ? "ناموجود"
+              : "افزودن به سبد"}
           </Button>
         </div>
       </div>
@@ -160,7 +160,7 @@ export default function MobileActions({
               >
                 <span className="flex items-center justify-between w-full">
                   <span className="truncate">
-                    {variant ? Object.values(options).filter(Boolean).join(" / ") : "Select Options"}
+                    {variant ? Object.values(options).filter(Boolean).join(" / ") : "انتخاب گزینه‌ها"}
                   </span>
                   <ChevronUp
                     className={cn(
@@ -176,12 +176,12 @@ export default function MobileActions({
               disabled={!inStock || !variant || !!isAdding}
             >
               {isAdding
-                ? "Adding..."
+                ? "در حال افزودن..."
                 : !variant
-                ? "Select variant"
+                ? "گزینه را انتخاب کنید"
                 : !inStock
-                ? "Out of stock"
-                : "Add to cart"}
+                ? "ناموجود"
+                : "افزودن به سبد"}
             </Button>
           </div>
         </div>

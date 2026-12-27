@@ -30,7 +30,7 @@ const StoreTemplate = ({
       <RefinementList sortBy={sort} />
       <div className="w-full">
         <div className="mb-6 text-3xl font-semibold">
-          <h1 data-testid="store-page-title">{search ? `Results for “${search}”` : "All products"}</h1>
+          <h1 data-testid="store-page-title">{search ? `Results for “${search}”` : "همهٔ محصولات"}</h1>
         </div>
         <StoreSearch initialQuery={search} />
         <Suspense key={search} fallback={<SkeletonProductGrid />}>

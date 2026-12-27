@@ -13,7 +13,7 @@ import InteractiveLink from "@/features/storefront/modules/common/components/int
 import { Metadata } from "next"
 
 export const metadata = {
-  title: "Checkout",
+  title: "تکمیل خرید",
 };
 
 const fetchCart = async (countryCode: string) => {
@@ -58,10 +58,10 @@ export function CheckoutLayout({
           >
             <ChevronDown className="rotate-90 shrink-0" size={16} />
             <span className="mt-px hidden lg:block text-xs font-medium leading-5 truncate">
-              Back to shopping cart
+              بازگشت به سبد خرید
             </span>
             <span className="mt-px hidden sm:block lg:hidden text-xs font-medium leading-5 truncate">
-              Back
+              بازگشت
             </span>
           </LocalizedClientLink>
           <div>
@@ -80,17 +80,17 @@ export function CheckoutLayout({
 
 export const NotFoundMetadata: Metadata = {
   title: "404",
-  description: "Something went wrong",
+  description: "مشکلی پیش آمد",
 }
 
 export function CheckoutNotFound() {
   return (
     <div className="flex flex-col gap-4 items-center justify-center min-h-[calc(100vh-64px)]">
-      <h1 className="text-2xl font-semibold text-foreground">Page not found</h1>
+      <h1 className="text-2xl font-semibold text-foreground">صفحه پیدا نشد</h1>
       <p className="text-xs font-normal text-foreground">
-        The page you tried to access does not exist.
+        صفحه‌ای که می‌خواهید وجود ندارد.
       </p>
-      <InteractiveLink href="/">Go to frontpage</InteractiveLink>
+      <InteractiveLink href="/">رفتن به صفحهٔ اصلی</InteractiveLink>
     </div>
   )
 }

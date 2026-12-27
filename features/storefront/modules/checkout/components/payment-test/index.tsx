@@ -8,10 +8,10 @@ interface PaymentTestProps {
 
 const PaymentTest = ({ className, provider = "general" }: PaymentTestProps) => {
   const providerText = provider === "stripe"
-    ? "Stripe Test Mode"
+    ? "حالت آزمایشی Stripe"
     : provider === "paypal"
     ? "PayPal Sandbox"
-    : "Test Mode"
+    : "حالت آزمایشی"
 
   return (
     <Badge
@@ -20,7 +20,7 @@ const PaymentTest = ({ className, provider = "general" }: PaymentTestProps) => {
     >
       <FlaskConical className="w-3 h-3 me-1" />
       <span className="font-medium">{providerText}</span>
-      <span className="ms-1 font-normal">– Do not enter real payment info</span>
+      <span className="ms-1 font-normal">– اطلاعات پرداخت واقعی وارد نکنید</span>
     </Badge>
   )
 }

@@ -11,8 +11,8 @@ export async function generateMetadata(): Promise<Metadata> {
   const store = await getStore()
 
   return {
-    title: store?.homepageTitle || store?.name || "Openfront Next.js Starter",
-    description: store?.homepageDescription || "A performant frontend e-commerce starter template with Next.js 16 and Openfront.",
+    title: store?.homepageTitle || store?.name || "فروشگاه Openfront",
+    description: store?.homepageDescription || "قالب سریع فروشگاه اینترنتی با Next.js 16 و Openfront.",
   }
 }
 

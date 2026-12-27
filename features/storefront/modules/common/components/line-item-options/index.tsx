@@ -18,7 +18,7 @@ const LineItemOptions = ({
       )}
       {variant?.sku && (
         <p className="inline-block w-full overflow-hidden text-ellipsis">
-          SKU: {variant.sku}
+          کد کالا: {variant.sku}
         </p>
       )}
     </div>

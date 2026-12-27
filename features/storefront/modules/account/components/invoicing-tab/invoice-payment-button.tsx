@@ -73,7 +73,7 @@ const InvoicePaymentButton: React.FC<InvoicePaymentButtonProps> = ({
         />
       )
     default:
-      return <Button disabled size="lg">Select a payment method</Button>
+      return <Button disabled size="lg">روش پرداخت را انتخاب کنید</Button>
   }
 }
 
@@ -100,7 +100,7 @@ const StripeInvoicePaymentButton: React.FC<StripeInvoicePaymentButtonProps> = ({
         onPaymentSuccess?.() // Close dialog
         router.push(`/account/invoices?invoice=${result.invoice?.id || invoice.id}`)
       } else {
-        setErrorMessage(result?.message || result?.error || 'Payment completion failed');
+        setErrorMessage(result?.message || result?.error || "تکمیل پرداخت ناموفق بود");
       }
     } catch (err: any) {
       setErrorMessage(err.message)
@@ -124,7 +124,7 @@ const StripeInvoicePaymentButton: React.FC<StripeInvoicePaymentButtonProps> = ({
 
     if (!stripe || !elements || !card || !invoice || !session?.data?.clientSecret || !session.id) {
       setSubmitting(false)
-      setErrorMessage("Stripe not initialized or payment session not found.")
+      setErrorMessage("Stripe آماده نیست یا نشست پرداخت پیدا نشد.")
       return
     }
 
@@ -144,17 +144,17 @@ const StripeInvoicePaymentButton: React.FC<StripeInvoicePaymentButtonProps> = ({
       );
 
       if (confirmError) {
-        setErrorMessage(confirmError.message || "Payment confirmation failed.");
+        setErrorMessage(confirmError.message || "تأیید پرداخت ناموفق بود.");
         return;
       }
 
       if (paymentIntent?.status === 'succeeded' || paymentIntent?.status === 'requires_capture') {
         await onPaymentCompleted(session.id);
       } else {
-        setErrorMessage("Payment was not successful. Please try again.");
+        setErrorMessage("پرداخت انجام نشد. دوباره تلاش کنید.");
       }
     } catch (error: any) {
-      setErrorMessage(error.message || "An error occurred during payment processing.")
+      setErrorMessage(error.message || "هنگام پردازش پرداخت خطایی رخ داد.")
     } finally {
       setSubmitting(false)
     }
@@ -174,7 +174,7 @@ const StripeInvoicePaymentButton: React.FC<StripeInvoicePaymentButtonProps> = ({
         ) : (
           <RiSecurePaymentLine className="me-2 h-4 w-4 opacity-60" />
         )}
-        Pay Invoice
+        پرداخت صورت‌حساب
       </Button>
       {errorMessage && (
         <div className="mt-2 text-sm text-red-600" data-testid="stripe-invoice-payment-error-message">
@@ -216,7 +216,7 @@ const ManualInvoicePaymentButton = ({ invoice, onPaymentSuccess, "data-testid": 
     )
     
     if (!session?.id) {
-      setErrorMessage("Payment session not found. Please refresh and try again.");
+      setErrorMessage("نشست پرداخت پیدا نشد. صفحه را تازه کنید و دوباره تلاش کنید.");
       setSubmitting(false);
       return;
     }
@@ -239,7 +239,7 @@ const ManualInvoicePaymentButton = ({ invoice, onPaymentSuccess, "data-testid": 
         ) : (
           <RiSecurePaymentLine className="me-2 h-4 w-4 opacity-60" />
         )}
-        Pay Invoice
+        پرداخت صورت‌حساب
       </Button>
       {errorMessage && (
         <div className="mt-2 text-sm text-red-600" data-testid="manual-invoice-payment-error-message">
@@ -290,7 +290,7 @@ const PayPalInvoicePaymentButton: React.FC<PayPalInvoicePaymentButtonProps> = ({
     setSubmitting(true)
     
     if (!session?.id) {
-      setErrorMessage("PayPal payment session not found.")
+      setErrorMessage("نشست پرداخت PayPal پیدا نشد.")
       setSubmitting(false)
       return
     }
@@ -300,7 +300,7 @@ const PayPalInvoicePaymentButton: React.FC<PayPalInvoicePaymentButtonProps> = ({
     try {
       await onPaymentCompleted(session.id)
     } catch (error: any) {
-      setErrorMessage(error.message || "An error occurred during payment processing.")
+      setErrorMessage(error.message || "هنگام پردازش پرداخت خطایی رخ داد.")
     } finally {
       setSubmitting(false)
     }
@@ -313,7 +313,7 @@ const PayPalInvoicePaymentButton: React.FC<PayPalInvoicePaymentButtonProps> = ({
   }
 
   if (!session?.data?.orderId) {
-    return <div className="text-sm text-red-600">PayPal order ID not found.</div>;
+    return <div className="text-sm text-red-600">شناسهٔ سفارش PayPal پیدا نشد.</div>;
   }
 
   return (

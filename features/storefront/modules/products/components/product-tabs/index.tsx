@@ -48,11 +48,11 @@ const ProductTabs = ({ product }: ProductTabsProps) => {
 
   const tabs = [
     {
-      label: "Product Information",
+      label: "اطلاعات محصول",
       component: <ProductInfoTab product={product} />,
     },
     {
-      label: "Shipping & Returns",
+      label: "ارسال و مرجوعی",
       component: <ShippingInfoTab />,
     },
   ]
@@ -121,11 +121,11 @@ const ProductInfoTab = ({ product }: ProductTabsProps) => {
 
   // Only the details this product has: no rows of dashes.
   const rows = [
-    ["Material", product.material],
-    ["Country of origin", product.originCountry],
-    ["Type", product.productType?.value],
-    ["Weight", weightMeasurement ? `${weightMeasurement.value} ${weightMeasurement.unit}` : null],
-    ["Dimensions", dimensionsString],
+    ["جنس", product.material],
+    ["کشور سازنده", product.originCountry],
+    ["نوع", product.productType?.value],
+    ["وزن", weightMeasurement ? `${weightMeasurement.value} ${weightMeasurement.unit}` : null],
+    ["ابعاد", dimensionsString],
   ].filter((row): row is [string, string] => !!row[1]);
 
   return (
@@ -140,7 +140,7 @@ const ProductInfoTab = ({ product }: ProductTabsProps) => {
           ))}
         </div>
       ) : (
-        <p>See the description above for details.</p>
+        <p>برای جزئیات، توضیحات بالا را ببینید.</p>
       )}
     </div>
   )
@@ -153,31 +153,27 @@ const ShippingInfoTab = () => {
         <div className="flex items-start gap-x-2">
           <FastDelivery />
           <div>
-            <span className="font-semibold">Fast delivery</span>
+            <span className="font-semibold">ارسال سریع</span>
             <p className="max-w-sm">
-              Your package will arrive in 3-5 business days at your pick up
-              location or in the comfort of your home.
+              بسته طی ۳ تا ۵ روز کاری به محل تحویل یا در منزل به دستتان می‌رسد.
             </p>
           </div>
         </div>
         <div className="flex items-start gap-x-2">
           <Refresh />
           <div>
-            <span className="font-semibold">Simple exchanges</span>
+            <span className="font-semibold">تعویض آسان</span>
             <p className="max-w-sm">
-              Is the fit not quite right? No worries - we&apos;ll exchange your
-              product for a new one.
+              اندازه مناسب نیست؟ نگران نباشید، آن را با کالای جدید تعویض می‌کنیم.
             </p>
           </div>
         </div>
         <div className="flex items-start gap-x-2">
           <Back />
           <div>
-            <span className="font-semibold">Easy returns</span>
+            <span className="font-semibold">مرجوعی آسان</span>
             <p className="max-w-sm">
-              Just return your product and we&apos;ll refund your money. No
-              questions asked – we&apos;ll do our best to make sure your return
-              is hassle-free.
+              کافی است کالا را برگردانید تا پولتان را پس بدهیم. بدون سؤال و با کمترین دردسر.
             </p>
           </div>
         </div>

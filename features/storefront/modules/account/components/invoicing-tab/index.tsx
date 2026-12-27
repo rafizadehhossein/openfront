@@ -117,14 +117,14 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
 
   if (tokenState.success && 'token' in tokenState) {
     toast({
-      title: "Token regenerated",
-      description: "Copy it now. It will not be shown again.",
+      title: "توکن دوباره ساخته شد",
+      description: "همین حالا آن را کپی کنید. دوباره نمایش داده نمی‌شود.",
     })
   }
 
   if (tokenState.error) {
     toast({
-      title: "Error",
+      title: "خطا",
       description: tokenState.error,
       variant: "destructive",
     })
@@ -145,27 +145,27 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
             <Zap className="w-4 h-4 fill-emerald-200 stroke-emerald-400 dark:stroke-emerald-600 dark:fill-emerald-900" />
           </div>
         </div>
-        <h2 className="text-foreground font-medium mt-6">Business Account</h2>
+        <h2 className="text-foreground font-medium mt-6">حساب تجاری</h2>
         <div className="text-sm text-muted-foreground mt-1">
-          <p className="mb-4">Setting up a business account gives you the ability to streamline your ordering process with flexible payment terms.</p>
+          <p className="mb-4">با حساب تجاری می‌توانید با شرایط پرداخت منعطف، سفارش دادن را ساده‌تر کنید.</p>
           <div className="flex flex-col space-y-3 my-6 items-center">
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-indigo-400">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Ideal for wholesale, distribution, and bulk purchasing
+              مناسب عمده‌فروشی، پخش و خرید انبوه
             </span>
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-orange-500">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Let AI assistants create carts and place orders on your behalf
+              دستیارهای هوش مصنوعی از طرف شما سبد بسازند و سفارش ثبت کنند
             </span>
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-emerald-400">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Pay once monthly with flexible payment terms
+              ماهی یک بار با شرایط منعطف پرداخت کنید
             </span>
           </div>
         </div>
@@ -189,56 +189,56 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
             <Zap className="w-4 h-4 fill-emerald-200 stroke-emerald-400 dark:stroke-emerald-600 dark:fill-emerald-900" />
           </div>
         </div>
-        <h2 className="text-foreground font-medium mt-6">Business Account</h2>
+        <h2 className="text-foreground font-medium mt-6">حساب تجاری</h2>
         <div className="text-sm text-muted-foreground mt-1">
-          <p className="mb-4">Your business account request is currently being reviewed by our team.</p>
+          <p className="mb-4">تیم ما در حال بررسی درخواست حساب تجاری شماست.</p>
           <div className="flex flex-col space-y-3 my-6 items-center">
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-indigo-400">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Ideal for wholesale, distribution, and bulk purchasing
+              مناسب عمده‌فروشی، پخش و خرید انبوه
             </span>
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-orange-500">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Let AI assistants create carts and place orders on your behalf
+              دستیارهای هوش مصنوعی از طرف شما سبد بسازند و سفارش ثبت کنند
             </span>
             <span className="size-max flex items-center whitespace-nowrap ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-1 px-2.5 text-sm font-medium rounded-lg">
               <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-emerald-400">
                 <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
               </svg>
-              Pay once monthly with flexible payment terms
+              ماهی یک بار با شرایط منعطف پرداخت کنید
             </span>
           </div>
         </div>
         <Button disabled size="lg" className="mb-6">
           <Clock className="h-4 w-4 me-2 opacity-60" />
-          Request Pending
+          درخواست در انتظار
         </Button>
         <div className="max-w-md mx-auto bg-white shadow-xs ring-1 ring-inset ring-gray-950/5 rounded-[12px] p-6 text-center relative before:absolute before:inset-1 before:shadow-[0px_1px_2px_0px_rgba(0,0,0,0.1),0px_3px_3px_0px_rgba(0,0,0,0.09),1px_8px_5px_0px_rgba(0,0,0,0.05),2px_21px_6px_0px_rgba(0,0,0,0),0px_0px_0px_1px_rgba(0,0,0,0.08),1px_13px_5px_0px_rgba(0,0,0,0.01),0px_-2px_2px_0px_rgba(0,0,0,0.13)_inset] before:ring-1 before:ring-gray-950/5 before:rounded-[8px]">
           <div className="relative flex shrink-0 items-center justify-center size-12 rounded-[12px] bg-white shadow-xs ring-1 ring-inset ring-gray-950/5 mx-auto mb-4 before:absolute before:inset-1 before:shadow-[0px_1px_2px_0px_rgba(0,0,0,0.1),0px_3px_3px_0px_rgba(0,0,0,0.09),1px_8px_5px_0px_rgba(0,0,0,0.05),2px_21px_6px_0px_rgba(0,0,0,0),0px_0px_0px_1px_rgba(0,0,0,0.08),1px_13px_5px_0px_rgba(0,0,0,0.01),0px_-2px_2px_0px_rgba(0,0,0,0.13)_inset] before:ring-1 before:ring-gray-950/5 before:rounded-[8px]">
             <Clock className="w-5 h-5 text-gray-600 z-1" />
           </div>
-          <h3 className="text-lg font-semibold text-gray-900 mb-2">Under Review</h3>
-          <p className="text-gray-600 mb-6">Your business account application is being reviewed by our team. This typically takes 1-2 business days.</p>
+          <h3 className="text-lg font-semibold text-gray-900 mb-2">در حال بررسی</h3>
+          <p className="text-gray-600 mb-6">درخواست حساب تجاری شما در حال بررسی است. معمولاً ۱ تا ۲ روز کاری طول می‌کشد.</p>
           <div className="space-y-4 text-start">
             <div className="flex items-start gap-3">
               <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-              <p className="text-sm text-gray-700">Our team will verify your business information</p>
+              <p className="text-sm text-gray-700">تیم ما اطلاعات کسب‌وکار شما را تأیید می‌کند</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-              <p className="text-sm text-gray-700">You'll receive an email notification once approved</p>
+              <p className="text-sm text-gray-700">پس از تأیید، ایمیل دریافت می‌کنید</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-              <p className="text-sm text-gray-700">Upon approval, you'll get your API customer token</p>
+              <p className="text-sm text-gray-700">پس از تأیید، توکن مشتری API را دریافت می‌کنید</p>
             </div>
             <div className="flex items-start gap-3">
               <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-              <p className="text-sm text-gray-700">Start placing orders immediately after approval</p>
+              <p className="text-sm text-gray-700">بلافاصله پس از تأیید سفارش دهید</p>
             </div>
           </div>
         </div>
@@ -257,18 +257,18 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <div>
-                <h1 className="text-2xl font-semibold text-foreground">Business Account Active</h1>
-                <p className="text-muted-foreground mb-3">Your business account is active and ready for API orders.</p>
+                <h1 className="text-2xl font-semibold text-foreground">حساب تجاری فعال</h1>
+                <p className="text-muted-foreground mb-3">حساب تجاری شما فعال و آمادهٔ سفارش از طریق API است.</p>
                 <span className="size-max flex items-center whitespace-nowrap rounded-full ring-1 ring-inset bg-white text-gray-900 ring-gray-200 shadow-xs gap-1.5 py-0.5 px-2 text-sm font-medium">
                   <svg width="8" height="8" viewBox="0 0 8 8" fill="none" className="text-indigo-400">
                     <circle cx="4" cy="4" r="2.5" fill="currentColor" stroke="currentColor"></circle>
                   </svg>
-                  {businessAccount?.status === 'active' ? 'Active' 
-                    : businessAccount?.status === 'suspended' ? 'Suspended'
-                    : businessAccount?.status === 'not_approved' ? 'Not Approved'
-                    : businessAccount?.status === 'overdue' ? 'Overdue'
-                    : businessAccount?.status === 'paid' ? 'Paid'
-                    : 'Unknown'}
+                  {businessAccount?.status === 'active' ? "فعال" 
+                    : businessAccount?.status === 'suspended' ? "معلق"
+                    : businessAccount?.status === 'not_approved' ? "تأیید نشده"
+                    : businessAccount?.status === 'overdue' ? "سررسید گذشته"
+                    : businessAccount?.status === 'paid' ? "پرداخت‌شده"
+                    : "نامشخص"}
                 </span>
               </div>
               <DropdownMenu>
@@ -282,13 +282,13 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                     onClick={() => setShowPaymentDialog(true)}
                     disabled={!hasUnpaidItems}
                   >
-                    {hasUnpaidItems ? 'Pay Outstanding Balance' : 'No Outstanding Balance'}
+                    {hasUnpaidItems ? "پرداخت مانده‌حساب" : "مانده‌ای ندارید"}
                   </DropdownMenuItem>
                   <DropdownMenuItem>
-                    Request Credit Increase
+                    درخواست افزایش اعتبار
                   </DropdownMenuItem>
                   <DropdownMenuItem>
-                    Email Account
+                    ایمیل به بخش حساب‌ها
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
@@ -299,18 +299,18 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Account Balance */}
             <div className="space-y-6">
-              <h2 className="text-xl font-medium text-foreground">Account Balance</h2>
+              <h2 className="text-xl font-medium text-foreground">مانده‌حساب</h2>
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-2">
-                  <span className="text-muted-foreground">Current Balance:</span>
+                  <span className="text-muted-foreground">ماندهٔ فعلی:</span>
                   <span className="text-2xl font-semibold text-foreground">{businessAccount.formattedTotalOwedInAccountCurrency}</span>
                 </div>
                 <div className="flex justify-between items-center py-2">
-                  <span className="text-muted-foreground">Credit Limit:</span>
+                  <span className="text-muted-foreground">سقف اعتبار:</span>
                   <span className="text-lg font-medium text-foreground">{businessAccount.formattedCreditLimit}</span>
                 </div>
                 <div className="flex justify-between items-center py-2">
-                  <span className="text-muted-foreground">Available Credit:</span>
+                  <span className="text-muted-foreground">اعتبار موجود:</span>
                   <span className="text-lg font-medium text-green-600">{businessAccount.formattedAvailableCreditInAccountCurrency}</span>
                 </div>
               </div>
@@ -318,12 +318,12 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
 
             {/* API Access */}
             <div className="space-y-6">
-              <h2 className="text-xl font-medium text-foreground">API Access</h2>
+              <h2 className="text-xl font-medium text-foreground">دسترسی API</h2>
               <div className="space-y-6">
                 <div className="space-y-3">
-                  <Label className="text-sm font-medium text-foreground">Customer Token</Label>
+                  <Label className="text-sm font-medium text-foreground">توکن مشتری</Label>
                   <p className="text-xs text-muted-foreground">
-                    Use this token for API requests to place orders on your account.
+                    از این توکن در درخواست‌های API برای ثبت سفارش روی حساب خود استفاده کنید.
                   </p>
                   <div className="relative">
                     <Input 
@@ -338,7 +338,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                             <button
                               onClick={copyToken}
                               className="text-muted-foreground/80 hover:text-foreground focus-visible:border-ring focus-visible:ring-ring/50 flex h-full w-9 items-center justify-center transition-[color,box-shadow] outline-none focus:z-10 focus-visible:ring-[3px] disabled:pointer-events-none disabled:cursor-not-allowed"
-                              aria-label={tokenCopied ? "Copied" : "Copy to clipboard"}
+                              aria-label={tokenCopied ? "کپی شد" : "کپی"}
                               disabled={tokenCopied || !currentToken}
                             >
                               <div
@@ -364,7 +364,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                             </button>
                           </TooltipTrigger>
                           <TooltipContent className="px-2 py-1 text-xs">
-                            Copy to clipboard
+                            کپی
                           </TooltipContent>
                         </Tooltip>
                       </TooltipProvider>
@@ -374,13 +374,13 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                             <button
                               onClick={handleTokenRegenerate}
                               className="text-muted-foreground/80 hover:text-foreground focus-visible:border-ring focus-visible:ring-ring/50 flex h-full w-9 items-center justify-center rounded-e-md transition-[color,box-shadow] outline-none focus:z-10 focus-visible:ring-[3px] disabled:pointer-events-none disabled:cursor-not-allowed"
-                              aria-label="Regenerate token"
+                              aria-label="ساخت دوبارهٔ توکن"
                             >
                               <RefreshCw size={16} aria-hidden="true" />
                             </button>
                           </TooltipTrigger>
                           <TooltipContent className="px-2 py-1 text-xs">
-                            Regenerate token
+                            ساخت دوبارهٔ توکن
                           </TooltipContent>
                         </Tooltip>
                       </TooltipProvider>
@@ -393,7 +393,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
 
           {/* Recent Orders */}
           <div className="space-y-6">
-            <h2 className="text-xl font-medium text-foreground">Recent Orders</h2>
+            <h2 className="text-xl font-medium text-foreground">سفارش‌های اخیر</h2>
 
             {orders.length > 0 ? (
               <Tabs defaultValue="all">
@@ -408,7 +408,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         size={16}
                         aria-hidden="true"
                       />
-                      All
+                      همه
                       <span className="ms-1.5 text-xs opacity-60">{orderCounts.all}</span>
                     </TabsTrigger>
                     <TabsTrigger
@@ -420,7 +420,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         size={16}
                         aria-hidden="true"
                       />
-                      Paid
+                      پرداخت‌شده
                       <span className="ms-1.5 text-xs opacity-60">{orderCounts.paid}</span>
                     </TabsTrigger>
                     <TabsTrigger
@@ -432,7 +432,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                         size={16}
                         aria-hidden="true"
                       />
-                      Unpaid
+                      پرداخت‌نشده
                       <span className="ms-1.5 text-xs opacity-60">{orderCounts.unpaid}</span>
                     </TabsTrigger>
                   </TabsList>
@@ -458,7 +458,7 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                     ))}
                   </div>
                   {filterOrdersByStatus('paid').length === 0 && (
-                    <p className="text-gray-500 text-center py-8">No paid orders yet.</p>
+                    <p className="text-gray-500 text-center py-8">هنوز سفارش پرداخت‌شده‌ای ندارید.</p>
                   )}
                 </TabsContent>
                 
@@ -471,12 +471,12 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
                     ))}
                   </div>
                   {filterOrdersByStatus('unpaid').length === 0 && (
-                    <p className="text-gray-500 text-center py-8">No unpaid orders.</p>
+                    <p className="text-gray-500 text-center py-8">سفارش پرداخت‌نشده‌ای ندارید.</p>
                   )}
                 </TabsContent>
               </Tabs>
             ) : (
-              <p className="text-muted-foreground">No orders yet. Start placing orders using your customer token!</p>
+              <p className="text-muted-foreground">هنوز سفارشی ندارید. با توکن مشتری خود سفارش دهید!</p>
             )}
           </div>
 
@@ -504,15 +504,15 @@ const InvoicingTab = ({ customer, businessAccount, businessAccountRequest, order
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-red-100 mx-auto">
               <Info className="h-6 w-6 text-red-600" />
             </div>
-            <h3 className="text-lg font-semibold text-red-800">Account Suspended</h3>
+            <h3 className="text-lg font-semibold text-red-800">حساب معلق شده است</h3>
             <p className="text-gray-600">
-              Your business account has been suspended. Please contact our billing team.
+              حساب تجاری شما معلق شده است. با بخش مالی تماس بگیرید.
             </p>
             
             <div className="flex gap-4 justify-center pt-4">
               <Button variant="outline">
                 <Mail className="h-4 w-4 me-2" />
-                Contact Billing
+                تماس با بخش مالی
               </Button>
             </div>
           </div>

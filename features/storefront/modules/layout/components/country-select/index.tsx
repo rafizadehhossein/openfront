@@ -46,7 +46,7 @@ const CountrySelect = ({ regions }: CountrySelectProps) => {
           country: c.iso2,
           region: r.id,
           label: c.name,
-          continent: c.continent || "Other"
+          continent: c.continent || "سایر"
         }))
       })
       .flat()
@@ -55,7 +55,7 @@ const CountrySelect = ({ regions }: CountrySelectProps) => {
     // Group by continent
     const grouped: Record<string, CountryOption[]> = {}
     allOptions?.forEach(option => {
-      const continent = option.continent || "Other"
+      const continent = option.continent || "سایر"
       if (!grouped[continent]) {
         grouped[continent] = []
       }
@@ -93,7 +93,7 @@ const CountrySelect = ({ regions }: CountrySelectProps) => {
           id={id}
           className="w-full py-1 [&>span_svg]:text-muted-foreground/80 [&>span]:flex [&>span]:items-center [&>span]:gap-2 [&>span_svg]:shrink-0"
         >
-          <SelectValue placeholder="Select country">
+          <SelectValue placeholder="انتخاب کشور">
             {current && (
               <span className="flex items-center gap-2">
                 <span className="text-lg leading-none">

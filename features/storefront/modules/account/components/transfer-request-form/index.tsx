@@ -29,11 +29,11 @@ export default function TransferRequestForm() {
       <div className="grid sm:grid-cols-2 items-center gap-x-8 gap-y-4 w-full">
         <div className="flex flex-col gap-y-1">
           <h3 className="text-lg text-foreground font-semibold">
-            Order transfers
+            انتقال سفارش
           </h3>
           <p className="text-sm font-normal text-muted-foreground">
-            Can&apos;t find the order you are looking for?
-            <br /> Connect an order to your account.
+            سفارش خود را پیدا نمی‌کنید؟
+            <br /> سفارش را به حساب خود متصل کنید.
           </p>
         </div>
         <form
@@ -41,12 +41,12 @@ export default function TransferRequestForm() {
           className="flex flex-col gap-y-1 sm:items-end"
         >
           <div className="flex flex-col gap-y-2 w-full">
-            <Input className="w-full" name="order_id" placeholder="Order ID" />
+            <Input className="w-full" name="order_id" placeholder="شمارهٔ سفارش" />
             <SubmitButton
               variant="secondary"
               className="w-fit whitespace-nowrap self-end"
             >
-              Request transfer
+              درخواست انتقال
             </SubmitButton>
           </div>
         </form>
@@ -62,10 +62,10 @@ export default function TransferRequestForm() {
             <CheckCircle className="w-4 h-4 text-emerald-500" />
             <div className="flex flex-col gap-y-1">
               <p className="text-sm font-medium text-foreground">
-                Transfer for order {state.order?.id} requested
+                درخواست انتقال سفارش {state.order?.id} ثبت شد
               </p>
               <p className="text-sm font-normal text-muted-foreground">
-                Transfer request email sent to {state.order?.email}
+                ایمیل درخواست انتقال فرستاده شد به {state.order?.email}
               </p>
             </div>
           </div>

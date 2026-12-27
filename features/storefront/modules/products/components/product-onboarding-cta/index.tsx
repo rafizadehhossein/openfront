@@ -15,13 +15,13 @@ async function ProductOnboardingCta() {
     <div className="max-w-4xl h-full bg-muted w-full p-8">
       <div className="flex flex-col gap-y-4 center">
         <p className="text-foreground text-xl">
-          Your demo product was successfully created! 🎉
+          محصول نمونهٔ شما ساخته شد! 🎉
         </p>
         <p className="text-muted-foreground text-xs leading-5 font-normal">
-          You can now continue setting up your store in the admin.
+          حالا می‌توانید راه‌اندازی فروشگاه را در پنل ادامه دهید.
         </p>
         <a href="http://localhost:7001/a/orders?onboarding_step=create_order_nextjs">
-          <Button className="w-full">Continue setup in admin</Button>
+          <Button className="w-full">ادامهٔ راه‌اندازی در پنل</Button>
         </a>
       </div>
     </div>

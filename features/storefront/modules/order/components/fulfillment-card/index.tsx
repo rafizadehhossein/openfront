@@ -54,15 +54,15 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
   if (!order.fulfillments || order.fulfillments.length === 0) {
     return (
       <div>
-        <h2 className="flex flex-row text-3xl font-medium my-6">Fulfillment</h2>
+        <h2 className="flex flex-row text-3xl font-medium my-6">ارسال سفارش</h2>
         <div className="flex items-center justify-center py-12 text-muted-foreground">
           <div className="text-center">
             <Package className="h-12 w-12 mx-auto mb-4 text-muted-foreground/50" />
             <p className="text-sm font-medium">
-              No fulfillment information available
+              اطلاعاتی دربارهٔ ارسال موجود نیست
             </p>
             <p className="text-sm text-muted-foreground mt-1">
-              Your order is being processed
+              سفارش شما در حال پردازش است
             </p>
           </div>
         </div>
@@ -96,7 +96,7 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
   const openPercentage = 100 - fulfilledPercentage;
 
   const formatDate = (dateString: string) => {
-    return new Date(dateString).toLocaleDateString("en-US", {
+    return new Date(dateString).toLocaleDateString("fa-IR", {
       year: "numeric",
       month: "long",
       day: "numeric",
@@ -118,12 +118,12 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
 
   return (
     <div>
-      <h2 className="flex flex-row text-3xl font-medium my-6">Fulfillment</h2>
+      <h2 className="flex flex-row text-3xl font-medium my-6">ارسال سفارش</h2>
 
       {/* Progress bar section - similar to platform fulfill page */}
       <div className="border rounded-lg p-6 mb-6 bg-muted/10">
         <h3 className="font-medium text-sm uppercase tracking-wider text-muted-foreground mb-4">
-          Fulfillment Overview
+          نمای کلی ارسال
         </h3>
 
         {/* Progress bar */}
@@ -141,7 +141,7 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
           <li className="flex items-center space-x-2.5">
             <span className="flex w-0.5 h-8 bg-blue-500" aria-hidden={true} />
             <div className="space-y-0.5">
-              <p className="text-sm text-muted-foreground">Fulfilled</p>
+              <p className="text-sm text-muted-foreground">ارسال‌شده</p>
               <p className="font-semibold text-foreground">
                 {lineItemStats.fulfilled}{" "}
                 <span className="font-normal text-muted-foreground">
@@ -152,7 +152,7 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
           </li>
           <li className="flex items-center space-x-2.5">
             <div className="space-y-0.5 text-end">
-              <p className="text-sm text-muted-foreground">Open</p>
+              <p className="text-sm text-muted-foreground">باقی‌مانده</p>
               <p className="font-semibold text-foreground">
                 {totalUnfulfilled}{" "}
                 <span className="font-normal text-muted-foreground">
@@ -212,7 +212,7 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
                   <div>
                     <div className="flex items-center gap-2">
                       <p className="font-medium">
-                        Shipment #{index + 1}
+                        مرسولهٔ #{index + 1}
                       </p>
                       <span
                         className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${
@@ -224,14 +224,14 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
                         }`}
                       >
                         {fulfillment.canceledAt
-                          ? "Cancelled"
+                          ? "لغوشده"
                           : hasTracking
-                          ? "Shipped"
-                          : "Fulfilled"}
+                          ? "ارسال‌شده"
+                          : "تکمیل‌شده"}
                       </span>
                     </div>
                      <p className="text-sm text-muted-foreground mt-1">
-                        {itemCount} item{itemCount !== 1 ? "s" : ""}
+                        {itemCount} قلم{itemCount !== 1 ? "s" : ""}
                       </p>
                     <p className="text-sm text-muted-foreground">
                       {formatDate(fulfillment.createdAt)}
@@ -256,12 +256,12 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
                         <div className="flex items-start gap-3">
                           <div className="flex-1">
                             <p className="text-sm font-medium text-slate-900 dark:text-slate-100">
-                              Tracking Information
+                              اطلاعات پیگیری
                             </p>
                             <div className="mt-1 space-y-1">
                               {fulfillment.shippingLabels[0].carrier && (
                                 <p className="text-xs text-slate-700 dark:text-slate-300">
-                                  Carrier:{" "}
+                                  شرکت حمل:{" "}
                                   <span className="font-medium">
                                     {fulfillment.shippingLabels[0].carrier.toUpperCase()}
                                   </span>
@@ -320,11 +320,11 @@ const FulfillmentCard: React.FC<FulfillmentCardProps> = ({ order }) => {
                             )}
                             <div className="flex items-center gap-2 mt-1">
                               <span className="text-xs text-muted-foreground">
-                                Qty: {item.quantity}
+                                تعداد: {item.quantity}
                               </span>
                               {item.lineItem.sku && (
                                 <span className="text-xs text-muted-foreground">
-                                  • SKU: {item.lineItem.sku}
+                                  • کد کالا: {item.lineItem.sku}
                                 </span>
                               )}
                             </div>

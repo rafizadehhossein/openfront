@@ -22,7 +22,7 @@ const LineItemPrice = ({
           <>
             <p>
               {style === "default" && (
-                <span className="text-muted-foreground">Original: </span>
+                <span className="text-muted-foreground">قیمت اصلی: </span>
               )}
               <span className="line-through text-muted-foreground">
                 {item.originalPrice}

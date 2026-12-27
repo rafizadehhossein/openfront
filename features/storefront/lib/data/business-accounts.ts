@@ -161,13 +161,13 @@ export async function submitBusinessAccountRequest(prevState: any, formData: For
 
     return {
       success: true,
-      message: 'Business account request submitted successfully',
+      message: "درخواست حساب تجاری ثبت شد",
       data: createBusinessAccountRequest
     };
   } catch (error: any) {
     return {
       success: false,
-      error: error.message || 'Failed to submit business account request'
+      error: error.message || "ثبت درخواست حساب تجاری ناموفق بود"
     };
   }
 }
@@ -192,12 +192,12 @@ export async function regenerateCustomerToken(prevState: any, formData: FormData
     return {
       success: regenerateCustomerToken.success,
       token: regenerateCustomerToken.token,
-      message: regenerateCustomerToken.success ? 'Token regenerated successfully' : 'Failed to regenerate token'
+      message: regenerateCustomerToken.success ? "توکن دوباره ساخته شد" : "ساخت دوبارهٔ توکن ناموفق بود"
     };
   } catch (error: any) {
     return {
       success: false,
-      error: error.message || 'Failed to regenerate token'
+      error: error.message || "ساخت دوبارهٔ توکن ناموفق بود"
     };
   }
 }

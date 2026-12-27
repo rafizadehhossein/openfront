@@ -200,10 +200,10 @@ export default function ProductActions({ product, region, disabled, onVariantCha
         >
           {isAdding && <RiLoader2Fill className="animate-spin" />}
           {!variant && !hasOnlyOneVariant
-            ? "Select variant"
+            ? "گزینه را انتخاب کنید"
             : !inStock
-            ? "Out of stock"
-            : "Add to cart"}
+            ? "ناموجود"
+            : "افزودن به سبد"}
         </Button>
         <MobileActions
           product={product}

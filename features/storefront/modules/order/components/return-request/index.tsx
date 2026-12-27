@@ -8,14 +8,14 @@ import { requestOrderReturn } from "@/features/storefront/lib/data/orders"
 import { RETURN_REASONS, RETURN_WINDOW_DAYS, returnableLines, returnWindow } from "@/features/keystone/lib/return-request"
 
 const statusCopy: Record<string, string> = {
-  requested: "Requested. We'll email you when your refund is issued.",
-  received: "Received. Your refund is on its way to your original payment method.",
-  requires_action: "We're reviewing this return and will be in touch.",
-  canceled: "Cancelled.",
+  requested: "درخواست ثبت شد. پس از صدور بازپرداخت ایمیل می‌فرستیم.",
+  received: "مرجوعی دریافت شد. مبلغ در راه بازگشت به روش پرداخت اصلی است.",
+  requires_action: "در حال بررسی این مرجوعی هستیم و با شما تماس می‌گیریم.",
+  canceled: "لغو شد.",
 }
 
 const formatDate = (value: string | Date) =>
-  new Date(value).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })
+  new Date(value).toLocaleDateString("fa-IR", { year: "numeric", month: "long", day: "numeric" })
 
 export default function ReturnRequest({ order, secretKey }: { order: any; secretKey?: string | null }) {
   const router = useRouter()
@@ -36,8 +36,8 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
   const submit = async () => {
     setError(null)
     const items = Object.entries(qty).filter(([, q]) => q > 0).map(([lineItemId, quantity]) => ({ lineItemId, quantity }))
-    if (!items.length) return setError("Choose at least one item to return.")
-    if (!reason) return setError("Choose a reason for the return.")
+    if (!items.length) return setError("دست‌کم یک کالا برای مرجوعی انتخاب کنید.")
+    if (!reason) return setError("دلیل مرجوعی را انتخاب کنید.")
     setSending(true)
     const result = await requestOrderReturn({ orderId: order.id, secretKey: secretKey || null, items, reason, note })
     setSending(false)
@@ -51,15 +51,15 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
 
   return (
     <div data-testid="order-returns">
-      <h2 className="flex flex-row text-3xl font-medium my-6">Returns</h2>
+      <h2 className="flex flex-row text-3xl font-medium my-6">مرجوعی</h2>
 
       {returns.length > 0 && (
         <ul className="mb-6 space-y-3">
           {returns.map((ret) => (
             <li key={ret.id} className="border rounded-lg p-4">
-              <p className="text-sm font-medium">Return requested {formatDate(ret.createdAt)}</p>
+              <p className="text-sm font-medium">درخواست مرجوعی ثبت شد {formatDate(ret.createdAt)}</p>
               <p className="text-sm text-muted-foreground mt-1">
-                {(ret.metadata?.orderLineItems || []).map((l: any) => `${l.quantity} × ${l.title || "Item"}`).join(", ")}
+                {(ret.metadata?.orderLineItems || []).map((l: any) => `${l.quantity} × ${l.title || "کالا"}`).join(", ")}
               </p>
               <p className="text-sm mt-1">{statusCopy[ret.status] || ret.status}</p>
             </li>
@@ -70,22 +70,22 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
       {window.open && returnable.length > 0 && !open && (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-muted-foreground">
-            Return shipped items until {formatDate(window.closesAt!)}. Refunds go back to your original payment method.
+            مهلت مرجوعی کالاهای ارسال‌شده تا {formatDate(window.closesAt!)}. مبلغ به روش پرداخت اصلی برمی‌گردد.
           </p>
           <Button variant="outline" onClick={() => setOpen(true)} data-testid="start-return">
-            Return items
+            مرجوع کردن کالا
           </Button>
         </div>
       )}
 
       {!window.open && window.reason === "window_closed" && (
-        <p className="text-sm text-muted-foreground">The {RETURN_WINDOW_DAYS}-day return window for this order closed on {formatDate(window.closesAt!)}.</p>
+        <p className="text-sm text-muted-foreground">مهلت {RETURN_WINDOW_DAYS}روزهٔ مرجوعی این سفارش تمام شد در {formatDate(window.closesAt!)}.</p>
       )}
 
       {open && (
         <div className="border rounded-lg p-4 space-y-5" data-testid="return-form">
           <fieldset className="space-y-3">
-            <legend className="text-sm font-medium mb-2">Which items?</legend>
+            <legend className="text-sm font-medium mb-2">کدام کالاها؟</legend>
             {returnable.map((line) => (
               <div key={line.id} className="flex items-center justify-between gap-3">
                 <label htmlFor={`rq-${line.id}`} className="text-sm min-w-0">
@@ -99,7 +99,7 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
                   onChange={(e) => setQty((q) => ({ ...q, [line.id]: Number(e.target.value) }))}
                 >
                   {Array.from({ length: line.returnable + 1 }, (_, n) => (
-                    <option key={n} value={n}>{n === 0 ? "Keep" : `Return ${n}`}</option>
+                    <option key={n} value={n}>{n === 0 ? "نگه می‌دارم" : `Return ${n}`}</option>
                   ))}
                 </select>
               </div>
@@ -107,20 +107,20 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
           </fieldset>
 
           <div className="space-y-2">
-            <label htmlFor="return-reason" className="text-sm font-medium block">Reason</label>
+            <label htmlFor="return-reason" className="text-sm font-medium block">دلیل</label>
             <select
               id="return-reason"
               className="h-11 w-full rounded-md border bg-background px-3 text-base sm:text-sm"
               value={reason}
               onChange={(e) => setReason(e.target.value)}
             >
-              <option value="">Choose a reason</option>
+              <option value="">دلیل را انتخاب کنید</option>
               {RETURN_REASONS.map((r) => <option key={r.value} value={r.value}>{r.label}</option>)}
             </select>
           </div>
 
           <div className="space-y-2">
-            <label htmlFor="return-note" className="text-sm font-medium block">Anything else? <span className="font-normal text-muted-foreground">(optional)</span></label>
+            <label htmlFor="return-note" className="text-sm font-medium block">توضیح دیگری دارید؟ <span className="font-normal text-muted-foreground">(اختیاری)</span></label>
             <textarea
               id="return-note"
               maxLength={500}
@@ -134,9 +134,9 @@ export default function ReturnRequest({ order, secretKey }: { order: any; secret
           {error && <p className="text-sm text-destructive" role="alert">{error}</p>}
 
           <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-            <Button variant="ghost" onClick={() => { setOpen(false); setError(null) }} disabled={sending}>Cancel</Button>
+            <Button variant="ghost" onClick={() => { setOpen(false); setError(null) }} disabled={sending}>انصراف</Button>
             <Button onClick={submit} disabled={sending} data-testid="submit-return">
-              {sending ? "Sending…" : "Request return"}
+              {sending ? "در حال ارسال…" : "درخواست مرجوعی"}
             </Button>
           </div>
         </div>

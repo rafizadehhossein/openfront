@@ -100,7 +100,7 @@ const CartItemSelect = forwardRef<HTMLInputElement, CartItemSelectProps>(
         <div className="flex flex-col h-9">
           <button
             type="button"
-            aria-label="Increase quantity"
+            aria-label="افزایش تعداد"
             className="flex-1 flex items-center justify-center px-2 border border-l-0 border-b-[0.5px] border-input rounded-tr-md hover:bg-accent disabled:opacity-50"
             onClick={handleIncrement}
             disabled={value !== undefined && value >= max}
@@ -109,7 +109,7 @@ const CartItemSelect = forwardRef<HTMLInputElement, CartItemSelectProps>(
           </button>
           <button
             type="button"
-            aria-label="Decrease quantity"
+            aria-label="کاهش تعداد"
             className="flex-1 flex items-center justify-center px-2 border border-l-0 border-t-[0.5px] border-input rounded-br-md hover:bg-accent disabled:opacity-50"
             onClick={handleDecrement}
             disabled={value !== undefined && value <= min}

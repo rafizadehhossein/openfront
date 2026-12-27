@@ -53,7 +53,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
                 region: region,
               })} off`;
             case "free_shipping":
-              return "Free shipping";
+              return "ارسال رایگان";
             default:
               return "";
           }
@@ -90,7 +90,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
               type="button"
               className="text-blue-800 dark:text-blue-500"
             >
-              Add gift card or discount code
+              افزودن کارت هدیه یا کد تخفیف
             </button>
             <TooltipProvider>
               <Tooltip>
@@ -98,7 +98,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
                   <Info className="w-4 h-4 text-muted-foreground" />
                 </TooltipTrigger>
                 <TooltipContent>
-                  You can add multiple gift cards and stackable discount codes
+                  می‌توانید چند کارت هدیه و کد تخفیف ترکیبی وارد کنید
                 </TooltipContent>
               </Tooltip>
             </TooltipProvider>
@@ -107,12 +107,12 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
             <>
               <div className="flex w-full gap-x-2 items-center">
                 <Input
-                  placeholder="Please enter code"
+                  placeholder="کد را وارد کنید"
                   name="code"
                   type="text"
                   autoFocus={false}
                 />
-                <SubmitButton variant="outline" size="lg">Apply</SubmitButton>
+                <SubmitButton variant="outline" size="lg">اعمال</SubmitButton>
               </div>
               <ErrorMessage error={message} />
             </>
@@ -120,14 +120,14 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
         </form>
         {giftCards && giftCards.length > 0 && (
           <div className="flex flex-col mt-4">
-            <h3 className="font-medium">Gift card(s) applied:</h3>
+            <h3 className="font-medium">کارت هدیهٔ اعمال‌شده:</h3>
             {giftCards.map((gc) => (
               <div
                 className="flex items-center justify-between txt-small-plus"
                 key={gc.id}
               >
                 <span className="flex gap-x-1 items-baseline">
-                  <span>Code: </span>
+                  <span>کد: </span>
                   <span className="truncate">{gc.code}</span>
                 </span>
                 <span className="font-semibold">
@@ -142,7 +142,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
                   onClick={() => removeGiftCardCode(gc.code)}
                 >
                   <Trash size={14} />
-                  <span className="sr-only">Remove gift card from order</span>
+                  <span className="sr-only">حذف کارت هدیه از سفارش</span>
                 </button>
               </div>
             ))}
@@ -167,7 +167,7 @@ const DiscountCode = ({ cart }: DiscountCodeProps) => {
                         className="-me-2"
                       >
                         <X size={14} />
-                        <span className="sr-only">Remove discount code</span>
+                        <span className="sr-only">حذف کد تخفیف</span>
                       </Button>
                     </Badge>
                     <span className="txt-xsmall text-ui-fg-muted">

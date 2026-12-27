@@ -798,7 +798,7 @@ export async function applyGiftCard(code: string) {
     revalidateTag("checkout");
     return null;
   } catch (error: any) {
-    return shopperMessage(error, "That gift card couldn't be applied");
+    return shopperMessage(error, "این کارت هدیه قابل استفاده نیست");
   }
 }
 
@@ -828,7 +828,7 @@ export async function removeGiftCard(code: string) {
     revalidateTag("checkout");
     return null;
   } catch (error: any) {
-    return shopperMessage(error, "That gift card couldn't be removed");
+    return shopperMessage(error, "حذف این کارت هدیه ممکن نشد");
   }
 }
 
@@ -837,7 +837,7 @@ export async function submitDiscountForm(prevState: any, formData: FormData) {
   const code = formData.get("code") as string;
 
   if (!code) {
-    return "Code is required";
+    return "وارد کردن کد لازم است";
   }
 
   if (!cartId) {
@@ -860,7 +860,7 @@ export async function submitDiscountForm(prevState: any, formData: FormData) {
     if (error?.response?.errors?.[0]?.message && error.response.errors[0].message !== "Unexpected error.") {
       return error.response.errors[0].message;
     }
-    return error instanceof Error ? error.message : "Failed to apply discount code";
+    return error instanceof Error ? error.message : "اعمال کد تخفیف ناموفق بود";
   }
 }
 
@@ -1020,7 +1020,7 @@ export async function setAddresses(currentState: any, formData: FormData) {
         );
 
         if (authenticateUserWithPassword.__typename === "UserAuthenticationWithPasswordFailure") {
-          throw new Error("Authentication failed. Please try again or contact support.");
+          throw new Error("احراز هویت ناموفق بود. دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.");
         }
 
         // Set the auth token for the guest user session
@@ -1045,7 +1045,7 @@ export async function setAddresses(currentState: any, formData: FormData) {
             errorStr.includes('duplicate') ||
             errorStr.includes('email_unique') ||
             (error as any)?.code === 'P2002') {
-          return "This email address already has an account. Please use a different email or sign in to continue with your order.";
+          return "با این ایمیل قبلاً حسابی ساخته شده است. ایمیل دیگری وارد کنید یا برای ادامهٔ سفارش وارد شوید.";
         }
 
         return errorMessage;

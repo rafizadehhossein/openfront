@@ -26,7 +26,7 @@ export const listCartPaymentMethods = cache(async function (regionId: string) {
 });
 
 export const initiatePaymentSession = async (cartId: string, paymentProviderId: string) => {
-  if (!cartId) throw new Error("Cart ID is required");
+  if (!cartId) throw new Error("شناسهٔ سبد خرید لازم است");
   const INITIATE_PAYMENT_SESSION = gql`
     mutation InitiatePaymentSession($cartId: ID!, $paymentProviderId: String!) {
       initiatePaymentSession(

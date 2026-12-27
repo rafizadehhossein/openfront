@@ -44,13 +44,13 @@ export default function ProductPrice({
         className={cn("text-lg font-medium", {
           "text-primary": isOnSale,
         })}>
-        {!variant && !hasOnlyOneVariant && "From "}
+        {!variant && !hasOnlyOneVariant && "از "}
         {formattedPrice}
       </span>
       {isOnSale && (
         <>
           <p>
-            <span className="text-muted-foreground">Original: </span>
+            <span className="text-muted-foreground">قیمت اصلی: </span>
             <span className="line-through">
               {new Intl.NumberFormat(region.locale, {
                 style: 'currency',

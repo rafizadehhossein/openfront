@@ -7,8 +7,8 @@ import { getUser } from "@/features/storefront/lib/data/user"
 import { getCustomerPaidInvoices } from "@/features/storefront/lib/data/business-accounts"
 
 export const metadata: Metadata = {
-  title: "Invoices",
-  description: "View your paid invoices and payment history.",
+  title: "صورت‌حساب‌ها",
+  description: "صورت‌حساب‌های پرداخت‌شده و سابقهٔ پرداخت.",
 }
 
 export async function AccountInvoicesPage() {

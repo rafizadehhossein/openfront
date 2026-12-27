@@ -104,7 +104,7 @@ export const findCheapestPrice = (variants: any[], region: any): string => {
   // if we can't find any price that matches the current region,
   // either by id or currency, then the product is not available in
   // the current region
-  return "Not available in your region"
+  return "در منطقهٔ شما موجود نیست"
 }
 
 /**

@@ -8,8 +8,8 @@ import { getCustomerBusinessAccount, getBusinessAccountRequest, getCustomerOrder
 import { getUnpaidLineItemsByRegion } from "@/features/storefront/modules/account/components/invoicing-tab/invoice-actions"
 
 export const metadata: Metadata = {
-  title: "Invoicing",
-  description: "Manage your invoicing and programmatic ordering access.",
+  title: "خرید اعتباری",
+  description: "مدیریت صورت‌حساب و سفارش از طریق API.",
 }
 
 export async function AccountInvoicingPage() {

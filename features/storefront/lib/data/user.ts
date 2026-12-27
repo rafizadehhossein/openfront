@@ -350,7 +350,7 @@ export async function signUp(_currentState: any, formData: FormData) {
     );
 
     if (!createUser?.id) {
-      return "Failed to create account";
+      return "ساخت حساب ناموفق بود";
     }
 
     // Then authenticate them
@@ -396,12 +396,12 @@ export async function signUp(_currentState: any, formData: FormData) {
       return null; // Success case returns null (no error)
     }
 
-    return "An unexpected error occurred during sign up";
+    return "هنگام ثبت‌نام خطایی رخ داد";
   } catch (error) {
     console.error("Sign up error:", error);
     // Handle specific error cases
     if (error instanceof Error && error.message.includes("Unique constraint failed on the fields: (`email`)")) {
-      return "An account with this email already exists";
+      return "با این ایمیل قبلاً حسابی ساخته شده است";
     }
     return error instanceof Error ? error.message : String(error);
   }
@@ -467,7 +467,7 @@ export async function login(_currentState: any, formData: FormData) {
       return null; // Success case returns null (no error)
     }
 
-    return "An unexpected error occurred";
+    return "خطای غیرمنتظره‌ای رخ داد";
   } catch (error) {
     console.error("Login error:", error);
     return error instanceof Error ? error.message : String(error);
@@ -588,7 +588,7 @@ export async function updateCustomerPassword(prevState: any, formData: FormData)
     // Extract just the error message from the GraphQL error
     const message =
       (error instanceof Error && (error as any).response?.errors?.[0]?.extensions?.originalError?.message) ||
-      "An error occurred";
+      "خطایی رخ داد";
     return { success: false, error: message };
   }
 }
