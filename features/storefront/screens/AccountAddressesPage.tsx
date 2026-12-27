@@ -8,8 +8,8 @@ import { getRegion } from "@/features/storefront/lib/data/regions"
 import { getUser } from "@/features/storefront/lib/data/user"
 
 export const metadata: Metadata = {
-  title: "Addresses",
-  description: "View your addresses",
+  title: "نشانی‌ها",
+  description: "مشاهدهٔ نشانی‌ها",
 }
 
 export async function AccountAddressesPage(props: {
@@ -27,10 +27,9 @@ export async function AccountAddressesPage(props: {
   return (
     <div className="w-full" data-testid="addresses-page-wrapper">
       <div className="mb-8 flex flex-col gap-y-4">
-        <h1 className="text-2xl font-semibold">Shipping Addresses</h1>
+        <h1 className="text-2xl font-semibold">نشانی‌های ارسال</h1>
         <p className="text-sm font-normal">
-          View and update your shipping addresses, you can add as many as you
-          like. Saving your addresses will make them available during checkout.
+          نشانی‌های ارسال را ببینید و ویرایش کنید. نشانی‌های ذخیره‌شده هنگام خرید در دسترس‌اند.
         </p>
       </div>
       <AddressBook customer={customer} region={region} />

@@ -7,8 +7,8 @@ import Divider from "@/features/storefront/modules/common/components/divider";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Complete Your Order",
-  description: "Sign in to complete your order via checkout link"
+  title: "سفارش خود را کامل کنید",
+  description: "برای تکمیل سفارش از طریق لینک پرداخت وارد شوید"
 };
 
 interface PageProps {
@@ -38,9 +38,9 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
     return (
       <div className="flex flex-col gap-4 items-center justify-center min-h-[400px]">
         <div className="text-6xl">🛒</div>
-        <h2 className="text-xl font-semibold text-gray-900">Cart Not Found</h2>
+        <h2 className="text-xl font-semibold text-gray-900">سبد خرید پیدا نشد</h2>
         <p className="text-gray-600 text-center max-w-md">
-          The cart associated with this checkout link could not be found or may have expired.
+          سبد خرید این لینک پیدا نشد یا منقضی شده است.
         </p>
       </div>
     );
@@ -50,9 +50,9 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
     return (
       <div className="flex flex-col gap-4 items-center justify-center min-h-[400px]">
         <div className="text-6xl">🛒</div>
-        <h2 className="text-xl font-semibold text-gray-900">Cart Not Found</h2>
+        <h2 className="text-xl font-semibold text-gray-900">سبد خرید پیدا نشد</h2>
         <p className="text-gray-600 text-center max-w-md">
-          The cart associated with this checkout link could not be found or may have expired.
+          سبد خرید این لینک پیدا نشد یا منقضی شده است.
         </p>
       </div>
     );
@@ -67,9 +67,9 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
   return (
     <div className="w-full" data-testid="guest-checkout-link-page-wrapper">
       <div className="mb-8 flex flex-col gap-y-4">
-        <h1 className="text-2xl font-semibold">Complete Your Order</h1>
+        <h1 className="text-2xl font-semibold">سفارش خود را کامل کنید</h1>
         <p className="text-sm font-normal">
-          Sign in to your account to complete this order securely, or create a new account.
+          برای تکمیل امن این سفارش وارد حساب شوید یا حساب جدید بسازید.
         </p>
       </div>
 
@@ -78,17 +78,17 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
           <div className="border-b pb-6">
             <div className="bg-background flex flex-col" data-testid="cart-card">
               <div className="uppercase text-base leading-6 font-semibold mb-1">
-                CART #{cart.id.slice(-8).toUpperCase()}
+                سبد خرید #{cart.id.slice(-8).toUpperCase()}
               </div>
               <div className="flex items-center divide-x divide-gray-200 text-xs leading-5 font-normal text-foreground">
                 <span className="pe-2" data-testid="cart-total">
                   {cart.total}
                 </span>
                 <span className="px-2" data-testid="cart-subtotal">
-                  Subtotal: {cart.subtotal}
+                  جمع جزء: {cart.subtotal}
                 </span>
                 <span className="px-2" data-testid="cart-shipping">
-                  Shipping: {cart.shipping}
+                  هزینهٔ ارسال: {cart.shipping}
                 </span>
                 <span className="ps-2">{`${numberOfLines} ${
                   numberOfLines > 1 ? "items" : "item"
@@ -122,7 +122,7 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
                         + {numberOfLines - 3}
                       </span>
                       <span className="text-xs leading-5 font-normal text-foreground">
-                        more
+                        مورد دیگر
                       </span>
                     </div>
                   )}
@@ -132,12 +132,12 @@ async function GuestCheckoutLinkContent({ cartId, countryCode }: { cartId: strin
               <div className="flex flex-col sm:flex-row gap-3 justify-end">
                 <Button asChild variant="outline" size="sm">
                   <Link href={`/${countryCode}/account?view=register&returnUrl=${encodeURIComponent(`/${countryCode}/account/checkout-link?cartId=${cartId}`)}`}>
-                    Create Account
+                    ساخت حساب
                   </Link>
                 </Button>
                 <Button asChild variant="default" size="sm" data-testid="sign-in-to-complete-button">
                   <Link href={`/${countryCode}/account?view=login&returnUrl=${encodeURIComponent(`/${countryCode}/account/checkout-link?cartId=${cartId}`)}`}>
-                    Sign In to Complete Order
+                    ورود برای تکمیل سفارش
                   </Link>
                 </Button>
               </div>

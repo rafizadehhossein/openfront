@@ -44,15 +44,14 @@ const AccountLayout: React.FC<AccountLayoutProps> = ({
         )}
         <div className="flex flex-col sm:flex-row items-end justify-between lg:border-t py-12 gap-8">
           <div>
-            <h3 className="text-2xl leading-[36px] font-semibold mb-4">Got questions?</h3>
+            <h3 className="text-2xl leading-[36px] font-semibold mb-4">سؤالی دارید؟</h3>
             <span className="text-sm leading-6 font-normal">
-              You can find frequently asked questions and answers on our
-              customer service page.
+              پاسخ پرسش‌های پرتکرار در صفحهٔ خدمات مشتریان است.
             </span>
           </div>
           <div>
             <UnderlineLink href="/customer-service">
-              Customer Service
+              خدمات مشتریان
             </UnderlineLink>
           </div>
         </div>

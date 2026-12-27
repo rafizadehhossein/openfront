@@ -108,7 +108,7 @@ const AddressSelect = ({
           className="bg-muted/40 h-auto ps-3 text-start [&>span]:flex [&>span]:items-center [&>span]:gap-2"
         >
           <SelectValue
-            placeholder="Choose an address"
+            placeholder="یک نشانی انتخاب کنید"
           >
             {selectedAddress && (
                <span className="flex flex-col gap-1">

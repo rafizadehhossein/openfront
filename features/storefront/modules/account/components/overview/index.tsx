@@ -14,10 +14,10 @@ const Overview = ({ user, orders }: OverviewProps) => {
       <div className="hidden sm:block">
         <div className="text-2xl leading-[36px] font-semibold flex justify-between items-center mb-4">
           <span data-testid="welcome-message" data-value={user?.firstName}>
-            Hello {user?.firstName}
+            سلام {user?.firstName}
           </span>
           <span className="text-xs leading-5 font-normal text-foreground">
-            Signed in as:{" "}
+            وارد شده با:{" "}
             <span
               className="font-semibold"
               data-testid="customer-email"
@@ -31,7 +31,7 @@ const Overview = ({ user, orders }: OverviewProps) => {
           <div className="flex flex-col gap-y-4 h-full col-span-1 row-span-2 flex-1">
             <div className="flex items-start gap-x-16 mb-6">
               <div className="flex flex-col gap-y-4">
-                <h3 className="text-base leading-6 font-semibold">Profile</h3>
+                <h3 className="text-base leading-6 font-semibold">مشخصات</h3>
                 <div className="flex items-end gap-x-2">
                   <span
                     className="text-3xl font-semibold leading-none"
@@ -41,13 +41,13 @@ const Overview = ({ user, orders }: OverviewProps) => {
                     {getProfileCompletion(user)}%
                   </span>
                   <span className="uppercase text-sm leading-6 font-normal text-muted-foreground">
-                    Completed
+                    تکمیل‌شده
                   </span>
                 </div>
               </div>
 
               <div className="flex flex-col gap-y-4">
-                <h3 className="text-base leading-6 font-semibold">Addresses</h3>
+                <h3 className="text-base leading-6 font-semibold">نشانی‌ها</h3>
                 <div className="flex items-end gap-x-2">
                   <span
                     className="text-3xl font-semibold leading-none"
@@ -57,7 +57,7 @@ const Overview = ({ user, orders }: OverviewProps) => {
                     {user?.addresses?.length || 0}
                   </span>
                   <span className="uppercase text-sm leading-6 font-normal text-muted-foreground">
-                    Saved
+                    ذخیره‌شده
                   </span>
                 </div>
               </div>
@@ -65,7 +65,7 @@ const Overview = ({ user, orders }: OverviewProps) => {
 
             <div className="flex flex-col gap-y-4">
               <div className="flex items-center gap-x-2">
-                <h3 className="text-base leading-6 font-semibold">Recent orders</h3>
+                <h3 className="text-base leading-6 font-semibold">سفارش‌های اخیر</h3>
               </div>
               <ul
                 className="flex flex-col gap-y-4"
@@ -84,15 +84,15 @@ const Overview = ({ user, orders }: OverviewProps) => {
                         >
                           <div className="bg-muted/40 border rounded-md shadow-xs flex justify-between items-center p-4">
                             <div className="grid grid-cols-3 grid-rows-2 text-xs leading-5 font-normal gap-x-4 flex-1">
-                              <span className="font-semibold">Date placed</span>
+                              <span className="font-semibold">تاریخ سفارش</span>
                               <span className="font-semibold">
-                                Order number
+                                شمارهٔ سفارش
                               </span>
                               <span className="font-semibold">
-                                Total amount
+                                مبلغ کل
                               </span>
                               <span data-testid="order-created-date">
-                                {new Date(order.createdAt).toDateString()}
+                                {new Date(order.createdAt).toLocaleDateString("fa-IR")}
                               </span>
                               <span
                                 data-testid="order-id"
@@ -109,7 +109,7 @@ const Overview = ({ user, orders }: OverviewProps) => {
                               data-testid="open-order-button"
                             >
                               <span className="sr-only">
-                                Go to order #{order.displayId}
+                                رفتن به سفارش #{order.displayId}
                               </span>
                               <ChevronDown className="-rotate-90" />
                             </button>
@@ -119,7 +119,7 @@ const Overview = ({ user, orders }: OverviewProps) => {
                     )
                   })
                 ) : (
-                  <span data-testid="no-orders-message">No recent orders</span>
+                  <span data-testid="no-orders-message">سفارش اخیری ندارید</span>
                 )}
               </ul>
             </div>

@@ -122,7 +122,7 @@ const ShippingAddress = ({
         {/* First name and Last name - always together */}
         <div className="grid grid-cols-2 gap-4">
           <Input
-            placeholder="First name"
+            placeholder="نام"
             name="shippingAddress.firstName"
             autoComplete="given-name"
             value={formData["shippingAddress.firstName"]}
@@ -130,7 +130,7 @@ const ShippingAddress = ({
             required
           />
           <Input
-            placeholder="Last name"
+            placeholder="نام خانوادگی"
             name="shippingAddress.lastName"
             autoComplete="family-name"
             value={formData["shippingAddress.lastName"]}
@@ -142,7 +142,7 @@ const ShippingAddress = ({
         {/* Address - full width on mobile, but can be 2 columns on larger screens */}
         <div className="grid sm:grid-cols-2 gap-4">
           <Input
-            placeholder="Address"
+            placeholder="نشانی"
             name="shippingAddress.address1"
             autoComplete="address-line1"
             value={formData["shippingAddress.address1"]}
@@ -151,7 +151,7 @@ const ShippingAddress = ({
             className="sm:col-span-1"
           />
           <Input
-            placeholder="Company"
+            placeholder="شرکت"
             name="shippingAddress.company"
             value={formData["shippingAddress.company"]}
             onChange={handleChange}
@@ -163,7 +163,7 @@ const ShippingAddress = ({
         {/* City and State - together on mobile and desktop */}
         <div className="grid grid-cols-2 gap-4">
           <Input
-            placeholder="City"
+            placeholder="شهر"
             name="shippingAddress.city"
             autoComplete="address-level2"
             value={formData["shippingAddress.city"]}
@@ -171,7 +171,7 @@ const ShippingAddress = ({
             required
           />
           <Input
-            placeholder="State / Province"
+            placeholder="استان"
             name="shippingAddress.province"
             autoComplete="address-level1"
             value={formData["shippingAddress.province"]}
@@ -182,7 +182,7 @@ const ShippingAddress = ({
         {/* ZIP and Country - together on mobile, but can be 2 columns on larger screens */}
         <div className="grid grid-cols-2 sm:grid-cols-2 gap-4">
           <Input
-            placeholder="ZIP / Postal code"
+            placeholder="کد پستی"
             name="shippingAddress.postalCode"
             autoComplete="postal-code"
             value={formData["shippingAddress.postalCode"]}
@@ -203,7 +203,7 @@ const ShippingAddress = ({
       </div>
       <div className="my-8">
         <Checkbox
-          label="Billing address same as shipping address"
+          label="نشانی صورت‌حساب همان نشانی ارسال است"
           name="same_as_billing"
           checked={checked}
           onChange={onChange}
@@ -211,12 +211,12 @@ const ShippingAddress = ({
       </div>
       <div className="grid grid-cols-2 gap-4 mb-4">
         <div className="space-y-2">
-          <Label htmlFor="email">Email</Label>
+          <Label htmlFor="email">ایمیل</Label>
           <Input
             id="email"
             name="email"
             type="email"
-            title="Enter a valid email address."
+            title="یک نشانی ایمیل معتبر وارد کنید."
             autoComplete="email"
             value={formData.email}
             onChange={handleChange}
@@ -224,7 +224,7 @@ const ShippingAddress = ({
           />
         </div>
         <div className="space-y-2">
-          <Label htmlFor="phone">Phone</Label>
+          <Label htmlFor="phone">تلفن</Label>
           <Input
             id="phone"
             name="shippingAddress.phone"

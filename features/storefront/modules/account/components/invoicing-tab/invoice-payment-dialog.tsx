@@ -115,8 +115,8 @@ export default function InvoicePaymentDialog({
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "Error",
-        description: "Failed to create invoice payment sessions"
+        title: "خطا",
+        description: "ساخت نشست پرداخت صورت‌حساب ناموفق بود"
       })
     } finally {
       setLoading(false)
@@ -169,8 +169,8 @@ export default function InvoicePaymentDialog({
     } catch (error) {
       toast({
         variant: "destructive",
-        title: "Error",
-        description: "Failed to change payment method"
+        title: "خطا",
+        description: "تغییر روش پرداخت ناموفق بود"
       })
     } finally {
       setPaymentMethodSwitching(false)
@@ -224,7 +224,7 @@ export default function InvoicePaymentDialog({
         setStep('review')
       }
     } catch (error) {
-      setCardError(error instanceof Error ? error.message : 'Payment setup failed')
+      setCardError(error instanceof Error ? error.message : "آماده‌سازی پرداخت ناموفق بود")
     } finally {
       setPaymentLoading(false)
     }
@@ -236,9 +236,9 @@ export default function InvoicePaymentDialog({
       <Dialog open={isOpen} onOpenChange={onClose}>
         <DialogContent className="sm:max-w-md max-h-[90vh] overflow-y-auto">
           <DialogHeader>
-            <DialogTitle>Pay Invoice #{invoice.invoiceNumber}</DialogTitle>
+            <DialogTitle>پرداخت صورت‌حساب #{invoice.invoiceNumber}</DialogTitle>
             <DialogDescription>
-              Select payment method and complete payment
+              روش پرداخت را انتخاب و پرداخت را کامل کنید
             </DialogDescription>
           </DialogHeader>
 
@@ -246,9 +246,9 @@ export default function InvoicePaymentDialog({
             <div className="space-y-4">
               {/* Invoice Summary */}
               <div className="p-4 border rounded-lg">
-                <h4 className="text-sm text-muted-foreground uppercase font-semibold tracking-wide mb-3">Invoice Summary</h4>
+                <h4 className="text-sm text-muted-foreground uppercase font-semibold tracking-wide mb-3">خلاصهٔ صورت‌حساب</h4>
                 <div className="flex justify-between items-center mb-3">
-                  <span>Total: {invoice.formattedTotal}</span>
+                  <span>جمع کل: {invoice.formattedTotal}</span>
                   <span className="text-sm text-gray-600">{invoice.itemCount} {invoice.itemCount === 1 ? 'order' : 'orders'}</span>
                 </div>
                 
@@ -261,10 +261,10 @@ export default function InvoicePaymentDialog({
                       onClick={() => window.open(`/account/orders/details/${lineItem.accountLineItem.order?.id}`, '_blank')}
                     >
                       <div className="grid grid-cols-3 text-xs leading-4 font-normal gap-x-3 flex-1">
-                        <span className="font-semibold text-gray-700">Date placed</span>
-                        <span className="font-semibold text-gray-700">Order number</span>
-                        <span className="font-semibold text-gray-700">Total amount</span>
-                        <span>{new Date(lineItem.accountLineItem.order.createdAt).toLocaleDateString()}</span>
+                        <span className="font-semibold text-gray-700">تاریخ سفارش</span>
+                        <span className="font-semibold text-gray-700">شمارهٔ سفارش</span>
+                        <span className="font-semibold text-gray-700">مبلغ کل</span>
+                        <span>{new Date(lineItem.accountLineItem.order.createdAt).toLocaleDateString("fa-IR")}</span>
                         <span>#{lineItem.accountLineItem.order.displayId}</span>
                         <span>{lineItem.accountLineItem.order.total}</span>
                       </div>
@@ -278,7 +278,7 @@ export default function InvoicePaymentDialog({
 
               {/* Payment Method Card with Selection */}
               <div className="p-4 border rounded-lg">
-                <h4 className="text-sm text-muted-foreground uppercase font-semibold tracking-wide mb-3">Payment Method</h4>
+                <h4 className="text-sm text-muted-foreground uppercase font-semibold tracking-wide mb-3">روش پرداخت</h4>
                 <RadioGroup
                   value={selectedPaymentMethod}
                   onValueChange={handlePaymentMethodChange}
@@ -331,7 +331,7 @@ export default function InvoicePaymentDialog({
               {isStripe(selectedPaymentMethod) && invoice?.paymentCollection?.paymentSessions?.find(s => s.isSelected && s.data?.clientSecret) && (
                 <div className="mt-5 transition-all duration-150 ease-in-out">
                   <p className="text-base font-semibold mb-1">
-                    Enter your card details:
+                    مشخصات کارت را وارد کنید:
                   </p>
                   <CardElement
                     options={{
@@ -364,7 +364,7 @@ export default function InvoicePaymentDialog({
               {/* Show loading state for Stripe when waiting for clientSecret */}
               {isStripe(selectedPaymentMethod) && !invoice?.paymentCollection?.paymentSessions?.find(s => s.isSelected && s.data?.clientSecret) && (
                 <div className="mt-5">
-                  <p className="text-base font-semibold mb-1">Enter your card details:</p>
+                  <p className="text-base font-semibold mb-1">مشخصات کارت را وارد کنید:</p>
                   <div className="h-11 bg-muted rounded animate-pulse"></div>
                 </div>
               )}
@@ -372,18 +372,18 @@ export default function InvoicePaymentDialog({
 
               {/* Terms and Payment Button */}
               <div className="text-sm text-muted-foreground mb-4">
-                By clicking Pay Invoice, you confirm payment for the selected orders.
+                با زدن «پرداخت صورت‌حساب»، پرداخت سفارش‌های انتخاب‌شده را تأیید می‌کنید.
               </div>
 
               <div className="w-full">
                 {!selectedPaymentMethod ? (
                   <div className="h-12 bg-muted rounded animate-pulse flex items-center justify-center">
-                    <span className="text-sm text-muted-foreground">Select a payment method</span>
+                    <span className="text-sm text-muted-foreground">روش پرداخت را انتخاب کنید</span>
                   </div>
                 ) : paymentMethodSwitching ? (
                   <div className="h-12 bg-muted rounded animate-pulse flex items-center justify-center">
                     <RiLoader2Fill className="h-4 w-4 animate-spin me-2" />
-                    <span className="text-sm text-muted-foreground">Loading payment method...</span>
+                    <span className="text-sm text-muted-foreground">در حال بارگذاری روش پرداخت...</span>
                   </div>
                 ) : (
                   <InvoicePaymentButton 
@@ -406,9 +406,9 @@ export default function InvoicePaymentDialog({
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle>Select Invoice Region</DialogTitle>
+          <DialogTitle>انتخاب منطقهٔ صورت‌حساب</DialogTitle>
           <DialogDescription>
-            Choose which region's unpaid orders to pay
+            سفارش‌های پرداخت‌نشدهٔ کدام منطقه را پرداخت می‌کنید؟
           </DialogDescription>
         </DialogHeader>
 
@@ -439,19 +439,19 @@ export default function InvoicePaymentDialog({
             </RadioGroup>
           ) : (
             <div className="text-center py-8 text-gray-500">
-              No unpaid orders found
+              سفارش پرداخت‌نشده‌ای پیدا نشد
             </div>
           )}
 
           <div className="flex justify-between">
             <Button variant="outline" onClick={onClose}>
-              Cancel
+              انصراف
             </Button>
             <Button 
               onClick={handleCreateInvoiceWithPaymentSessions}
               disabled={!selectedRegion || loading}
             >
-              {loading ? "Creating..." : "Continue to Payment"}
+              {loading ? "در حال ساخت..." : "ادامه به پرداخت"}
             </Button>
           </div>
         </div>

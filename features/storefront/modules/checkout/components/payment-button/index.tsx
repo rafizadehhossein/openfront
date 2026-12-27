@@ -74,7 +74,7 @@ const PaymentButton: React.FC<PaymentButtonProps> = ({
         <ManualTestPaymentButton notReady={notReady} cart={cart} data-testid={dataTestId} />
       )
     default:
-      return <Button disabled size="lg">Select a payment method</Button>
+      return <Button disabled size="lg">روش پرداخت را انتخاب کنید</Button>
   }
 }
 
@@ -90,7 +90,7 @@ const GiftCardPaymentButton = ({ notReady, "data-testid": dataTestId }: { notRea
       const result = await placeOrder()
       if (result && typeof result === "object" && "redirectTo" in result) router.push(result.redirectTo as string)
     } catch (err: any) {
-      setErrorMessage(err?.message || "The order couldn't be placed. Try again.")
+      setErrorMessage(err?.message || "ثبت سفارش ممکن نشد. دوباره تلاش کنید.")
     } finally {
       setSubmitting(false)
     }
@@ -99,7 +99,7 @@ const GiftCardPaymentButton = ({ notReady, "data-testid": dataTestId }: { notRea
     <>
       <Button disabled={notReady || submitting} onClick={handlePayment} size="lg" data-testid={dataTestId}>
         {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
-        Place order
+        ثبت سفارش
       </Button>
       <ErrorMessage error={errorMessage} data-testid="gift-card-payment-error-message" />
     </>
@@ -151,7 +151,7 @@ const StripePaymentButton: React.FC<StripePaymentButtonProps> = ({
 
     if (!stripe || !elements || !card || !cart || !session?.data?.clientSecret || !session.id) {
       setSubmitting(false)
-      setErrorMessage("Stripe not initialized or payment session not found.")
+      setErrorMessage("Stripe آماده نیست یا نشست پرداخت پیدا نشد.")
       return
     }
 
@@ -179,7 +179,7 @@ const StripePaymentButton: React.FC<StripePaymentButtonProps> = ({
 
       if (confirmError && !confirmed) {
         console.error('Stripe confirmation error:', confirmError);
-        setErrorMessage(confirmError.message || "Payment confirmation failed.");
+        setErrorMessage(confirmError.message || "تأیید پرداخت ناموفق بود.");
         return;
       }
 
@@ -187,11 +187,11 @@ const StripePaymentButton: React.FC<StripePaymentButtonProps> = ({
         console.log('Payment confirmed, sending to backend...');
         await onPaymentCompleted(session.id);
       } else {
-        setErrorMessage("Payment was not successful. Please try again.");
+        setErrorMessage("پرداخت انجام نشد. دوباره تلاش کنید.");
       }
     } catch (error: any) {
       console.error('Payment error:', error);
-      setErrorMessage(error.message || "An error occurred during payment processing.")
+      setErrorMessage(error.message || "هنگام پردازش پرداخت خطایی رخ داد.")
     } finally {
       setSubmitting(false)
     }
@@ -206,7 +206,7 @@ const StripePaymentButton: React.FC<StripePaymentButtonProps> = ({
         data-testid={dataTestId}
       >
         {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
-        Place order
+        ثبت سفارش
       </Button>
       <ErrorMessage
         error={errorMessage}
@@ -246,7 +246,7 @@ const ManualTestPaymentButton = ({ notReady, cart, "data-testid": dataTestId }: 
     )
     
     if (!session?.id) {
-      setErrorMessage("Payment session not found. Please refresh and try again.");
+      setErrorMessage("نشست پرداخت پیدا نشد. صفحه را تازه کنید و دوباره تلاش کنید.");
       setSubmitting(false);
       return;
     }
@@ -264,7 +264,7 @@ const ManualTestPaymentButton = ({ notReady, cart, "data-testid": dataTestId }: 
         data-testid={dataTestId || "submit-order-button"}
       >
         {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />} 
-        Place order
+        ثبت سفارش
       </Button>
       <ErrorMessage
         error={errorMessage}
@@ -314,7 +314,7 @@ const PayPalPaymentButton: React.FC<PayPalPaymentButtonProps> = ({
     setSubmitting(true)
     
     if (!session?.id) {
-      setErrorMessage("PayPal payment session not found.")
+      setErrorMessage("نشست پرداخت PayPal پیدا نشد.")
       setSubmitting(false)
       return
     }
@@ -324,7 +324,7 @@ const PayPalPaymentButton: React.FC<PayPalPaymentButtonProps> = ({
     try {
       await onPaymentCompleted(session.id)
     } catch (error: any) {
-      setErrorMessage(error.message || "An error occurred during payment processing.")
+      setErrorMessage(error.message || "هنگام پردازش پرداخت خطایی رخ داد.")
     } finally {
       setSubmitting(false)
     }

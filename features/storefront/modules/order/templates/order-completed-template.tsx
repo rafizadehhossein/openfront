@@ -33,12 +33,12 @@ export default async function OrderCompletedTemplate({
         >
           {/* Replace Heading with h1 */}
           <h1 className="flex flex-col gap-y-3 text-foreground text-3xl mb-4">
-            <span>Thank you!</span>
-            <span>Your order was placed successfully.</span>
+            <span>سپاسگزاریم!</span>
+            <span>سفارش شما ثبت شد.</span>
           </h1>
           <OrderDetails order={order} />
           {/* Replace Heading with h2 */}
-          <h2 className="flex flex-row text-3xl font-medium">Summary</h2>
+          <h2 className="flex flex-row text-3xl font-medium">خلاصه</h2>
           {/* Pass region prop */}
           <Items items={order.lineItems} region={order.region} />
           <CartTotals data={order} />

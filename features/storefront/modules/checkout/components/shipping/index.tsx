@@ -91,7 +91,7 @@ const Shipping: React.FC<ShippingProps> = ({
             }
           )}
         >
-          Delivery
+          ارسال
           {!isOpen && (cart?.shippingMethods?.length ?? 0) > 0 && (
             <CircleCheck className="hidden sm:block h-5 w-5" />
           )}
@@ -107,7 +107,7 @@ const Shipping: React.FC<ShippingProps> = ({
                 variant="outline"
                 size="sm"
               >
-                Update Delivery
+                تغییر روش ارسال
               </Button>
             </p>
           )}
@@ -117,10 +117,10 @@ const Shipping: React.FC<ShippingProps> = ({
           <div className="grid">
             <div className="flex flex-col">
               <span className="font-medium text-sm text-foreground">
-                Shipping method
+                روش ارسال
               </span>
               <span className="mb-4 text-muted-foreground text-sm font-normal">
-                How would you like your order delivered
+                سفارش چطور به دستتان برسد؟
               </span>
             </div>
             <div data-testid="delivery-options-container">
@@ -197,7 +197,7 @@ const Shipping: React.FC<ShippingProps> = ({
               data-testid="submit-delivery-option-button"
             >
               {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
-              Continue to payment
+              ادامه به پرداخت
             </Button>
           </div>
         </>
@@ -207,7 +207,7 @@ const Shipping: React.FC<ShippingProps> = ({
             {cart && (cart?.shippingMethods?.length ?? 0) > 0 && (
               <div className="flex flex-col w-1/3">
                 <p className="text-sm font-medium text-foreground mb-1">
-                  Method
+                  روش
                 </p>
                 <p className="text-sm font-normal text-muted-foreground">
                 {cart.shippingMethods[0].shippingOption.name} ({cart.shipping})

@@ -24,7 +24,7 @@ export function GiftCardBuy({ amounts, currencyCode, countryCode }: { amounts: n
       <input type="hidden" name="countryCode" value={countryCode} />
       <input type="hidden" name="forSomeone" value={forSomeone ? "yes" : "no"} />
       <fieldset className="flex flex-col gap-y-2">
-        <legend className="text-sm font-medium mb-2">Amount</legend>
+        <legend className="text-sm font-medium mb-2">مبلغ</legend>
         <div className="grid grid-cols-3 gap-2">
           {amounts.map((value) => (
             <button key={value} type="button" className={choice(value === amount)} aria-pressed={value === amount} onClick={() => setAmount(value)}>
@@ -34,19 +34,19 @@ export function GiftCardBuy({ amounts, currencyCode, countryCode }: { amounts: n
         </div>
       </fieldset>
       <fieldset className="flex flex-col gap-y-2">
-        <legend className="text-sm font-medium mb-2">Who is it for</legend>
+        <legend className="text-sm font-medium mb-2">برای چه کسی</legend>
         <div className="grid grid-cols-2 gap-2">
-          <button type="button" className={choice(forSomeone)} aria-pressed={forSomeone} onClick={() => setForSomeone(true)}>Send to someone</button>
-          <button type="button" className={choice(!forSomeone)} aria-pressed={!forSomeone} onClick={() => setForSomeone(false)}>For me</button>
+          <button type="button" className={choice(forSomeone)} aria-pressed={forSomeone} onClick={() => setForSomeone(true)}>هدیه به دیگری</button>
+          <button type="button" className={choice(!forSomeone)} aria-pressed={!forSomeone} onClick={() => setForSomeone(false)}>برای خودم</button>
         </div>
       </fieldset>
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="flex flex-col gap-y-2">
-          <Label htmlFor="gc-name">Your name</Label>
+          <Label htmlFor="gc-name">نام شما</Label>
           <Input id="gc-name" name="purchaserName" required maxLength={120} autoComplete="name" />
         </div>
         <div className="flex flex-col gap-y-2">
-          <Label htmlFor="gc-email">Your email</Label>
+          <Label htmlFor="gc-email">ایمیل شما</Label>
           <Input id="gc-email" name="purchaserEmail" type="email" required maxLength={254} autoComplete="email" />
         </div>
       </div>
@@ -54,16 +54,16 @@ export function GiftCardBuy({ amounts, currencyCode, countryCode }: { amounts: n
         <>
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="flex flex-col gap-y-2">
-              <Label htmlFor="gc-to-name">Their name</Label>
+              <Label htmlFor="gc-to-name">نام گیرنده</Label>
               <Input id="gc-to-name" name="recipientName" required maxLength={120} />
             </div>
             <div className="flex flex-col gap-y-2">
-              <Label htmlFor="gc-to-email">Their email</Label>
+              <Label htmlFor="gc-to-email">ایمیل گیرنده</Label>
               <Input id="gc-to-email" name="recipientEmail" type="email" required maxLength={254} />
             </div>
           </div>
           <div className="flex flex-col gap-y-2">
-            <Label htmlFor="gc-message">Message (optional)</Label>
+            <Label htmlFor="gc-message">پیام (اختیاری)</Label>
             <Textarea id="gc-message" name="message" maxLength={500} rows={3} />
           </div>
         </>
@@ -71,10 +71,10 @@ export function GiftCardBuy({ amounts, currencyCode, countryCode }: { amounts: n
       {state?.error && <p role="alert" className="text-sm text-destructive">{state.error}</p>}
       <Button type="submit" size="lg" disabled={pending} className="w-full sm:w-auto sm:self-start">
         {pending && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
-        {pending ? "Opening checkout…" : `Buy a ${money(amount)} gift card`}
+        {pending ? "در حال باز کردن پرداخت…" : `Buy a ${money(amount)} gift card`}
       </Button>
       <p className="text-sm text-muted-foreground">
-        Paid securely with Stripe. The code is emailed {forSomeone ? "to them" : "to you"} as soon as the payment clears. Enter it at checkout; it works for a year and any balance left stays on the card.
+        پرداخت امن با Stripe. کد {forSomeone ? "to them" : "to you"} بلافاصله پس از تأیید پرداخت ایمیل می‌شود. آن را هنگام خرید وارد کنید؛ یک سال اعتبار دارد و مانده روی کارت می‌ماند.
       </p>
     </form>
   );

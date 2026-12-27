@@ -30,7 +30,7 @@ const Review = ({ cart }: { cart: any }) => {
             }
           )}
         >
-          Review
+          بازبینی
         </h2>
       </div>
       {isOpen && previousStepsCompleted && (
@@ -38,10 +38,7 @@ const Review = ({ cart }: { cart: any }) => {
           <div className="flex items-start gap-x-1 w-full mb-6">
             <div className="w-full">
               <p className="text-sm text-foreground mb-1">
-                By clicking the Place Order button, you confirm that you have
-                read, understand and accept our Terms of Use, Terms of Sale and
-                Returns Policy and acknowledge that you have read Openfront
-                Store&apos;s Privacy Policy.
+                با زدن «ثبت سفارش» تأیید می‌کنید که شرایط استفاده، شرایط فروش و سیاست مرجوعی را خوانده و پذیرفته‌اید و سیاست حریم خصوصی Openfront Store را خوانده‌اید.
               </p>
             </div>
           </div>

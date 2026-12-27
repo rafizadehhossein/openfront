@@ -23,11 +23,11 @@ const BusinessAccountRequestForm = ({ customer }: BusinessAccountRequestFormProp
   const handleSubmit = () => {
     const form = new FormData()
     form.append('customerId', customer.id)
-    form.append('businessName', customer.name || 'Business Account')
+    form.append('businessName', customer.name || "حساب تجاری")
     form.append('businessType', 'other')
     form.append('monthlyOrderVolume', 'medium')
     form.append('requestedCreditLimit', '100000')
-    form.append('businessDescription', 'Business account request')
+    form.append('businessDescription', "درخواست حساب تجاری")
     
     action(form)
   }
@@ -35,8 +35,8 @@ const BusinessAccountRequestForm = ({ customer }: BusinessAccountRequestFormProp
   // Handle server action results
   if (state.success) {
     toast({
-      title: "Request Submitted!",
-      description: state.message || "Your business account request has been submitted for review.",
+      title: "درخواست ثبت شد!",
+      description: state.message || "درخواست حساب تجاری شما برای بررسی ثبت شد.",
     })
     // Refresh the page to show the new state
     window.location.reload()
@@ -44,7 +44,7 @@ const BusinessAccountRequestForm = ({ customer }: BusinessAccountRequestFormProp
 
   if (state.error) {
     toast({
-      title: "Error",
+      title: "خطا",
       description: state.error,
       variant: "destructive",
     })
@@ -53,7 +53,7 @@ const BusinessAccountRequestForm = ({ customer }: BusinessAccountRequestFormProp
   return (
     <Button onClick={handleSubmit} disabled={loading} size="lg">
       <TicketCheck className="h-4 w-4 me-2 opacity-60" />
-      {loading ? "Requesting..." : "Request Invoicing Access"}
+      {loading ? "در حال ارسال درخواست..." : "درخواست خرید اعتباری"}
     </Button>
   )
 }

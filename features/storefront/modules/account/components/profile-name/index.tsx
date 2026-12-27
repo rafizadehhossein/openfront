@@ -32,7 +32,7 @@ const ProfileName: React.FC<MyInformationProps> = ({ customer }) => {
   return (
     <form action={formAction} className="w-full overflow-visible">
       <AccountInfo
-        label="Name"
+        label="نام"
         
         currentInfo={`${customer.firstName} ${customer.lastName}`}
         isSuccess={successState}
@@ -42,14 +42,14 @@ const ProfileName: React.FC<MyInformationProps> = ({ customer }) => {
       >
         <div className="grid grid-cols-2 gap-x-4">
           <Input
-            label="First name"
+            label="نام"
             name="firstName" 
             required
             defaultValue={customer.firstName ?? ""} 
             data-testid="first-name-input"
           />
           <Input
-            label="Last name"
+            label="نام خانوادگی"
             name="lastName" 
             required
             defaultValue={customer.lastName ?? ""} 

@@ -27,14 +27,14 @@ const OrderOverview = ({ orders }: { orders: StorefrontOrderOverviewItem[] }) =>
       className="w-full flex flex-col items-center gap-y-4"
       data-testid="no-orders-container"
     >
-      <h2 className="text-base leading-6 font-semibold">Nothing to see here</h2>
+      <h2 className="text-base leading-6 font-semibold">چیزی برای نمایش نیست</h2>
       <p className="text-sm leading-6 font-normal">
-        You don&apos;t have any orders yet, let us change that {":)"}
+        هنوز سفارشی ندارید، بیایید تغییرش دهیم {":)"}
       </p>
       <div className="mt-4">
         <LocalizedClientLink href="/" passHref>
           <Button data-testid="continue-shopping-button">
-            Continue shopping
+            ادامهٔ خرید
           </Button>
         </LocalizedClientLink>
       </div>

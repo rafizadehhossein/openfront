@@ -28,7 +28,7 @@ const AccountInfo = ({
   isSuccess,
   isError,
   clearState,
-  errorMessage = "An error occurred, please try again",
+  errorMessage = "خطایی رخ داد، دوباره تلاش کنید",
   children,
   'data-testid': dataTestid
 }: AccountInfoProps) => {
@@ -70,7 +70,7 @@ const AccountInfo = ({
             data-testid="edit-button"
             data-active={state}
           >
-            {state ? "Cancel" : "Edit"}
+            {state ? "انصراف" : "ویرایش"}
           </Button>
         </div>
       </div>
@@ -87,7 +87,7 @@ const AccountInfo = ({
         data-testid="success-message"
       >
         <Badge className="p-2 my-4" variant="default"> 
-          <span>{label} updated succesfully</span>
+          <span>{label} با موفقیت به‌روز شد</span>
         </Badge>
       </div>
 
@@ -128,7 +128,7 @@ const AccountInfo = ({
                 data-testid="save-button"
               >
                 {pending && <RiLoader2Fill className="animate-spin"/>}
-                Save
+                ذخیره
               </Button>
             </div>
           </div>

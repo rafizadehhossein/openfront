@@ -30,7 +30,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
     <>
       <div className="grid grid-cols-2 gap-4">
         <Input
-          label="First name"
+          label="نام"
           name="billingAddress.firstName"
           autoComplete="given-name"
           value={formData["billingAddress.firstName"]}
@@ -39,7 +39,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
           data-testid="billing-first-name-input"
         />
         <Input
-          label="Last name"
+          label="نام خانوادگی"
           name="billingAddress.lastName"
           autoComplete="family-name"
           value={formData["billingAddress.lastName"]}
@@ -48,7 +48,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
           data-testid="billing-last-name-input"
         />
         <Input
-          label="Address"
+          label="نشانی"
           name="billingAddress.address1"
           autoComplete="address-line1"
           value={formData["billingAddress.address1"]}
@@ -57,7 +57,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
           data-testid="billing-address-input"
         />
         <Input
-          label="Company"
+          label="شرکت"
           name="billingAddress.company"
           value={formData["billingAddress.company"]}
           onChange={handleChange}
@@ -65,7 +65,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
           data-testid="billing-company-input"
         />
         <Input
-          label="City"
+          label="شهر"
           name="billingAddress.city"
           autoComplete="address-level2"
           value={formData["billingAddress.city"]}
@@ -75,7 +75,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
         />
         <div className="grid grid-cols-2 gap-x-2">
           <Input
-            label="State / Province"
+            label="استان"
             name="billingAddress.province"
             autoComplete="address-level1"
             value={formData["billingAddress.province"]}
@@ -83,7 +83,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
             data-testid="billing-province-input"
           />
           <Input
-            label="ZIP / Postal code"
+            label="کد پستی"
             name="billingAddress.postalCode"
             autoComplete="postal-code"
             value={formData["billingAddress.postalCode"]}
@@ -102,7 +102,7 @@ const BillingAddress = ({ cart }: { cart: any | null }) => {
           data-testid="billing-country-select"
         />
         <Input
-          label="Phone"
+          label="تلفن"
           name="billingAddress.phone"
           autoComplete="tel"
           value={formData["billingAddress.phone"]}

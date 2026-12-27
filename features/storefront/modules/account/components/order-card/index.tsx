@@ -29,13 +29,13 @@ const OrderCard = ({ order }: OrderCardProps) => {
       </div>
       <div className="flex items-center divide-x divide-gray-200 text-xs leading-5 font-normal text-foreground">
         <span className="pe-2" data-testid="order-created-at">
-          {new Date(order.createdAt || "").toDateString()}
+          {new Date(order.createdAt || "").toLocaleDateString("fa-IR")}
         </span>
         <span className="px-2" data-testid="order-amount">
           {order.total}
         </span>
         <span className="ps-2">{`${numberOfLines} ${
-          numberOfLines > 1 ? "items" : "item"
+          "کالا"
         }`}</span>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 my-4">
@@ -66,7 +66,7 @@ const OrderCard = ({ order }: OrderCardProps) => {
               + {numberOfLines - 4}
             </span>
             <span className="text-xs leading-5 font-normal text-foreground">
-              more
+              مورد دیگر
             </span>
           </div>
         )}
@@ -74,7 +74,7 @@ const OrderCard = ({ order }: OrderCardProps) => {
       <div className="flex justify-end">
         <LocalizedClientLink href={`/account/orders/details/${order.id}`}>
           <Button data-testid="order-details-link" variant="outline" size="sm">
-            See details
+            مشاهدهٔ جزئیات
           </Button>
         </LocalizedClientLink>
       </div>

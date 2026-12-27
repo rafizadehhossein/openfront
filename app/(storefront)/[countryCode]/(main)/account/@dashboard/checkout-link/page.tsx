@@ -9,8 +9,8 @@ import Thumbnail from "@/features/storefront/modules/products/components/thumbna
 import Divider from "@/features/storefront/modules/common/components/divider";
 
 export const metadata = {
-  title: "Checkout Link",
-  description: "Complete your order via checkout link"
+  title: "لینک پرداخت",
+  description: "سفارش خود را از طریق لینک پرداخت کامل کنید"
 };
 
 interface PageProps {
@@ -46,9 +46,9 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
     return (
       <div className="flex flex-col gap-4 items-center justify-center min-h-[400px]">
         <div className="text-6xl">🛒</div>
-        <h2 className="text-xl font-semibold text-gray-900">Cart Not Found</h2>
+        <h2 className="text-xl font-semibold text-gray-900">سبد خرید پیدا نشد</h2>
         <p className="text-gray-600 text-center max-w-md">
-          The cart associated with this checkout link could not be found or may have expired.
+          سبد خرید این لینک پیدا نشد یا منقضی شده است.
         </p>
       </div>
     );
@@ -58,9 +58,9 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
     return (
       <div className="flex flex-col gap-4 items-center justify-center min-h-[400px]">
         <div className="text-6xl">🛒</div>
-        <h2 className="text-xl font-semibold text-gray-900">Cart Not Found</h2>
+        <h2 className="text-xl font-semibold text-gray-900">سبد خرید پیدا نشد</h2>
         <p className="text-gray-600 text-center max-w-md">
-          The cart associated with this checkout link could not be found or may have expired.
+          سبد خرید این لینک پیدا نشد یا منقضی شده است.
         </p>
       </div>
     );
@@ -115,9 +115,9 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
   return (
     <div className="w-full" data-testid="checkout-link-page-wrapper">
       <div className="mb-8 flex flex-col gap-y-4">
-        <h1 className="text-2xl font-semibold">Complete Your Order</h1>
+        <h1 className="text-2xl font-semibold">سفارش خود را کامل کنید</h1>
         <p className="text-sm font-normal">
-          Review your cart and continue to secure checkout to complete your order.
+          سبد خرید را بررسی کنید و برای تکمیل سفارش به پرداخت امن بروید.
         </p>
       </div>
 
@@ -126,17 +126,17 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
           <div className="border-b pb-6">
             <div className="bg-background flex flex-col" data-testid="cart-card">
               <div className="uppercase text-base leading-6 font-semibold mb-1">
-                CART #{cart.id.slice(-8).toUpperCase()}
+                سبد خرید #{cart.id.slice(-8).toUpperCase()}
               </div>
               <div className="flex items-center divide-x divide-gray-200 text-xs leading-5 font-normal text-foreground">
                 <span className="pe-2" data-testid="cart-total">
                   {cart.total}
                 </span>
                 <span className="px-2" data-testid="cart-subtotal">
-                  Subtotal: {cart.subtotal}
+                  جمع جزء: {cart.subtotal}
                 </span>
                 <span className="px-2" data-testid="cart-shipping">
-                  Shipping: {cart.shipping}
+                  هزینهٔ ارسال: {cart.shipping}
                 </span>
                 <span className="ps-2">{`${numberOfLines} ${
                   numberOfLines > 1 ? "items" : "item"
@@ -170,7 +170,7 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
                         + {numberOfLines - 3}
                       </span>
                       <span className="text-xs leading-5 font-normal text-foreground">
-                        more
+                        مورد دیگر
                       </span>
                     </div>
                   )}
@@ -180,7 +180,7 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
               <div className="flex justify-end">
                 <form action={continueToCheckout}>
                   <Button type="submit" data-testid="complete-checkout-button" variant="default" size="sm">
-                    Complete Checkout
+                    تکمیل خرید
                   </Button>
                 </form>
               </div>

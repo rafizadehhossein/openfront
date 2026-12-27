@@ -12,8 +12,8 @@ type Props = {
 }
 
 export const metadata: Metadata = {
-  title: "Order Confirmed",
-  description: "You purchase was successful",
+  title: "سفارش تأیید شد",
+  description: "خرید شما موفق بود",
 }
 
 // Update function signature to accept searchParams

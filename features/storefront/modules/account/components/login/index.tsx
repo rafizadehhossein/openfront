@@ -23,9 +23,9 @@ const Login = ({ setCurrentView }: Props) => {
       className="max-w-sm w-full flex flex-col items-center"
       data-testid="login-page"
     >
-      <h1 className="text-base leading-6 font-semibold uppercase mb-6">Welcome back</h1>
+      <h1 className="text-base leading-6 font-semibold uppercase mb-6">خوش برگشتید</h1>
       <p className="text-center text-sm leading-6 font-normal text-foreground mb-8">
-        Sign in to access an enhanced shopping experience.
+        برای تجربهٔ خرید بهتر وارد شوید.
       </p>
       <form className="w-full" action={formAction}>
         <div className="flex flex-col w-full gap-y-2">
@@ -35,8 +35,8 @@ const Login = ({ setCurrentView }: Props) => {
               id="email"
               name="email"
               type="email"
-              placeholder="Email"
-              title="Enter a valid email address."
+              placeholder="ایمیل"
+              title="یک نشانی ایمیل معتبر وارد کنید."
               autoComplete="email"
               required
               data-testid="email-input"
@@ -49,7 +49,7 @@ const Login = ({ setCurrentView }: Props) => {
                 id="password"
                 name="password"
                 type={isVisible ? "text" : "password"}
-                placeholder="Password"
+                placeholder="رمز عبور"
                 autoComplete="current-password"
                 required
                 data-testid="password-input"
@@ -59,7 +59,7 @@ const Login = ({ setCurrentView }: Props) => {
                 className="text-muted-foreground/80 hover:text-foreground focus-visible:border-ring focus-visible:ring-ring/50 absolute inset-y-0 end-0 flex h-full w-9 items-center justify-center rounded-e-md transition-[color,box-shadow] outline-none focus:z-10 focus-visible:ring-[3px] disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50"
                 type="button"
                 onClick={toggleVisibility}
-                aria-label={isVisible ? "Hide password" : "Show password"}
+                aria-label={isVisible ? "پنهان کردن رمز" : "نمایش رمز"}
                 aria-pressed={isVisible}
                 tabIndex={-1}
               >
@@ -74,17 +74,17 @@ const Login = ({ setCurrentView }: Props) => {
         </div>
         <ErrorMessage error={message} data-testid="login-error-message" />
         <SubmitButton data-testid="sign-in-button" className="w-full mt-6">
-          Sign in
+          ورود
         </SubmitButton>
       </form>
       <span className="text-center text-foreground text-xs leading-5 font-normal mt-6">
-        Not a member?{" "}
+        عضو نیستید؟{" "}
         <button
           onClick={() => setCurrentView(LOGIN_VIEW.REGISTER)}
           className="underline"
           data-testid="register-button"
         >
-          Join us
+          عضو شوید
         </button>
         .
       </span>

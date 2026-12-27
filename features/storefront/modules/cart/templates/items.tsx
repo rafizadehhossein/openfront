@@ -15,19 +15,19 @@ const ItemsTemplate = ({
   return (
     <div>
       <div className="pb-3 flex items-center">
-        <h1 className="text-[2rem] leading-[2.75rem] font-medium">Cart</h1>
+        <h1 className="text-[2rem] leading-[2.75rem] font-medium">سبد خرید</h1>
       </div>
       <Table>
         <TableHeader className="border-t-0">
           <TableRow className="text-muted-foreground text-base font-semibold">
-            <TableHead className="!ps-0">Item</TableHead>
+            <TableHead className="!ps-0">کالا</TableHead>
             <TableHead></TableHead>
-            <TableHead className="hidden sm:table-cell">Quantity</TableHead>
+            <TableHead className="hidden sm:table-cell">تعداد</TableHead>
             <TableHead className="hidden sm:table-cell">
-              Price
+              قیمت
             </TableHead>
             <TableHead className="!pe-0 text-end">
-              Total
+              جمع
             </TableHead>
           </TableRow>
         </TableHeader>

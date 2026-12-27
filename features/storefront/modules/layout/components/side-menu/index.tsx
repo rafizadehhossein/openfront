@@ -39,7 +39,7 @@ const SideMenu = ({ regions }: { regions: StoreRegion[] | null }) => {
               className="relative h-full flex items-center -ms-2 px-2 transition-all ease-out duration-200 focus:outline-none hover:text-foreground cursor-pointer"
               suppressHydrationWarning
             >
-              Menu
+              منو
             </button>
           </SheetTrigger>
           <SheetContent
@@ -48,9 +48,9 @@ const SideMenu = ({ regions }: { regions: StoreRegion[] | null }) => {
             data-testid="nav-menu-popup"
           >
             <SheetHeader>
-              <SheetTitle className="text-xl font-bold">Menu</SheetTitle>
+              <SheetTitle className="text-xl font-bold">منو</SheetTitle>
               <SheetDescription>
-                Browse our store and find what you need
+                در فروشگاه بگردید و آنچه می‌خواهید پیدا کنید
               </SheetDescription>
             </SheetHeader>
 
@@ -79,7 +79,7 @@ const SideMenu = ({ regions }: { regions: StoreRegion[] | null }) => {
                   </div>
                 )}
                 <p className="flex justify-between text-[0.8125rem] leading-5 font-normal text-muted-foreground" suppressHydrationWarning>
-                  © {new Date().getFullYear()} Openfront. All rights reserved.
+                  © {new Date().getFullYear()} Openfront. همهٔ حقوق محفوظ است.
                 </p>
               </div>
             </div>

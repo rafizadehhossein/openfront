@@ -9,17 +9,17 @@ const OnboardingCta = ({ orderId }: { orderId: string }) => {
     <div className="max-w-4xl h-full bg-muted w-full">
       <div className="flex flex-col gap-y-4 center p-4 md:items-center">
         <p className="text-foreground text-xl">
-          Your test order was successfully created! 🎉
+          سفارش آزمایشی شما ساخته شد! 🎉
         </p>
         <p className="text-muted-foreground text-xs leading-5 font-normal">
-          You can now complete setting up your store in the admin.
+          حالا می‌توانید راه‌اندازی فروشگاه را در پنل مدیریت کامل کنید.
         </p>
         <Button
           className="w-fit"
           size="lg" // Use Shadcn size 'lg' which is similar to Medusa 'xlarge'
           onClick={() => resetOnboardingState(orderId)}
         >
-          Complete setup in admin
+          تکمیل راه‌اندازی در پنل
         </Button>
       </div>
     </div>

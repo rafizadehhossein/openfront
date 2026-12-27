@@ -22,7 +22,7 @@ export default async function Footer() {
             {productCategories && productCategories?.length > 0 && (
               <div className="flex flex-col gap-y-2">
                 <span className="text-[0.8125rem] leading-[1.375rem] font-medium text-foreground">
-                  Categories
+                  دسته‌بندی‌ها
                 </span>
                 <ul className="grid grid-cols-1 gap-2">
                   {productCategories?.slice(0, 6).map((c: any) => {
@@ -65,7 +65,7 @@ export default async function Footer() {
             {collections && collections.length > 0 && (
               <div className="flex flex-col gap-y-2">
                 <span className="text-[0.8125rem] leading-[1.375rem] font-medium text-foreground">
-                  Collections
+                  مجموعه‌ها
                 </span>
                 <ul
                   className={cn("grid grid-cols-1 gap-2 text-muted-foreground text-[0.8125rem] leading-[1.375rem] font-normal", {
@@ -86,7 +86,7 @@ export default async function Footer() {
               <ul className="grid grid-cols-1 gap-y-2 text-muted-foreground text-[0.8125rem] leading-[1.375rem] font-normal">
                 <li>
                   <LocalizedClientLink className="hover:text-foreground" href="/gift-cards">
-                    Gift cards
+                    کارت هدیه
                   </LocalizedClientLink>
                 </li>
                 <li>
@@ -104,7 +104,7 @@ export default async function Footer() {
                     target="_blank"
                     rel="noreferrer"
                     className="hover:text-foreground">
-                    Documentation
+                    مستندات
                   </a>
                 </li>
                 <li>
@@ -113,7 +113,7 @@ export default async function Footer() {
                     target="_blank"
                     rel="noreferrer"
                     className="hover:text-foreground">
-                    Source code
+                    کد منبع
                   </a>
                 </li>
               </ul>
@@ -123,7 +123,7 @@ export default async function Footer() {
         <div className="flex w-full border-t border-border pt-6 mb-10 justify-center text-muted-foreground">
           <p className="text-[0.8125rem] leading-5 font-normal">
             <span suppressHydrationWarning>
-              © {new Date().getFullYear()} {storeName}. All rights reserved.
+              © {new Date().getFullYear()} {storeName}. همهٔ حقوق محفوظ است.
             </span>
           </p>
         </div>

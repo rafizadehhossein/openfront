@@ -7,8 +7,8 @@ import AccountLayout from "@/features/storefront/modules/account/templates/accou
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Account",
-  description: "Overview of your account activity.",
+  title: "حساب کاربری",
+  description: "نمای کلی فعالیت حساب شما.",
 }
 
 export async function AccountDashboardPage() {

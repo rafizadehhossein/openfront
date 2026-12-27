@@ -95,7 +95,7 @@ const CartDropdown = ({
           <PopoverTrigger asChild>
             <button className="h-full" suppressHydrationWarning>
               <LocalizedClientLink className="flex h-full items-center -me-2 px-2 hover:text-foreground" href="/cart">
-                {`Cart (${totalItems})`}
+                {`سبد خرید (${totalItems.toLocaleString("fa-IR")})`}
               </LocalizedClientLink>
             </button>
           </PopoverTrigger>
@@ -134,7 +134,7 @@ const CartDropdown = ({
                                 <LineItemOptions variant={item.productVariant} variantTitle={item.variantTitle}/>
                                 <div className="mt-2 flex items-center gap-2">
                                   <span className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                                    Quantity: {item.quantity}
+                                    تعداد: {item.quantity}
                                   </span>
                                   <span className="text-muted-foreground">·</span>
                                   <DeleteButton id={item.id} />
@@ -153,8 +153,8 @@ const CartDropdown = ({
                 <div className="p-4 flex flex-col gap-y-4 border-t mt-4">
                   <div className="flex items-center justify-between">
                     <span className="text-foreground font-semibold">
-                      Subtotal{" "}
-                      <span className="font-normal text-muted-foreground">(excl. taxes)</span>
+                      جمع جزء{" "}
+                      <span className="font-normal text-muted-foreground">(بدون مالیات)</span>
                     </span>
                     <span className="text-lg">
                       {cartState.subtotal}
@@ -163,7 +163,7 @@ const CartDropdown = ({
                   <LocalizedClientLink href="/cart" passHref>
                     <Button className="w-full" size="lg">
                       <LinkStatus />
-                      Go to cart
+                      رفتن به سبد خرید
                     </Button>
                   </LocalizedClientLink>
                 </div>
@@ -173,12 +173,12 @@ const CartDropdown = ({
                 <div className="border text-sm bg-muted/40 flex items-center justify-center w-6 h-6 rounded-full text-white">
                   <span>0</span>
                 </div>
-                <span className="text-muted-foreground/80">Your shopping bag is empty.</span>
+                <span className="text-muted-foreground/80">سبد خرید شما خالی است.</span>
                 <div>
                   <LocalizedClientLink href="/store">
                     <>
-                      <span className="sr-only">Go to all products page</span>
-                      <Button onClick={close}>Explore products</Button>
+                      <span className="sr-only">رفتن به همهٔ محصولات</span>
+                      <Button onClick={close}>دیدن محصولات</Button>
                     </>
                   </LocalizedClientLink>
                 </div>
@@ -211,7 +211,7 @@ const DeleteButton = ({
       className="cursor-pointer text-xs font-medium uppercase tracking-wide text-rose-700/70 hover:text-rose-600"
       disabled={isDeleting}
     >
-      {isDeleting ? "Removing..." : "Remove"}
+      {isDeleting ? "در حال حذف..." : "حذف"}
     </button>
   );
 };

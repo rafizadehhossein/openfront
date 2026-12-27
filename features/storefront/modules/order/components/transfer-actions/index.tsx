@@ -41,12 +41,12 @@ const TransferActions = ({ id, token }: { id: string; token: string }) => {
     <div className="flex flex-col gap-y-4">
       {status?.accept === "success" && (
         <p className="text-emerald-500">
-          Order transferred successfully!
+          سفارش منتقل شد!
         </p>
       )}
       {status?.decline === "success" && (
         <p className="text-emerald-500">
-          Order transfer declined successfully!
+          انتقال سفارش رد شد!
         </p>
       )}
       {status?.accept !== "success" && status?.decline !== "success" && (
@@ -58,7 +58,7 @@ const TransferActions = ({ id, token }: { id: string; token: string }) => {
               status?.accept === "pending" || status?.decline === "pending"
             }
           >
-            {status?.accept === "pending" ? "Accepting..." : "Accept transfer"}
+            {status?.accept === "pending" ? "در حال پذیرش..." : "پذیرش انتقال"}
           </Button>
           <Button
             size="lg" // Use Shadcn size 'lg'
@@ -68,7 +68,7 @@ const TransferActions = ({ id, token }: { id: string; token: string }) => {
               status?.accept === "pending" || status?.decline === "pending"
             }
           >
-            {status?.decline === "pending" ? "Declining..." : "Decline transfer"}
+            {status?.decline === "pending" ? "در حال رد..." : "رد انتقال"}
           </Button>
         </div>
       )}
