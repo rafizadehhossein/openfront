@@ -457,7 +457,7 @@ export function ItemPageClient({ list, item, itemId }: ItemPageClientProps) {
               disabled={!hasChanges || loading || saveState === 'saving'}
             >
               Save Changes
-              <Check className="ml-1 stroke-[1.5px]" width="8" height="8" />
+              <Check className="ms-1 stroke-[1.5px]" width="8" height="8" />
             </Button>
           </div>
         }

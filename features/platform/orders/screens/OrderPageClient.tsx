@@ -158,7 +158,7 @@ export function OrderPageClient({
                 href="/dashboard/platform/orders"
                 className="flex items-center text-muted-foreground hover:text-foreground"
               >
-                <ArrowLeft className="h-4 w-4 mr-2" />
+                <ArrowLeft className="h-4 w-4 me-2" />
                 Orders
               </Link>
             </Button>

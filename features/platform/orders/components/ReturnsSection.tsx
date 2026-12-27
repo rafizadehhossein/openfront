@@ -99,7 +99,7 @@ export const ReturnsSection = ({ order, returns, totalItems }: ReturnsSectionPro
                         color={statusConfig?.color || "zinc"} 
                         className="text-xs"
                       >
-                        <StatusIcon className="h-3 w-3 mr-1" />
+                        <StatusIcon className="h-3 w-3 me-1" />
                         {statusConfig?.label || returnItem.status}
                       </Badge>
                     </div>

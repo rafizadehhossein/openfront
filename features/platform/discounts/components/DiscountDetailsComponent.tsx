@@ -42,7 +42,7 @@ export function DiscountDetailsComponent({ discount, list }: DiscountDetailsComp
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[80px]">
             <div className="flex items-start gap-4">
               {/* Discount Info */}
-              <div className="flex flex-col items-start text-left gap-2">
+              <div className="flex flex-col items-start text-start gap-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/discounts?focus=${discount.id}`}
@@ -123,11 +123,11 @@ export function DiscountDetailsComponent({ discount, list }: DiscountDetailsComp
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="end">
                       <DropdownMenuItem onClick={() => setIsEditDrawerOpen(true)}>
-                        <Edit className="w-4 h-4 mr-2" />
+                        <Edit className="w-4 h-4 me-2" />
                         Edit Discount
                       </DropdownMenuItem>
                       <DropdownMenuItem className="text-destructive">
-                        <Trash className="w-4 h-4 mr-2" />
+                        <Trash className="w-4 h-4 me-2" />
                         Delete
                       </DropdownMenuItem>
                     </DropdownMenuContent>
@@ -152,11 +152,11 @@ export function DiscountDetailsComponent({ discount, list }: DiscountDetailsComp
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                 <div>
                   <span className="text-muted-foreground">Type:</span>
-                  <span className="ml-2 font-medium capitalize">{discount.discountRule?.type || 'N/A'}</span>
+                  <span className="ms-2 font-medium capitalize">{discount.discountRule?.type || 'N/A'}</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground">Value:</span>
-                  <span className="ml-2 font-medium">
+                  <span className="ms-2 font-medium">
                     {discount.discountRule?.value 
                       ? discount.discountRule.type === 'percentage' 
                         ? `${discount.discountRule.value}%`
@@ -168,7 +168,7 @@ export function DiscountDetailsComponent({ discount, list }: DiscountDetailsComp
                 {discount.startsAt && (
                   <div>
                     <span className="text-muted-foreground">Starts:</span>
-                    <span className="ml-2 font-medium">
+                    <span className="ms-2 font-medium">
                       <ViewerTime value={discount.startsAt} style="date" />
                     </span>
                   </div>
@@ -176,7 +176,7 @@ export function DiscountDetailsComponent({ discount, list }: DiscountDetailsComp
                 {discount.endsAt && (
                   <div>
                     <span className="text-muted-foreground">Ends:</span>
-                    <span className="ml-2 font-medium">
+                    <span className="ms-2 font-medium">
                       <ViewerTime value={discount.endsAt} style="date" />
                     </span>
                   </div>

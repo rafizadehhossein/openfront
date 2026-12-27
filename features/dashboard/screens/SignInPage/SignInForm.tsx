@@ -44,7 +44,7 @@ function SubmitButton() {
       {pending ? (
         <RiLoader2Fill className="size-4 shrink-0 animate-spin" />
       ) : (
-        "Sign in"
+        "ورود"
       )}
     </Button>
   );
@@ -63,7 +63,7 @@ export function SignInForm({ from }: SignInFormProps) {
             htmlFor="email"
             className="text-sm font-medium text-foreground dark:text-foreground"
           >
-            Email
+            ایمیل
           </Label>
           <Input
             type="email"
@@ -81,7 +81,7 @@ export function SignInForm({ from }: SignInFormProps) {
             htmlFor="password"
             className="text-sm font-medium text-foreground dark:text-foreground"
           >
-            Password
+            رمز عبور
           </Label>
           <div className="relative mt-2">
             <Input
@@ -90,14 +90,14 @@ export function SignInForm({ from }: SignInFormProps) {
               name="password"
               autoComplete="current-password"
               placeholder="••••••••"
-              className="pr-10 bg-muted/40"
+              className="pe-10 bg-muted/40"
 
               required
             />
             <button
               type="button"
               onClick={() => setShowPassword(!showPassword)}
-              className="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-500"
+              className="absolute inset-y-0 end-0 flex items-center pe-3 text-gray-400 hover:text-gray-500"
             >
               {showPassword ? (
                 <EyeOff className="h-4 w-4" aria-hidden="true" />
@@ -113,7 +113,7 @@ export function SignInForm({ from }: SignInFormProps) {
       {state.message && (
         <Badge variant="destructive" className="hover:bg-destructive/10 bg-destructive/5 flex text-base items-start gap-2 border border-destructive/50 p-4 rounded-sm mt-4">
           <div className="flex flex-col gap-1">
-            <h2 className="uppercase tracking-wider font-semibold text-sm">Error</h2>
+            <h2 className="uppercase tracking-wider font-semibold text-sm">خطا</h2>
             <span className="break-all text-sm opacity-75 font-normal">{state.message}</span>
           </div>
         </Badge>

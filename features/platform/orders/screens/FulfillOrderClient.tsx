@@ -83,7 +83,7 @@ export function FulfillOrderClient({ order }: FulfillOrderClientProps) {
                 href={`/dashboard/platform/orders/${order.id}`}
                 className="flex items-center text-muted-foreground hover:text-foreground"
               >
-                <ArrowLeft className="h-4 w-4 mr-2" />
+                <ArrowLeft className="h-4 w-4 me-2" />
                 Order Details
               </Link>
             </Button>
@@ -119,7 +119,7 @@ export function FulfillOrderClient({ order }: FulfillOrderClientProps) {
                         className="[&_svg]:size-3 h-7 mt-2"
                         disabled={isLoading}
                       >
-                        <CircleSlash className="mr-1" />
+                        <CircleSlash className="me-1" />
                         Start Over
                       </Button>
                     </PopoverTrigger>

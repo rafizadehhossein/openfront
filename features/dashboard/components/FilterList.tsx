@@ -121,7 +121,7 @@ export function FilterList({ list }: FilterListProps) {
 
   return (
     <div className="flex gap-1.5 border-t bg-muted/40 py-2 -mx-4 md:-mx-6 px-4 md:px-6 items-center">
-      <div className="flex items-center gap-1.5 border-r border-muted-foreground/30 pr-2 mr-1.5">
+      <div className="flex items-center gap-1.5 border-r border-muted-foreground/30 pe-2 me-1.5">
         <FilterIcon
           className="stroke-muted-foreground/50 size-4"
           strokeWidth={1.5}
@@ -190,12 +190,12 @@ function FilterPill({ filter, field }: FilterPillProps) {
             variant="outline"
             size="sm"
           >
-            <span className="opacity-75 mr-1">{field.label}</span>
+            <span className="opacity-75 me-1">{field.label}</span>
             <ChevronRightIcon className="shrink-0 mx-0.5" size={14} />
             <span className="font-semibold truncate">
               {filterLabel}
             </span>
-            <ChevronDownIcon className="shrink-0 ml-1" size={14} />
+            <ChevronDownIcon className="shrink-0 ms-1" size={14} />
           </Button>
         </div>
       </PopoverTrigger>

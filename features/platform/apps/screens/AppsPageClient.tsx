@@ -120,7 +120,7 @@ function ExistingAppCard({
               Cancel
             </Button>
             <Button onClick={handleAddRedirectUrl} disabled={isUpdating || !newRedirectUrl.trim()}>
-              {isUpdating && <Loader2 className="mr-2 size-4 animate-spin" />}
+              {isUpdating && <Loader2 className="me-2 size-4 animate-spin" />}
               Add URL
             </Button>
           </DialogFooter>

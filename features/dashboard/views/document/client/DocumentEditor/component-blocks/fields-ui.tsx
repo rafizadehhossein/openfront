@@ -153,7 +153,7 @@ export function makeMultiselectFieldInput({
                 {onChange && (
                   <button
                     type="button"
-                    className="ml-1 rounded-full outline-none ring-offset-background focus:ring-2 focus:ring-ring focus:ring-offset-2"
+                    className="ms-1 rounded-full outline-none ring-offset-background focus:ring-2 focus:ring-ring focus:ring-offset-2"
                     onClick={() => onChange(value.filter(v => v !== itemValue))}
                   >
                     <X className="h-3 w-3 text-muted-foreground hover:text-foreground" />

@@ -106,7 +106,7 @@ export function DonutChart({
           </div>
 
           {/* Legend */}
-          <div className="flex-1 space-y-3 lg:ml-6">
+          <div className="flex-1 space-y-3 lg:ms-6">
             {dataWithPercentages.slice(0, 5).map((item, index) => (
               <div key={item.name} className="flex items-center justify-between gap-3 min-w-0">
                 <div className="flex items-center gap-3 min-w-0 flex-1">

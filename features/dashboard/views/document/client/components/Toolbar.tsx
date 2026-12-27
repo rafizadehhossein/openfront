@@ -137,7 +137,7 @@ export const ToolbarButton = forwardRef<HTMLButtonElement, {
           'h-8',
           groupDirection === 'row'
             ? 'w-8 justify-center' // Icon buttons in toolbar
-            : 'w-full justify-start text-left', // Menu items in dropdowns
+            : 'w-full justify-start text-start', // Menu items in dropdowns
           className
         )}
         onMouseDown={onMouseDown}
@@ -168,7 +168,7 @@ ToolbarButton.displayName = 'ToolbarButton'
 
 export function KeyboardInTooltip({ children }: { children: ReactNode }) {
   return (
-    <kbd className="ml-auto px-1 py-0 text-xs font-sans font-medium bg-muted text-foreground/80 rounded">
+    <kbd className="ms-auto px-1 py-0 text-xs font-sans font-medium bg-muted text-foreground/80 rounded">
       {children}
     </kbd>
   )
@@ -251,9 +251,9 @@ export function DocumentToolbar({ documentFeatures, viewState }: {
     <TooltipProvider>
       <div className="sticky top-0 z-10 border-b">
         <div className="flex flex-row justify-between items-center h-10">
-          <div className="flex items-center gap-2 pl-2 overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+          <div className="flex items-center gap-2 ps-2 overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
             {!!documentFeatures.formatting.headingLevels.length && (
-              <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ml-px">
+              <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ms-px">
                 <HeadingMenu
                   headingLevels={documentFeatures.formatting.headingLevels}
                 />
@@ -266,7 +266,7 @@ export function DocumentToolbar({ documentFeatures, viewState }: {
               documentFeatures.formatting.alignment.end ||
               documentFeatures.formatting.listTypes.unordered ||
               documentFeatures.formatting.listTypes.ordered) && (
-              <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ml-px">
+              <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ms-px">
                 {(documentFeatures.formatting.alignment.center ||
                   documentFeatures.formatting.alignment.end) && (
                   <AlignmentMenu alignment={documentFeatures.formatting.alignment} />
@@ -284,7 +284,7 @@ export function DocumentToolbar({ documentFeatures, viewState }: {
               </div>
             )}
 
-            <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ml-px">
+            <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ms-px">
               {documentFeatures.dividers && dividerButton}
               {documentFeatures.links && linkButton}
               {documentFeatures.formatting.blockTypes.blockquote &&
@@ -301,7 +301,7 @@ export function DocumentToolbar({ documentFeatures, viewState }: {
             const ExpandIcon = viewState?.expanded ? Minimize2 : Maximize2
             return (
               viewState && (
-                <div className="border-l pl-1 pr-1">
+                <div className="border-l ps-1 pe-1">
                   <ToolbarButton
                     onMouseDown={(event) => {
                       event.preventDefault()
@@ -376,7 +376,7 @@ function AlignmentMenu({ alignment }: {
               }}
             >
               {alignmentIcons[align]}
-              <span className="ml-2 text-sm">Align {align}</span>
+              <span className="ms-2 text-sm">Align {align}</span>
             </ToolbarButton>
           ))}
         </ToolbarGroup>
@@ -411,7 +411,7 @@ function HeadingMenu({ headingLevels }: { headingLevels: DocumentFeatures['forma
           tooltip="Text style"
         >
           {ButtonIcon}
-          <span className="flex-1 text-left text-sm">{buttonLabel}</span>
+          <span className="flex-1 text-start text-sm">{buttonLabel}</span>
           <ChevronDown size={16} />
         </ToolbarButton>
       </PopoverTrigger>
@@ -478,7 +478,7 @@ function HeadingMenu({ headingLevels }: { headingLevels: DocumentFeatures['forma
 
 function InlineMarks({ marks }: { marks: DocumentFeatures['formatting']['inlineMarks'] }) {
   return (
-    <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ml-px">
+    <div className="flex [&>*]:rounded-none [&>*:first-child]:rounded-l-md [&>*:last-child]:rounded-r-md [&>*]:border [&>*]:border-input [&>*:not(:first-child)]:-ms-px">
       {marks.bold && (
         <MarkButton markType="bold" tooltip={`${modifierKeyText}+B`}>
           <Bold className="stroke-[3]" size={16} />

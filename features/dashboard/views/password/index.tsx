@@ -292,7 +292,7 @@ export function CardValue({ item, field }: CellProps) {
             <Asterisk className="h-3 w-3" />
             <Asterisk className="h-3 w-3" />
             <Asterisk className="h-3 w-3" />
-            <span className="ml-1">Set</span>
+            <span className="ms-1">Set</span>
           </div>
         ) : (
           'Not set'

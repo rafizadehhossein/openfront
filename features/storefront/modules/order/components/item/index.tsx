@@ -14,21 +14,21 @@ type ItemProps = {
 const Item = ({ item, region }: ItemProps) => {
   return (
     <TableRow className="w-full">
-      <TableCell className="!pl-0 p-4 w-24">
+      <TableCell className="!ps-0 p-4 w-24">
         <div className="flex w-16">
           <Thumbnail thumbnail={item.thumbnail} size="square" />
         </div>
       </TableCell>
 
-      <TableCell className="text-left">
+      <TableCell className="text-start">
         <p className="font-medium">{item.title}</p>
         {item.variantTitle && (
         <LineItemOptions variant={item.productVariant} variantTitle={item.variantTitle} />
         )}
       </TableCell>
 
-      <TableCell className="!pr-0">
-        <span className="!pr-0 flex flex-col items-end h-full justify-center">
+      <TableCell className="!pe-0">
+        <span className="!pe-0 flex flex-col items-end h-full justify-center">
           <span className="flex gap-x-1 text-sm">
             <span className="text-muted-foreground">{item.quantity}x </span>
             <span>{item.formattedUnitPrice}</span>

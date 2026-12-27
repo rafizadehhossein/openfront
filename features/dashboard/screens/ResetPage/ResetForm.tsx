@@ -116,14 +116,14 @@ export function ResetForm({ mode, token }: ResetFormProps) {
                 name="password"
                 autoComplete="new-password"
                 placeholder="••••••••"
-                className="pr-10 bg-muted/40"
+                className="pe-10 bg-muted/40"
 
                 required
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-500"
+                className="absolute inset-y-0 end-0 flex items-center pe-3 text-gray-400 hover:text-gray-500"
               >
                 {showPassword ? (
                   <EyeOff className="h-4 w-4" aria-hidden="true" />

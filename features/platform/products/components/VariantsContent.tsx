@@ -104,7 +104,7 @@ export const VariantsContent = ({
               >
                 <div className="flex items-center gap-1.5">
                   <span>{tab.label}</span>
-                  <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                  <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                     {tab.count}
                   </span>
                 </div>
@@ -134,7 +134,7 @@ export const VariantsContent = ({
                     <SelectItem key={tab.key} value={tab.key} className="text-xs">
                       <div className="flex items-center justify-between w-full">
                         <span>{tab.label}</span>
-                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                           {tab.count}
                         </span>
                       </div>
@@ -160,7 +160,7 @@ export const VariantsContent = ({
         {totalItems > 0 && (
           <div className="px-4 py-2">
             {totalItems > itemsPerPage && (
-              <div className="text-xs text-muted-foreground mb-3 pl-0.5">
+              <div className="text-xs text-muted-foreground mb-3 ps-0.5">
                 Showing {startIndex + 1}-{Math.min(endIndex, totalItems)} of{" "}
                 {totalItems} {activeTab}
               </div>

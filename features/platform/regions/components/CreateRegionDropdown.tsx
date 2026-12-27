@@ -33,7 +33,7 @@ export function CreateRegionDropdown({ onCreateClick }: CreateRegionDropdownProp
       
       <DropdownMenuContent align="end" className="w-56">
         <DropdownMenuItem onClick={() => onCreateClick('scratch')}>
-          <FileText className="w-4 h-4 mr-3" />
+          <FileText className="w-4 h-4 me-3" />
           <div className="flex flex-col">
             <span className="font-medium">Create from Scratch</span>
             <span className="text-xs text-muted-foreground">
@@ -43,7 +43,7 @@ export function CreateRegionDropdown({ onCreateClick }: CreateRegionDropdownProp
         </DropdownMenuItem>
         
         <DropdownMenuItem onClick={() => onCreateClick('popular')}>
-          <Sparkles className="w-4 h-4 mr-3" />
+          <Sparkles className="w-4 h-4 me-3" />
           <div className="flex flex-col">
             <span className="font-medium">Add Popular Regions</span>
             <span className="text-xs text-muted-foreground">

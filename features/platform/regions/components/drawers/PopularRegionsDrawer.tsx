@@ -129,7 +129,7 @@ export function PopularRegionsDrawer({
                     {/* Default Currency */}
                     <div className="text-sm">
                       <span className="text-muted-foreground">Default currency:</span>
-                      <span className="ml-2 font-medium">{template.defaultCurrency}</span>
+                      <span className="ms-2 font-medium">{template.defaultCurrency}</span>
                     </div>
 
                     {/* Countries Preview */}
@@ -156,10 +156,10 @@ export function PopularRegionsDrawer({
                       className="w-full"
                       variant={isCreated ? "secondary" : "default"}
                     >
-                      {isCreating && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
+                      {isCreating && <Loader2 className="w-4 h-4 me-2 animate-spin" />}
                       {isCreated ? (
                         <>
-                          <CheckCircle2 className="w-4 h-4 mr-2" />
+                          <CheckCircle2 className="w-4 h-4 me-2" />
                           Created
                         </>
                       ) : isCreating ? (

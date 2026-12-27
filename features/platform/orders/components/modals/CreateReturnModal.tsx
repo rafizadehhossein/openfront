@@ -182,7 +182,7 @@ export const CreateReturnModal = ({ isOpen, onClose, order }: CreateReturnModalP
         {isLoading ? (
           <div className="flex items-center justify-center py-8">
             <Loader2 className="h-6 w-6 animate-spin" />
-            <span className="ml-2">Loading return reasons...</span>
+            <span className="ms-2">Loading return reasons...</span>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -285,7 +285,7 @@ export const CreateReturnModal = ({ isOpen, onClose, order }: CreateReturnModalP
                               <SelectItem key={reason.id} value={reason.id}>
                                 {reason.label}
                                 {reason.description && (
-                                  <span className="text-xs text-muted-foreground ml-2">
+                                  <span className="text-xs text-muted-foreground ms-2">
                                     - {reason.description}
                                   </span>
                                 )}
@@ -351,7 +351,7 @@ export const CreateReturnModal = ({ isOpen, onClose, order }: CreateReturnModalP
               >
                 {isSubmitting ? (
                   <>
-                    <Loader2 className="h-4 w-4 animate-spin mr-2" />
+                    <Loader2 className="h-4 w-4 animate-spin me-2" />
                     Creating Return...
                   </>
                 ) : (

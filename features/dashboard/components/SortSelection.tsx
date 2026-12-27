@@ -123,7 +123,7 @@ export function SortSelection({ listMeta, children }: SortSelectionProps) {
             <button
               type="button"
               onClick={resetSort}
-              className="mr-1 rounded-[6px] px-2 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+              className="me-1 rounded-[6px] px-2 text-xs font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
             >
               Clear
             </button>
@@ -152,7 +152,7 @@ export function SortSelection({ listMeta, children }: SortSelectionProps) {
       </DropdownMenu>
       <Button
         variant="outline"
-        className="rounded-l-none pl-3 pr-2"
+        className="rounded-l-none ps-3 pe-2"
         onClick={() => handleSortChange(field)}
       >
         <span className="text-xs tracking-wide font-semibold uppercase">

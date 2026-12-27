@@ -61,7 +61,7 @@ export function InventoryDetailsComponent({ inventory, list }: InventoryDetailsC
               </div>
 
               {/* Inventory Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/platform/inventory/${inventory.id}`}
@@ -173,19 +173,19 @@ export function InventoryDetailsComponent({ inventory, list }: InventoryDetailsC
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                   <div>
                     <span className="text-muted-foreground">SKU:</span>
-                    <span className="ml-2 font-medium">{inventory.sku || 'N/A'}</span>
+                    <span className="ms-2 font-medium">{inventory.sku || 'N/A'}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">Location:</span>
-                    <span className="ml-2 font-medium">{inventory.location || 'Default'}</span>
+                    <span className="ms-2 font-medium">{inventory.location || 'Default'}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">Status:</span>
-                    <span className="ml-2 font-medium">{config.label}</span>
+                    <span className="ms-2 font-medium">{config.label}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">Last Updated:</span>
-                    <span className="ml-2 font-medium">
+                    <span className="ms-2 font-medium">
                       <ViewerTime value={inventory.updatedAt} style="datetime" />
                     </span>
                   </div>

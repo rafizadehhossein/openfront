@@ -29,7 +29,7 @@ function UnfulfilledItem({
             {item.variantTitle && (
               <p className="text-xs text-muted-foreground mb-1">
                 {item.variantTitle}
-                {item.sku && <span className="ml-1">∙ SKU: {item.sku}</span>}
+                {item.sku && <span className="ms-1">∙ SKU: {item.sku}</span>}
               </p>
             )}
             <div className="flex items-center gap-2">
@@ -46,7 +46,7 @@ function UnfulfilledItem({
               </div>
             </div>
           </div>
-          <div className="text-right">
+          <div className="text-end">
             <div className="flex items-center gap-2">
               <div className="text-xs text-muted-foreground whitespace-nowrap">
                 {item.quantity} × {item.formattedUnitPrice}

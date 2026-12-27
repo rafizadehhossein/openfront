@@ -34,7 +34,7 @@ const PaymentDetails = ({ order }: { order: StoreOrder }) => {
                 Payment Details
               </p>
               <div className="flex items-center text-sm font-normal text-muted-foreground">
-                <div className="flex items-center h-7 w-fit mr-4">
+                <div className="flex items-center h-7 w-fit me-4">
                   {paymentInfoMap[provider.code]?.icon}
                 </div>
                 <p>

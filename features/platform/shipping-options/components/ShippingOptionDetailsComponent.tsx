@@ -90,7 +90,7 @@ export function ShippingOptionDetailsComponent({
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[80px]">
             <div className="flex items-start gap-4">
               {/* Shipping Option Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/shipping-options/${shippingOption.id}`}

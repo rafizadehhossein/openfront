@@ -230,7 +230,7 @@ export function VariantCard({
       )}
       onClick={() => onOptionFilter?.(ov.option, ov.value)}
     >
-      <span className="opacity-80 mr-1">{ov.option}:</span>
+      <span className="opacity-80 me-1">{ov.option}:</span>
       {ov.label}
     </Badge>
   ),
@@ -390,7 +390,7 @@ export function VariantCard({
                                 size="sm"
                                 className="h-6 cursor-pointer flex items-center gap-1 px-2 rounded-md text-xs hover:bg-accent"
                               >
-                                <span className="uppercase font-bold text-[0.6rem] text-muted-foreground mr-0.5">
+                                <span className="uppercase font-bold text-[0.6rem] text-muted-foreground me-0.5">
                                   {region.currency.code}
                                 </span>
                                 <span>
@@ -400,7 +400,7 @@ export function VariantCard({
                                     region.currency.code
                                   )}
                                   {existingPrice.compareAmount && (
-                                    <span className="ml-1 line-through opacity-70">
+                                    <span className="ms-1 line-through opacity-70">
                                       {formatPrice(
                                         existingPrice.compareAmount,
                                         region.locale || "en-US",
@@ -437,7 +437,7 @@ export function VariantCard({
                               size="sm"
                               className="h-6 bg-muted/40 hover:bg-muted gap-1 uppercase tracking-wide border px-2 rounded-md text-xs"
                             >
-                              <span className="uppercase font-bold text-[0.6rem] text-muted-foreground mr-0.5">
+                              <span className="uppercase font-bold text-[0.6rem] text-muted-foreground me-0.5">
                                 {region.currency.code}
                               </span>
                               {region.currency.symbol} ADD

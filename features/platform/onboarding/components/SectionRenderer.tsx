@@ -51,7 +51,7 @@ export const SectionRenderer: React.FC<SectionRendererProps> = ({
             </div>
 
             {/* Section items */}
-            <div className="pl-9">
+            <div className="ps-9">
               <div className="flex flex-wrap gap-2 pb-6">
                 {/* Special case for payment providers with tooltips */}
                 {section.type === 'paymentProviders' && selectedTemplate === 'full' ? (

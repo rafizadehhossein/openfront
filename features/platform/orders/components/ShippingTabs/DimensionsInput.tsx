@@ -68,7 +68,7 @@ export function DimensionsInput({ dimensions, setDimensions }: DimensionsInputPr
               onChange={(e) => handleInputChange(dimension, e.target.value)}
               className="[appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none w-12 bg-background px-1 py-2 text-center tabular-nums text-foreground focus:outline-none border-0"
             />
-            <span className="pr-2 text-muted-foreground">{localDimensions.unit}</span>
+            <span className="pe-2 text-muted-foreground">{localDimensions.unit}</span>
             <div className="flex h-[calc(100%+2px)] flex-col">
               <Button
                 size="icon"

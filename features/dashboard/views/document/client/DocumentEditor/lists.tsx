@@ -64,7 +64,7 @@ export const unorderedListButton = (
       </ListButton>
     </TooltipTrigger>
     <TooltipContent>
-      Bullet List <kbd className="ml-2 text-xs">-</kbd>
+      Bullet List <kbd className="ms-2 text-xs">-</kbd>
     </TooltipContent>
   </Tooltip>
 )
@@ -77,7 +77,7 @@ export const orderedListButton = (
       </ListButton>
     </TooltipTrigger>
     <TooltipContent>
-      Numbered List <kbd className="ml-2 text-xs">1.</kbd>
+      Numbered List <kbd className="ms-2 text-xs">1.</kbd>
     </TooltipContent>
   </Tooltip>
 )

@@ -123,7 +123,7 @@ export function GiftCardDetailsComponent({
       <Accordion type="single" collapsible className="w-full">
         <AccordionItem value={giftcard.id} className="border-0">
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[100px]">
-            <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+            <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
               <div className="flex flex-wrap items-center gap-2 sm:gap-4">
                 <Link
                   href={`/dashboard/platform/gift-cards/${giftcard.id}`}
@@ -258,7 +258,7 @@ export function GiftCardDetailsComponent({
                         {row.note ? <span className="text-muted-foreground"> · {row.note}</span> : null}
                         <span className="block text-xs text-muted-foreground"><ViewerTime value={row.at} style="long" fallback="" /></span>
                       </span>
-                      <span className="text-right tabular-nums">
+                      <span className="text-end tabular-nums">
                         {row.type === "issue" || row.type === "release" || row.type === "return" ? "+" : "−"}{formatCurrency(row.amount)}
                         <span className="block text-xs text-muted-foreground">Balance {formatCurrency(row.balance)}</span>
                       </span>
@@ -286,7 +286,7 @@ export function GiftCardDetailsComponent({
                       <span>
                         {tab.key === 'transactions' && 'Transactions'}
                       </span>
-                      <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                      <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                         {tab.count}
                       </span>
                     </div>
@@ -301,7 +301,7 @@ export function GiftCardDetailsComponent({
                     <SelectTrigger className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-background border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-gray-100 h-auto w-auto">
                       <div className="flex items-center gap-1.5">
                         <SelectValue />
-                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                           ({activeTabData?.count || 0})
                         </span>
                       </div>

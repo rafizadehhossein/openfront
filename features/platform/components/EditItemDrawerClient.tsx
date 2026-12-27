@@ -373,7 +373,7 @@ export function EditItemDrawerClient({
             </div>
 
             {/* Save and Cancel buttons on the right */}
-            <div className="flex gap-3 ml-auto">
+            <div className="flex gap-3 ms-auto">
               <Button type="button" variant="outline" onClick={handleCancel}>
                 Cancel
               </Button>
@@ -384,12 +384,12 @@ export function EditItemDrawerClient({
               >
                 {saveState === 'saving' ? (
                   <>
-                    <Loader2 className="h-4 w-4 animate-spin mr-2" />
+                    <Loader2 className="h-4 w-4 animate-spin me-2" />
                     Saving...
                   </>
                 ) : saveState === 'saved' ? (
                   <>
-                    <Check className="h-4 w-4 mr-2" />
+                    <Check className="h-4 w-4 me-2" />
                     Saved
                   </>
                 ) : (

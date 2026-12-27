@@ -7,7 +7,7 @@ export default function StoreLoading() {
       data-testid="store-container-skeleton"
     >
       {/* Refinement list / Sort sidebar skeleton */}
-      <div className="flex lg:flex-col gap-12 py-4 mb-8 lg:px-0 pl-6 lg:min-w-[250px] lg:ml-[1.675rem] lg:mt-14">
+      <div className="flex lg:flex-col gap-12 py-4 mb-8 lg:px-0 ps-6 lg:min-w-[250px] lg:ms-[1.675rem] lg:mt-14">
         <div className="flex flex-col gap-2">
           <Skeleton className="h-5 w-20 mb-2" />
           <Skeleton className="h-10 w-40" />

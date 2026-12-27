@@ -156,15 +156,15 @@ export default function SingleSelect({
                           onSelect={() => handleSelect(option.value)}
                         >
                           {showSquare && option.square ? (
-                            <Square className="mr-2">{option.square}</Square>
+                            <Square className="me-2">{option.square}</Square>
                           ) : option.flag ? (
-                            <span className="text-lg leading-none mr-2">
+                            <span className="text-lg leading-none me-2">
                               {option.flag}
                             </span>
                           ) : null}
                           {option.label}
                           {value === option.value && (
-                            <CheckIcon size={16} className="ml-auto" />
+                            <CheckIcon size={16} className="ms-auto" />
                           )}
                         </CommandItem>
                       ))}
@@ -182,15 +182,15 @@ export default function SingleSelect({
                       onSelect={() => handleSelect(option.value)}
                     >
                       {showSquare && option.square ? (
-                        <Square className="mr-2">{option.square}</Square>
+                        <Square className="me-2">{option.square}</Square>
                       ) : option.flag ? (
-                        <span className="text-lg leading-none mr-2">
+                        <span className="text-lg leading-none me-2">
                           {option.flag}
                         </span>
                       ) : null}
                       {option.label}
                       {value === option.value && (
-                        <CheckIcon size={16} className="ml-auto" />
+                        <CheckIcon size={16} className="ms-auto" />
                       )}
                     </CommandItem>
                   ))}

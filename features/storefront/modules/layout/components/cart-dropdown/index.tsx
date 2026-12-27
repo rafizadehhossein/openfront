@@ -94,7 +94,7 @@ const CartDropdown = ({
         <div className="relative h-full" onMouseEnter={openAndCancel} onMouseLeave={close}>
           <PopoverTrigger asChild>
             <button className="h-full" suppressHydrationWarning>
-              <LocalizedClientLink className="flex h-full items-center -mr-2 px-2 hover:text-foreground" href="/cart">
+              <LocalizedClientLink className="flex h-full items-center -me-2 px-2 hover:text-foreground" href="/cart">
                 {`Cart (${totalItems})`}
               </LocalizedClientLink>
             </button>
@@ -124,7 +124,7 @@ const CartDropdown = ({
                         <div className="flex flex-col">
                           <div className="flex flex-col flex-1">
                             <div className="flex items-start justify-between">
-                              <div className="flex flex-col overflow-ellipsis whitespace-nowrap mr-4">
+                              <div className="flex flex-col overflow-ellipsis whitespace-nowrap me-4">
                                 <h3 className="text-sm overflow-hidden text-ellipsis">
                                   <LocalizedClientLink href={`/products/${item.productVariant.product.handle}`}>
                                     {item.title}

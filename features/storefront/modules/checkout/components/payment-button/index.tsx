@@ -98,7 +98,7 @@ const GiftCardPaymentButton = ({ notReady, "data-testid": dataTestId }: { notRea
   return (
     <>
       <Button disabled={notReady || submitting} onClick={handlePayment} size="lg" data-testid={dataTestId}>
-        {submitting && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />}
+        {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
         Place order
       </Button>
       <ErrorMessage error={errorMessage} data-testid="gift-card-payment-error-message" />
@@ -205,7 +205,7 @@ const StripePaymentButton: React.FC<StripePaymentButtonProps> = ({
         size="lg"
         data-testid={dataTestId}
       >
-        {submitting && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />}
+        {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />}
         Place order
       </Button>
       <ErrorMessage
@@ -263,7 +263,7 @@ const ManualTestPaymentButton = ({ notReady, cart, "data-testid": dataTestId }: 
         size="lg"
         data-testid={dataTestId || "submit-order-button"}
       >
-        {submitting && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />} 
+        {submitting && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />} 
         Place order
       </Button>
       <ErrorMessage

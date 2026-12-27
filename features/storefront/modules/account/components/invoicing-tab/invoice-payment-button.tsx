@@ -170,9 +170,9 @@ const StripeInvoicePaymentButton: React.FC<StripeInvoicePaymentButtonProps> = ({
         data-testid={dataTestId}
       >
         {submitting ? (
-          <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />
+          <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />
         ) : (
-          <RiSecurePaymentLine className="mr-2 h-4 w-4 opacity-60" />
+          <RiSecurePaymentLine className="me-2 h-4 w-4 opacity-60" />
         )}
         Pay Invoice
       </Button>
@@ -235,9 +235,9 @@ const ManualInvoicePaymentButton = ({ invoice, onPaymentSuccess, "data-testid": 
         data-testid={dataTestId || "pay-invoice-button"}
       >
         {submitting ? (
-          <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin" />
+          <RiLoader2Fill className="me-2 h-4 w-4 animate-spin" />
         ) : (
-          <RiSecurePaymentLine className="mr-2 h-4 w-4 opacity-60" />
+          <RiSecurePaymentLine className="me-2 h-4 w-4 opacity-60" />
         )}
         Pay Invoice
       </Button>

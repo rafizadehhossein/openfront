@@ -79,7 +79,7 @@ const renderers = {
     },
     blockquote: ({ children }: { children: React.ReactNode }) => {
       return (
-        <blockquote className="border-l-4 border-border pl-4 italic my-4">
+        <blockquote className="border-l-4 border-border ps-4 italic my-4">
           <p className="text-muted-foreground">{children}</p>
         </blockquote>
       )
@@ -88,7 +88,7 @@ const renderers = {
       const List = type === "ordered" ? "ol" : "ul"
 
       return (
-        <List className={`${type === "ordered" ? "list-decimal" : "list-disc"} pl-4`}>
+        <List className={`${type === "ordered" ? "list-decimal" : "list-disc"} ps-4`}>
           {children.map((x, i) => (
             <li key={i}>{x}</li>
           ))}

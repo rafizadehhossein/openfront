@@ -94,7 +94,7 @@ export const ApiKeyDetailsComponent = ({
             </div>
             <div className="space-y-2">
               <div className="flex items-center gap-2 text-sm font-medium">
-                <h3 className="mr-2">{apiKey.name}</h3>
+                <h3 className="me-2">{apiKey.name}</h3>
                 <span className={`px-2 py-1 rounded-full text-xs font-medium ${getStatusColor(apiKey.status)}`}>
                   {apiKey.status}
                 </span>

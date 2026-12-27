@@ -443,7 +443,7 @@ function ArrayFieldListView<Element extends ComponentSchema>(
         const label = props.schema.itemLabel?.(item) || `Item ${index + 1}`
         return (
           <div key={item.key} className="flex items-center justify-between p-2 border-b last:border-b-0">
-            <button type="button" onClick={() => props.onOpenItem(index)} className="flex-grow text-left hover:underline">
+            <button type="button" onClick={() => props.onOpenItem(index)} className="flex-grow text-start hover:underline">
               <p>{label}</p>
             </button>
             <TooltipProvider>

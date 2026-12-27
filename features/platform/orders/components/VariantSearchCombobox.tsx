@@ -140,7 +140,7 @@ export function VariantSearchCombobox({
           >
             <span className={cn("truncate", !selectedVariant && "text-muted-foreground")}>
               {selectedVariant ? (
-                <div className="flex items-center gap-2 text-left">
+                <div className="flex items-center gap-2 text-start">
                   {selectedVariant.product.thumbnail ? (
                     <img
                       src={selectedVariant.product.thumbnail}

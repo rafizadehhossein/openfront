@@ -134,7 +134,7 @@ export function CreatePageClient({ listKey, list }: CreatePageClientProps) {
             title={`Create ${list.singular}`}
           >
             <span className="truncate">Create {list.singular}</span>
-            <Check className="ml-1 shrink-0 stroke-[1.5px]" width="8" height="8" />
+            <Check className="ms-1 shrink-0 stroke-[1.5px]" width="8" height="8" />
           </Button>
         }
       />

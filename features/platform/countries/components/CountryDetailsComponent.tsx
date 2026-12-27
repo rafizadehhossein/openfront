@@ -52,7 +52,7 @@ export function CountryDetailsComponent({
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[80px]">
             <div className="flex items-start gap-4">
               {/* Country Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/countries/${country.id}`}
@@ -116,24 +116,24 @@ export function CountryDetailsComponent({
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                   <div>
                     <span className="text-muted-foreground">Display Name:</span>
-                    <span className="ml-2 font-medium">{country.displayName}</span>
+                    <span className="ms-2 font-medium">{country.displayName}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">ISO2:</span>
-                    <span className="ml-2 font-medium">{country.iso2}</span>
+                    <span className="ms-2 font-medium">{country.iso2}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">ISO3:</span>
-                    <span className="ml-2 font-medium">{country.iso3}</span>
+                    <span className="ms-2 font-medium">{country.iso3}</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground">Region:</span>
-                    <span className="ml-2 font-medium">{country.region?.name || 'N/A'}</span>
+                    <span className="ms-2 font-medium">{country.region?.name || 'N/A'}</span>
                   </div>
                   {country.updatedAt && (
                     <div>
                       <span className="text-muted-foreground">Updated:</span>
-                      <span className="ml-2 font-medium">
+                      <span className="ms-2 font-medium">
                         <ViewerTime value={country.updatedAt} style="date" />
                       </span>
                     </div>

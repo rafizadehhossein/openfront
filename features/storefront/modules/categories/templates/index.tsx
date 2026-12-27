@@ -48,7 +48,7 @@ const getParents = (category: StorefrontProductCategory) => {
             parents.map((parent) => (
               <span key={parent.id} className="text-muted-foreground">
                 <LocalizedClientLink
-                  className="mr-4 hover:text-black"
+                  className="me-4 hover:text-black"
                   href={`/categories/${parent.handle}`}
                   data-testid="sort-by-link"
                 >

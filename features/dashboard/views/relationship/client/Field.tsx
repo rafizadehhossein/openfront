@@ -58,7 +58,7 @@ function LinkToRelatedItems({ itemId, value, list, refFieldKey }: any) {
   if (value?.kind === "many") {
     const query = constructQuery({ refFieldKey, value, itemId });
     return (
-      <Button variant="ghost" className="h-auto min-h-9 max-w-full whitespace-normal text-left">
+      <Button variant="ghost" className="h-auto min-h-9 max-w-full whitespace-normal text-start">
         <Link href={`/dashboard/${list?.path ?? ''}?${query}`} className="break-words">View related {list?.plural ?? 'items'}</Link>
       </Button>
     );
@@ -211,7 +211,7 @@ export function ClientField({
                 <>
                   <Button 
                     variant="outline"
-                    className="h-auto min-h-9 max-w-full whitespace-normal text-left"
+                    className="h-auto min-h-9 max-w-full whitespace-normal text-start"
                     onClick={() => setIsDrawerOpen(true)}
                   >
                     Create related {foreignList.singular}

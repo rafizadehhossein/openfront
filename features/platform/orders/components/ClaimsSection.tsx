@@ -152,7 +152,7 @@ export const ClaimsSection = ({ order, claims, totalItems }: ClaimsSectionProps)
                         color={typeConfig?.color || "zinc"} 
                         className="text-xs"
                       >
-                        <TypeIcon className="h-3 w-3 mr-1" />
+                        <TypeIcon className="h-3 w-3 me-1" />
                         {typeConfig?.label || claim.type}
                       </Badge>
                     </div>

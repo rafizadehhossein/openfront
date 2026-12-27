@@ -77,7 +77,7 @@ const EditAddress: React.FC<EditAddressProps> = ({
       >
         <div className="flex flex-col">
           <h3
-            className="text-left text-sm leading-6 font-semibold"
+            className="text-start text-sm leading-6 font-semibold"
             data-testid="address-name"
           >
             {address.firstName} {address.lastName}
@@ -90,7 +90,7 @@ const EditAddress: React.FC<EditAddressProps> = ({
               {address.company}
             </p>
           )}
-          <div className="flex flex-col text-left text-sm leading-6 font-normal mt-2">
+          <div className="flex flex-col text-start text-sm leading-6 font-normal mt-2">
             <span data-testid="address-address">
               {address.address1}
               {address.address2 && <span>, {address.address2}</span>}

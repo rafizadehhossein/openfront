@@ -285,7 +285,7 @@ const Payment = ({ cart, availablePaymentMethods }: PaymentProps) => {
             data-testid="submit-payment-button"
             className="mt-6"
           >
-            {isLoading && <RiLoader2Fill className="mr-2 h-4 w-4 animate-spin"/>}
+            {isLoading && <RiLoader2Fill className="me-2 h-4 w-4 animate-spin"/>}
             {isStripePayment && !cardComplete
               ? "Enter card details"
               : "Continue to review"}

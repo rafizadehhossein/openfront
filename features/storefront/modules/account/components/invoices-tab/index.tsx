@@ -80,7 +80,7 @@ const InvoiceCard = ({ invoice }: InvoiceCardProps) => {
               </div>
             </div>
           </div>
-          <div className="text-right">
+          <div className="text-end">
             <p className="text-sm text-muted-foreground mb-1">Account</p>
             <p className="font-medium text-sm">{invoice.account?.accountNumber}</p>
           </div>

@@ -126,7 +126,7 @@ export default function ModernOrderList({
                   </div>
                 </div>
 
-                <div className="text-right flex items-center gap-3">
+                <div className="text-end flex items-center gap-3">
                   <div>
                     <div className="text-xl font-bold">
                       {order.total}

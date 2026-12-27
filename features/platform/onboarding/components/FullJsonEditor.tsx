@@ -118,12 +118,12 @@ export function FullJsonEditor({
               >
                 {copied ? (
                   <>
-                    <Check className="h-3 w-3 mr-1" />
+                    <Check className="h-3 w-3 me-1" />
                     Copied
                   </>
                 ) : (
                   <>
-                    <Copy className="h-3 w-3 mr-1" />
+                    <Copy className="h-3 w-3 me-1" />
                     Copy
                   </>
                 )}
@@ -135,7 +135,7 @@ export function FullJsonEditor({
                   onClick={isEditing ? cancelEditing : startEditing}
                   className="h-7 px-2"
                 >
-                  <Edit3 className="h-3 w-3 mr-1" />
+                  <Edit3 className="h-3 w-3 me-1" />
                   {isEditing ? 'Cancel' : 'Edit'}
                 </Button>
               )}

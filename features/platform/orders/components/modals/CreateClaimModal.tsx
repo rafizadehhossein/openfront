@@ -294,7 +294,7 @@ export const CreateClaimModal = ({ isOpen, onClose, order }: CreateClaimModalPro
         {isLoading ? (
           <div className="flex items-center justify-center py-8">
             <Loader2 className="h-6 w-6 animate-spin" />
-            <span className="ml-2">Loading claim data...</span>
+            <span className="ms-2">Loading claim data...</span>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -503,12 +503,12 @@ export const CreateClaimModal = ({ isOpen, onClose, order }: CreateClaimModalPro
                                   >
                                     {isUploading ? (
                                       <>
-                                        <Loader2 className="h-4 w-4 animate-spin mr-2" />
+                                        <Loader2 className="h-4 w-4 animate-spin me-2" />
                                         Uploading...
                                       </>
                                     ) : (
                                       <>
-                                        <Upload className="h-4 w-4 mr-2" />
+                                        <Upload className="h-4 w-4 me-2" />
                                         Choose Files
                                       </>
                                     )}
@@ -606,12 +606,12 @@ export const CreateClaimModal = ({ isOpen, onClose, order }: CreateClaimModalPro
               >
                 {isSubmitting ? (
                   <>
-                    <Loader2 className="h-4 w-4 animate-spin mr-2" />
+                    <Loader2 className="h-4 w-4 animate-spin me-2" />
                     Creating Claim...
                   </>
                 ) : (
                   <>
-                    <AlertTriangle className="h-4 w-4 mr-2" />
+                    <AlertTriangle className="h-4 w-4 me-2" />
                     Create {claimType === 'refund' ? 'Refund' : 'Replacement'} Claim
                   </>
                 )}

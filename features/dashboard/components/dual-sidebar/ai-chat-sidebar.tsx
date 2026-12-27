@@ -172,8 +172,8 @@ export function AiChatSidebar() {
                       remarkPlugins={[remarkGfm, remarkBreaks]}
                       components={{
                         p: ({ children }) => <div className="mb-1 last:mb-0 break-words">{children}</div>,
-                        ul: ({ children }) => <ul className="mb-1 last:mb-0 pl-2">{children}</ul>,
-                        ol: ({ children }) => <ol className="mb-1 last:mb-0 pl-2">{children}</ol>,
+                        ul: ({ children }) => <ul className="mb-1 last:mb-0 ps-2">{children}</ul>,
+                        ol: ({ children }) => <ol className="mb-1 last:mb-0 ps-2">{children}</ol>,
                         li: ({ children }) => <li className="mb-0.5">{children}</li>,
                         strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
                         code: ({ children, ...props }) =>

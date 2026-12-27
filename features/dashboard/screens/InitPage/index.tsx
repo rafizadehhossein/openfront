@@ -34,7 +34,7 @@ function SubmitButton() {
       {pending ? (
         <RiLoader2Fill className="size-4 shrink-0 animate-spin" />
       ) : (
-        "Create account"
+        "ساخت حساب"
       )}
     </Button>
   );
@@ -94,10 +94,10 @@ export function InitPage() {
           <Logo aria-hidden="true" />
         </div>
         <h1 className="mt-6 text-lg font-semibold text-foreground dark:text-foreground">
-          Create admin account
+          ساخت حساب مدیر
         </h1>
         <p className="mt-2 text-sm text-muted-foreground dark:text-muted-foreground">
-          Set up your admin account to get started.
+          برای شروع، حساب مدیر خود را بسازید.
         </p>
 
         <form action={formAction} className="mt-8 space-y-4">
@@ -106,14 +106,14 @@ export function InitPage() {
               htmlFor="name"
               className="text-sm font-medium text-foreground dark:text-foreground"
             >
-              Name
+              نام
             </Label>
             <Input
               type="text"
               id="name"
               name="name"
               autoComplete="name"
-              placeholder="Enter your name"
+              placeholder="نام خود را وارد کنید"
               className="mt-2 bg-muted/40"
               defaultValue={state.formData.name}
               required
@@ -124,7 +124,7 @@ export function InitPage() {
               htmlFor="email"
               className="text-sm font-medium text-foreground dark:text-foreground"
             >
-              Email
+              ایمیل
             </Label>
             <Input
               type="email"
@@ -142,7 +142,7 @@ export function InitPage() {
               htmlFor="password"
               className="text-sm font-medium text-foreground dark:text-foreground"
             >
-              Password
+              رمز عبور
             </Label>
             <div className="relative mt-2">
               <Input
@@ -151,14 +151,14 @@ export function InitPage() {
                 name="password"
                 autoComplete="new-password"
                 placeholder="••••••••"
-                className="pr-10 bg-muted/40"
+                className="pe-10 bg-muted/40"
 
                 required
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-500"
+                className="absolute inset-y-0 end-0 flex items-center pe-3 text-gray-400 hover:text-gray-500"
               >
                 {showPassword ? (
                   <EyeOff className="h-4 w-4" aria-hidden="true" />
@@ -178,7 +178,7 @@ export function InitPage() {
           >
             <div className="flex flex-col gap-1">
               <h2 className="uppercase tracking-wider font-semibold text-sm">
-                Error
+                خطا
               </h2>
               <span className="break-all text-sm opacity-75 font-normal">
                 {state.message}

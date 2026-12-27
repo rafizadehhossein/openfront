@@ -154,7 +154,7 @@ export function FulfillmentHistory({
                 </div>
               </div>
             </div>
-            <div className="text-right">
+            <div className="text-end">
               <div className="text-sm font-medium mt-0.5">
                 {item.quantity} × {item.lineItem.formattedUnitPrice}
               </div>
@@ -191,7 +191,7 @@ export function FulfillmentHistory({
             </div>
           </li>
           <li className="flex space-x-2.5">
-            <div className="space-y-0.5 text-right">
+            <div className="space-y-0.5 text-end">
               <p className="text-sm text-muted-foreground">Open</p>
               <p className="font-semibold text-gray-900 dark:text-gray-50">
                 {totalUnfulfilled}{' '}
@@ -210,8 +210,8 @@ export function FulfillmentHistory({
         <div className="mt-6 space-y-1">
           <div className="hidden sm:flex items-center justify-between px-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
             <div className="w-[40%]">Fulfillments</div>
-            <div className="w-[35%] text-left pl-4">Created</div>
-            <div className="w-[25%] text-right">Actions</div>
+            <div className="w-[35%] text-start ps-4">Created</div>
+            <div className="w-[25%] text-end">Actions</div>
           </div>
           
           <div className="divide-y divide-gray-100 dark:divide-gray-800">
@@ -225,7 +225,7 @@ export function FulfillmentHistory({
               >
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between px-2 gap-2 sm:gap-0">
                   <div className="flex flex-col sm:flex-row sm:items-center w-full sm:w-[40%]">
-                    <div className="hidden sm:flex sm:items-center sm:mr-2 flex-shrink-0">
+                    <div className="hidden sm:flex sm:items-center sm:me-2 flex-shrink-0">
                       <Button
                         variant={fulfillment.canceledAt ? "destructive" : "default"}
                         size="sm"
@@ -279,7 +279,7 @@ export function FulfillmentHistory({
                     <div className="flex sm:hidden text-xs font-medium uppercase tracking-wide text-muted-foreground">
                       Created
                     </div>
-                    <div className="text-left text-sm text-foreground/70 sm:pl-4">
+                    <div className="text-start text-sm text-foreground/70 sm:ps-4">
                       <ViewerTime value={fulfillment.createdAt.toString()} style="long" />
                     </div>
                   </div>

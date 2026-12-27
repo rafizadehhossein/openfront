@@ -159,14 +159,14 @@ export function Field({
             id={inputId}
             variant={"outline"}
             className={cn(
-              "justify-start text-left font-normal",
+              "justify-start text-start font-normal",
               !dateValue && "text-muted-foreground",
               validationMessage && "border-red-500"
             )}
             autoFocus={autoFocus}
             onBlur={() => setDirty(true)}
           >
-            <CalendarIcon className="mr-2 h-4 w-4" />
+            <CalendarIcon className="me-2 h-4 w-4" />
             {dateValue ? formatTimestamp(dateValue, timeZone, mounted) : <span>Pick a date and time</span>}
           </Button>
         </PopoverTrigger>
@@ -288,13 +288,13 @@ export function controller(config: FieldControllerConfig<TimestampFieldMeta>): F
               <Button
                 variant={"outline"}
                 className={cn(
-                  "justify-start text-left font-normal",
+                  "justify-start text-start font-normal",
                   !dateValue && "text-muted-foreground"
                 )}
                 autoFocus={autoFocus}
                 onBlur={() => setDirty(true)}
               >
-                <CalendarIcon className="mr-2 h-4 w-4" />
+                <CalendarIcon className="me-2 h-4 w-4" />
                 {dateValue ? formatTimestamp(dateValue, timeZone, mounted) : <span>Pick a date and time</span>}
               </Button>
             </PopoverTrigger>

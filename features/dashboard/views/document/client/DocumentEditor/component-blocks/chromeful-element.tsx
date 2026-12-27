@@ -112,7 +112,7 @@ const BlockPrimitive = forwardRef(function BlockPrimitive(
     <div
       {...attributes}
       ref={ref}
-      className={`relative pl-6 mb-6 ${blockElementSpacing}`} // Replaced css and tokenSchema
+      className={`relative ps-6 mb-6 ${blockElementSpacing}`} // Replaced css and tokenSchema
     >
       <span
         className={`block absolute left-0 top-0 bottom-0 z-10 w-1 rounded-sm ${selected ? 'bg-blue-500' : 'bg-neutral-300'}`} // Replaced ::before with a span and Tailwind

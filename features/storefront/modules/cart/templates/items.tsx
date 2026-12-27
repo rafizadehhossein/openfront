@@ -20,13 +20,13 @@ const ItemsTemplate = ({
       <Table>
         <TableHeader className="border-t-0">
           <TableRow className="text-muted-foreground text-base font-semibold">
-            <TableHead className="!pl-0">Item</TableHead>
+            <TableHead className="!ps-0">Item</TableHead>
             <TableHead></TableHead>
             <TableHead className="hidden sm:table-cell">Quantity</TableHead>
             <TableHead className="hidden sm:table-cell">
               Price
             </TableHead>
-            <TableHead className="!pr-0 text-right">
+            <TableHead className="!pe-0 text-end">
               Total
             </TableHead>
           </TableRow>

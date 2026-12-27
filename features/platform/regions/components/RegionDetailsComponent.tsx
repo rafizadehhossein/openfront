@@ -258,7 +258,7 @@ export function RegionDetailsComponent({
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full relative min-h-[80px]">
             <div className="flex items-start gap-4">
               {/* Region Info */}
-              <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+              <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
                     href={`/dashboard/regions/${region.id}`}
@@ -347,7 +347,7 @@ export function RegionDetailsComponent({
                         {tab.key === 'payment' && 'Payment Providers'}
                         {tab.key === 'fulfillment' && 'Fulfillment Providers'}
                       </span>
-                      <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                      <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                         {tab.count}
                       </span>
                     </div>
@@ -362,7 +362,7 @@ export function RegionDetailsComponent({
                     <SelectTrigger className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-background border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-gray-100 h-auto w-auto">
                       <div className="flex items-center gap-1.5">
                         <SelectValue />
-                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -mr-1">
+                        <span className="rounded-sm bg-muted border px-1.5 py-0 text-xs leading-[14px] font-medium text-muted-foreground inline-flex items-center h-[18px] -me-1">
                           ({activeTabData?.count || 0})
                         </span>
                       </div>

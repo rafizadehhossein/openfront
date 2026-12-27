@@ -129,7 +129,7 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
                 CART #{cart.id.slice(-8).toUpperCase()}
               </div>
               <div className="flex items-center divide-x divide-gray-200 text-xs leading-5 font-normal text-foreground">
-                <span className="pr-2" data-testid="cart-total">
+                <span className="pe-2" data-testid="cart-total">
                   {cart.total}
                 </span>
                 <span className="px-2" data-testid="cart-subtotal">
@@ -138,7 +138,7 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
                 <span className="px-2" data-testid="cart-shipping">
                   Shipping: {cart.shipping}
                 </span>
-                <span className="pl-2">{`${numberOfLines} ${
+                <span className="ps-2">{`${numberOfLines} ${
                   numberOfLines > 1 ? "items" : "item"
                 }`}</span>
               </div>
@@ -159,7 +159,7 @@ async function CheckoutLinkContent({ cartId, countryCode }: { cartId: string, co
                         >
                           {item.title}
                         </span>
-                        <span className="ml-2">x</span>
+                        <span className="ms-2">x</span>
                         <span data-testid="item-quantity">{item.quantity}</span>
                       </div>
                     </div>

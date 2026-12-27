@@ -124,7 +124,7 @@ export function StatusTabs({ statusCounts }: StatusTabsProps) {
     <div className="relative">
       {/* Hover background */}
       <div
-        className="absolute h-[28px] mt-1 transition-all duration-300 ease-out bg-muted/60 rounded-[6px] flex items-center ml-4 md:ml-6"
+        className="absolute h-[28px] mt-1 transition-all duration-300 ease-out bg-muted/60 rounded-[6px] flex items-center ms-4 md:ms-6"
         style={{
           left: `${hoverStyle.left}px`,
           width: `${hoverStyle.width}px`,
@@ -134,7 +134,7 @@ export function StatusTabs({ statusCounts }: StatusTabsProps) {
 
       {/* Active indicator line */}
       <div
-        className="absolute h-[2px] bg-blue-500 transition-all duration-300 ease-out ml-4 md:ml-6"
+        className="absolute h-[2px] bg-blue-500 transition-all duration-300 ease-out ms-4 md:ms-6"
         style={{
           left: `${indicatorStyle.left}px`,
           width: `${indicatorStyle.width}px`,

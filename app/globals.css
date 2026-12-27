@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
+  --font-sans: var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif;
   --color-background: oklch(100% 0 0);
   --color-foreground: oklch(9.65% 0 0);
   --color-card: oklch(100% 0 0);
@@ -37,4 +38,10 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
   }
+}
+
+/* Addresses, links and phone numbers always read left to right. */
+input:is([type="email"], [type="url"], [type="tel"]) {
+  direction: ltr;
+  text-align: right;
 }

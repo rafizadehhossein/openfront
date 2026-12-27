@@ -71,7 +71,7 @@ export const OrderDetailsComponent = ({
       <Accordion type="single" collapsible className="w-full">
         <AccordionItem value={order.id} className="border-0">
           <div className="px-4 md:px-6 py-3 md:py-4 flex justify-between w-full border-b relative min-h-[120px]">
-            <div className="flex flex-col items-start text-left gap-2 sm:gap-1.5">
+            <div className="flex flex-col items-start text-start gap-2 sm:gap-1.5">
               <div className="flex flex-wrap items-center gap-2 sm:gap-4">
                 <Link
                   href={`/dashboard/platform/orders/${order.id}`}
